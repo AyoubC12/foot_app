@@ -1,0 +1,26 @@
+{{Ficha de deportista
+|nombre              = Alassane Pléa
+|imagen              = Alassane Pléa - 2013 (cropped).JPG
+|tamaño de imagen    = 200px
+|pie de imagen       = Pléa en 2013
+<!-- Sección de datos personales -->
+|lugar nacimiento    = [[Lille]], [[Francia]]
+|fecha nacimiento    = 10 de marzo de 1993 ({{edad|10|03|1993}})
+|nacionalidad        = [[Nacionalidad francesa|Francesa]]
+|altura              = {{altura|m=1.81}}
+<!-- Sección de carrera -->
+|deporte             = Fútbol
+|inicio              = 2012
+|equipo_debut        = [[Olympique de Lyon]]
+|posición            = [[Delantero]]
+|club                = [[PSV Eindhoven]]
+|liga                = [[Eredivisie]]
+|dorsal              = 14
+|goles_clubes        = 108
+|selección           = {{selb|FRA}}
+|debut internacional = 20 de noviembre de 2018
+|veces internacional = 1
+|goles internacional = 0
+}}
+
+'''Alassane Pléa''' ([[Lille]], 10 de marzo de 1993) es un futbolista [[Nacionalidad francesa|francés]] de origen [[maliense]].<ref>{{Cita web|url=https://niarela.net/sports/france-ou-mali-alassane-plea-a-fait-son-choix|título=France ou Mali : Alassane Pléa a fait son choix|sitioweb=Niarela.net|idioma=fr|fecha=31 de octubre de 2016|fechaacceso=11 de abril de 2020|fechaarchivo=5 de agosto de 2019|

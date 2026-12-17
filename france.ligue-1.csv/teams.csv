@@ -1,0 +1,43 @@
+team_id,name,short_name,kind,country,city,founded_year,refounded_on,active_from,active_to,colour,alternate_colour,colour_luminance,alternate_colour_luminance
+76,Lille,Lille,club,France,Lille,1944,,,,C2051B,E2D3D7,0.1166,0.6766
+92,AS Monaco,Monaco,club,France,Monaco,1924,,,,E91514,004C37,0.1791,0.0544
+102,Paris Saint-Germain,PSG,club,France,Paris,1970,,,,011F68,FFFFFF,0.0199,1.0
+139,Lyon,Lyon,club,France,Lyon,1950,,,,FFFFFF,1A1A1A,1.0,0.0103
+176,Nice,Nice,club,France,Nice,1904,,,,EF2F24,E2D3D7,0.2051,0.6766
+202,Stade Rennais,Rennes,club,France,Rennes,1901,,,,EF2F24,FFFFFF,0.2051,1.0
+203,Marseille,Marseille,club,France,Marseille,1899,,,,FFFFFF,011F68,1.0,0.0199
+211,Lens,Lens,club,France,Lens,1906,,,,E91514,004C37,0.1791,0.0544
+216,Brest,Brest,club,France,Brest,1950,,,,EF2F24,FFFFFF,0.2051,1.0
+324,Strasbourg,Strasbourg,club,France,Strasbourg,1906,,,,0000BF,FFFFFF,0.0376,1.0
+553,Saint-Étienne,St. Étienne,club,France,Saint-Etienne,1919,,,,51CC5F,FFFFFF,0.4576,1.0
+558,Guingamp,Guingamp,club,France,Guingamp,1912,,,,EF2F24,1A1A1A,0.2051,0.0103
+580,Bordeaux,Bordeaux,club,France,Bordeaux,1881,,,,011F68,FFFFFF,0.0199,1.0
+646,Nantes,Nantes,club,France,Nantes,1943,,,,FFFF00,011F68,0.9278,0.0199
+647,Toulouse,Toulouse,club,France,Toulouse,1970,,,,560080,FFFF00,0.0354,0.9278
+660,Stade de Reims,Reims,club,France,Reims,1931,,,,EF2F24,0000BF,0.2051,0.0376
+664,Bastia,Bastia,club,France,Furiani,1905,,,,0000BF,FAFAFC,0.0376,0.9572
+665,Sedan,Sedan,club,France,,1919,,,,FFFFFF,1A1A1A,1.0,0.0103
+666,Lorient,Lorient,club,France,Lorient,1926,,,,F46100,1A1A1A,0.2778,0.0103
+667,Metz,Metz,club,France,Metz,1932,,,,8C3140,E6C168,0.0814,0.5596
+668,Sochaux,Sochaux,club,France,Montbéliard,1928,,,,FFFF00,000040,0.9278,0.0037
+669,Montpellier,Montpellier,club,France,Montpellier,1919,,,,011F68,FFFFFF,0.0199,1.0
+670,AJ Auxerre,Auxerre,club,France,Auxerre,1905,,,,FFFFFF,1A1A1A,1.0,0.0103
+671,Troyes,Troyes,club,France,,1986,,,,0000BF,FAFAFC,0.0376,0.9572
+672,Le Havre AC,Le Havre AC,club,France,Le Havre,1884,,,,011F68,EDEDED,0.0199,0.8469
+673,AC Ajaccio,AC Ajaccio,club,France,,1910,,,,EF2F24,87CCED,0.2051,0.5445
+674,Le Mans,Le Mans,club,France,,1985,,,,D62B11,D62B11,0.1606,0.1606
+675,Caen,Caen,club,France,Caen,1913,,,,EF2F24,FE5C55,0.2051,0.2938
+676,FC Istres,FC Istres,club,France,,1920,,,,452BB3,C60000,0.0625,0.1201
+677,AS Nancy Lorraine,Nancy,club,France,Nancy,1910,,,,EF2F24,0000BF,0.2051,0.0376
+678,Valenciennes,Valenciennes,club,France,Valenciennes,1913,,,,EF2F24,6000BF,0.2051,0.0625
+679,Grenoble,Grenoble,club,France,Grenoble,1892,,,,005DA3,000000,0.1047,0.0
+680,Boulogne,Boulogne,club,France,Boulogne,1898,,,,FB2E29,FB2E29,0.2262,0.2262
+681,Arles,Arles,club,France,Arles,1912,,,,,,,
+682,Evian Thonon Gaillard,Evian,club,France,Annecy,2007,,,,FF81C1,0000BF,0.4081,0.0376
+683,Dijon FCO,Dijon FCO,club,France,Dijon,1998,,,,EF2F24,FFFFFF,0.2051,1.0
+759,Angers,Angers,club,France,Angers,1919,,,,1A1A1A,FFFFFF,0.0103,1.0
+760,GFC Ajaccio,GFC Ajaccio,club,France,Ajaccio,1910,,,,E91514,96BFDB,0.1791,0.4886
+761,SC Amiens,SC Amiens,club,France,Amiens,1901,,,,FFFFFF,1A1A1A,1.0,0.0103
+762,Nimes,Nimes,club,France,Nîmes,1937,,,,EF2F24,FFFFFF,0.2051,1.0
+763,Clermont Foot,Clermont Foot,club,France,Clermont,1984,,,,8C3140,FFFFFF,0.0814,1.0
+764,Paris FC,Paris FC,club,France,Paris,1969,,,,,,,

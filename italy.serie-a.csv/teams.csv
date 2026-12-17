@@ -1,0 +1,50 @@
+team_id,name,short_name,kind,country,city,founded_year,refounded_on,active_from,active_to,colour,alternate_colour,colour_luminance,alternate_colour_luminance
+83,Napoli,Napoli,club,Italy,Napoli,1926,,,,0677D2,FFFFFF,0.1789,1.0
+94,Juventus,Juventus,club,Italy,Torino,1897,,,,000000,E8A2B0,0.0,0.4613
+97,AS Roma,AS Roma,club,Italy,Roma,1927,,,,990A2C,F5F3E5,0.0717,0.8917
+132,Lazio,Lazio,club,Italy,Roma,1900,,,,74BDE7,FFFFFF,0.4588,1.0
+189,Internazionale,Inter,club,Italy,Milano,1908,,,,00239C,FFFFFF,0.036,1.0
+201,Atalanta,Atalanta,club,Italy,Bergamo,1907,,,,1157BF,FFFFFF,0.107,1.0
+204,AC Milan,Milan,club,Italy,Milano,1899,,,,E4002B,FFFFFF,0.1667,1.0
+214,Bologna,Bologna,club,Italy,Bologna,1909,,,,04043D,FFFFFF,0.0045,1.0
+223,Como,Como,club,Italy,Como,1907,,,,4169E1,FFFFFF,0.1666,1.0
+307,Fiorentina,Fiorentina,club,Italy,Firenze,1926,,,,4C1D84,FFFFFF,0.0408,1.0
+544,Torino,Torino,club,Italy,,2005,,,,9F0000,FFFFFF,0.0737,1.0
+581,Sampdoria,Sampdoria,club,Italy,,1946,,,,2234A4,FFFFFF,0.0548,1.0
+601,Sassuolo,Sassuolo,club,Italy,Reggio Emilia,1920,,,,0FA653,ADAEB0,0.28,0.4229
+726,Perugia,Perugia,club,Italy,Perugia,1905,,,,FF0000,FFFFFF,0.2126,1.0
+727,Udinese,Udinese,club,Italy,Udine,1896,,,,19161D,0F1C3F,0.0087,0.0129
+728,Venezia,Venezia,club,Italy,Venezia,1907,,,,000000,FFFFFF,0.0,1.0
+729,Chievo Verona,Chievo,club,Italy,Verona,1929,,,,FFFF00,000099,0.9278,0.023
+730,Brescia,Brescia,club,Italy,Brescia,1911,,,,006BB9,FFFFFF,0.1402,1.0
+731,Piacenza,Piacenza,club,Italy,Piacenza,1919,,,,FF5733,1A1A1A,0.2832,0.0103
+732,Lecce,Lecce,club,Italy,Lecce,1908,,,,FCED0B,08305D,0.8129,0.0296
+733,Parma,Parma,club,Italy,,1913,,,,19161D,FFDD30,0.0087,0.7319
+734,Hellas Verona,Verona,club,Italy,Verona,1903,,,,00239C,FFFFFF,0.036,1.0
+735,Empoli,Empoli,club,Italy,Empoli,1920,,,,005BDD,FFFFFF,0.127,1.0
+736,Modena,Modena,club,Italy,Modena,1912,,,,,,,
+737,Reggina,Reggina,club,Italy,,1914,,,,A0222D,C60000,0.0881,0.1201
+738,Siena,Siena,club,Italy,Siena,1904,,,,1A1A1A,C60000,0.0103,0.1201
+739,Ancona,Ancona,club,Italy,Ancona,1905,,,,,,,
+740,Livorno,Livorno,club,Italy,Livorno,1915,,,,A9414C,1A1A1A,0.1274,0.0103
+741,Cagliari,Cagliari,club,Italy,,1920,,,,282846,FFFFFF,0.0241,1.0
+742,Palermo,Palermo,club,Italy,Palermo,1900,,,,F9BED4,FAFAFC,0.6172,0.9572
+743,Messina,Messina,club,Italy,,1922,,,,C24B4D,C60000,0.1704,0.1201
+744,Ascoli,Ascoli,club,Italy,Ascoli Piceno,1898,,,,AA0001,AA0001,0.0855,0.0855
+745,Treviso,Treviso,club,Italy,,1909,,,,,,,
+746,Catania,Catania,club,Italy,,1908,,,,409FFF,D91B25,0.3311,0.1567
+747,Genoa,Genoa,club,Italy,,1893,,,,08305D,FFFFFF,0.0296,1.0
+748,Bari,Bari,club,Italy,Bari,1908,,,,AA0001,000000,0.0855,0.0
+749,Cesena,Cesena,club,Italy,Cesena,1940,,,,1A1A1A,000099,0.0103,0.023
+750,Novara,Novara,club,Italy,,1908,,,,0050F0,C60000,0.1203,0.1201
+751,Pescara,Pescara,club,Italy,,1936,,,,409FFF,000099,0.3311,0.023
+776,Carpi,Carpi,club,Italy,Modena,1909,,,,FFFFFF,999999,1.0,0.3185
+777,Frosinone,Frosinone,club,Italy,Frosinone,1928,,,,FACF08,FFFFFF,0.6497,1.0
+778,Crotone,Crotone,club,Italy,Crotone,1923,,,,275BA2,333755,0.1052,0.0409
+779,Benevento,Benevento,club,Italy,Benevento,1929,,,,C60000,FFFF00,0.1201,0.9278
+780,SPAL,SPAL,club,Italy,Ferrara,1907,,,,0A79CC,DDAC39,0.181,0.4517
+781,Spezia,Spezia,club,Italy,La Spezia,1906,,,,FFFFFF,1A1A1A,1.0,0.0103
+782,Salernitana,Salernitana,club,Italy,Salerno,1919,,,,990000,FFFFFF,0.0677,1.0
+783,Monza,Monza,club,Italy,Monza,1912,,,,C8142F,FFFFFF,0.1298,1.0
+784,Cremonese,Cremonese,club,Italy,Cremona,1903,,,,FF0000,FFFFFF,0.2126,1.0
+785,Pisa,Pisa,club,Italy,Pisa,1909,,,,1A1A1A,1A1A1A,0.0103,0.0103

@@ -1,0 +1,48 @@
+{{Sportivo
+|Nome = Gianluigi Buffon
+|Immagine = Gianluigi Buffon (31784615942) (cropped).jpg
+|Didascalia = Buffon con la {{Calcio Juventus|N}} nel 2016
+|Sesso = M
+|CodiceNazione = {{ITA}}
+|Disciplina = Calcio
+|Ruolo = [[Portiere (calcio)|Portiere]]
+|TermineCarriera = 2 agosto 2023
+|SquadreGiovanili = {{Carriera sportivo
+ |sport = calcio
+ |1984-1986|Canaletto|
+ |1986-1990|Perticata|
+ |1990-1991|Bonascola|
+ |1991-1995|Parma|
+}}
+|Squadre = {{Carriera sportivo
+ |sport = calcio |pos = G
+ |1995-2001|Parma|168 (-159)<ref>169 (-162) se si considera lo spareggio per l'accesso alla [[UEFA Champions League 2000-2001]] disputato il 23 maggio 2000 contro l'{{Calcio Inter|N}}.</ref>
+ |2001-2018|Juventus|509 (-380)
+ |2018-2019|PSG|17 (-18)
+ |2019-2021|Juventus|17 (-15)
+ |2021-2023|Parma|43 (-49)<ref>44 (-49) comprese le presenze nei play-off.</ref>
+}}
+|SquadreNazionali = {{Carriera sportivo
+ |1993-1994|{{NazU|CA|ITA|M|16}}|3 (-2)
+ |1995|{{NazU|CA|ITA|M|17}}|3 (-1)
+ |1994-1995|{{NazU|CA|ITA|M|18}}|3 (-1)
+ |1995-1997|{{NazU|CA|ITA|M|21}}|11 (-7)
+ |1997|{{NazU|CA|ITA|M|23}}|4 (-1)
+ |1996|{{Naz|CA|ITA||olimpica}}|0 (0)
+ |1997-2018|{{Naz|CA|ITA|M}}|176 (-146)
+}}
+|Vittorie = {{MedaglieCompetizione|Mondiali di calcio}}
+{{MedaglieOro|{{WC2|2006}}}}
+{{MedaglieCompetizione|Europei di calcio}}
+{{MedaglieArgento|{{EC2|2012}}}}
+{{MedaglieCompetizione|Confederations Cup}}
+{{MedaglieBronzo|[[FIFA Confederations Cup 2013|Brasile 2013]]}}
+{{MedaglieCompetizione|Europei di calcio Under-21}}
+{{MedaglieOro|[[Campionato europeo di calcio Under-21 1996|Spagna 1996]]}}
+{{MedaglieCompetizione|Giochi del Mediterraneo}}
+{{MedaglieOro|[[Calcio ai XIII Giochi del Mediterraneo|Bari 1997]]}}
+{{MedaglieCompetizione|Europei di calcio Under-18}}
+{{MedaglieArgento|[[Campionato europeo di calcio Under-18 1995|Grecia 1995]]}}
+{{MedaglieCompetizione|Europei di calcio Under-16}}
+{{MedaglieArgento|[[Campionato europeo di calcio Under-16 1993|Turchia 1993]]}}
+}}

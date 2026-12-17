@@ -1,0 +1,40 @@
+team_id,name,short_name,kind,country,city,founded_year,refounded_on,active_from,active_to,colour,alternate_colour,colour_luminance,alternate_colour_luminance
+1,TSV 1860 Munich,1860 Munich,club,Germany,Berlin,1860,,,,1A1A1A,1A1A1A,0.0103,0.0103
+2,Kaiserslautern,Kaiserslautern,club,Germany,Kaiserslautern,1900,,,,8C273D,1A1A1A,0.0736,0.0103
+3,Bayer Leverkusen,Leverkusen,club,Germany,Leverkusen,1904,,,,DA0308,F9FBFC,0.1499,0.9616
+4,VfL Wolfsburg,Wolfsburg,club,Germany,,1945,,,,81F733,1A1A1A,0.7143,0.0103
+5,Borussia Dortmund,Dortmund,club,Germany,Dortmund,1909,,,,FFEE00,272726,0.8241,0.0202
+6,1. FC Nürnberg,1. FC Nürnberg,club,Germany,Nürnberg,1900,,,,9F0000,1A1A1A,0.0737,0.0103
+7,Borussia Mönchengladbach,Gladbach,club,Germany,Mönchengladbach,1900,,,,FFFFFF,03915C,1.0,0.2104
+8,Bayern Munich,Bayern,club,Germany,München,1900,,,,DC052D,1A1A1A,0.1551,0.0103
+9,Energie Cottbus,Cottbus,club,Germany,Cottbus,1966,,,,CC0000,FFFF00,0.1284,0.9278
+10,Hamburg SV,Hamburg,club,Germany,Hamburg Norderstedt,1887,,,,1A26AF,1A1A1A,0.047,0.0103
+11,SC Freiburg,Freiburg,club,Germany,,1904,,,,DA0308,FFFFFF,0.1499,1.0
+12,Werder Bremen,Bremen,club,Germany,Bremen,1899,,,,03915C,FFFFFF,0.2104,1.0
+13,VfB Stuttgart,Stuttgart,club,Germany,Stuttgart,1893,,,,FFFFFF,DA0308,1.0,0.1499
+14,FC Cologne,Cologne,club,Germany,Cologne,1948,,,,FFFFFF,DA0308,1.0,0.1499
+15,St. Pauli,St. Pauli,club,Germany,Hamburg Norderstedt,1910,,,,442E23,FFFFFF,0.033,1.0
+16,Hertha Berlin,Hertha,club,Germany,Berlin,1992,,,,0000DD,091453,0.0522,0.0118
+17,Schalke 04,Schalke,club,Germany,Gelsenkirchen,1904,,,,0000DD,FFFFFF,0.0522,1.0
+18,Hansa Rostock,Hansa Rostock,club,Germany,,1965,,,,324CBA,C60000,0.0939,0.1201
+19,VfL Bochum,Bochum,club,Germany,Bochum,1938,,,,000055,AAC4F2,0.0066,0.5444
+20,Arminia Bielefeld,Bielefeld,club,Germany,,1905,,,,00599F,2C2D37,0.0965,0.0269
+21,Hannover 96,Hannover,club,Germany,Hannover,1896,,,,179D33,1A1A1A,0.2454,0.0103
+22,Eintracht Frankfurt,Frankfurt,club,Germany,Frankfurt,1899,,,,FFFFFF,272726,1.0,0.0202
+23,Mainz,Mainz,club,Germany,Mainz,1905,,,,DA0308,000055,0.1499,0.0066
+24,MSV Duisburg,MSV Duisburg,club,Germany,,1902,,,,003399,000000,0.0467,0.0
+25,Alemannia Aachen,Aachen,club,Germany,Aachen,1900,,,,1A1A1A,1A1A1A,0.0103,0.0103
+26,Karlsruher SC,Karlsruher,club,Germany,Karlsruhe,1894,,,,2563B8,2563B8,0.1278,0.1278
+27,TSG Hoffenheim,Hoffenheim,club,Germany,Sinsheim,1899,,,,003399,000055,0.0467,0.0066
+28,FC Augsburg,Augsburg,club,Germany,Augsburg,1907,,,,FFFFFF,03915C,1.0,0.2104
+29,Fortuna Düsseldorf,Düsseldorf,club,Germany,Düsseldorf,1895,,,,FFFFFF,1A1A1A,1.0,0.0103
+30,SpVgg Greuther Fürth,Greuther Fürth,club,Germany,Fürth,1903,,,,288A00,1A1A1A,0.1863,0.0103
+31,TSV Eintracht Braunschweig,TSV Eintracht Braunschweig,club,Germany,Braunschweig,1895,,,,FFDE16,1A1A1A,0.7356,0.0103
+178,RB Leipzig,RB Leipzig,club,Germany,Leipzig,2009,,,,FFFFFF,740C14,1.0,0.0403
+209,1. FC Union Berlin,Union Berlin,club,Germany,Berlin,1966,,,,DA0308,D4D4D4,0.1499,0.6584
+315,1. FC Heidenheim 1846,Heidenheim,club,Germany,Heidenheim,2007,,,,DA0308,003399,0.1499,0.0467
+752,SC Paderborn 07,Paderborn,club,Germany,Paderborn,1907,,,,0000DD,FFFFFF,0.0522,1.0
+753,FC Ingolstadt 04,Ingolstadt,club,Germany,Ingolstadt,2004,,,,E62A2A,1A1A1A,0.1865,0.0103
+754,SV Darmstadt 98,Darmstadt,club,Germany,Darmstadt,1898,,,,003399,FAFAFC,0.0467,0.9572
+757,Holstein Kiel,Holstein Kiel,club,Germany,Kiel,1900,,,,0754BA,F9FBFC,0.0993,0.9616
+758,SV Elversberg,Elversberg,club,Germany,Spiesen-Elversberg,1907,,,,000000,FFFFFF,0.0,1.0

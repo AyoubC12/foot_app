@@ -1,0 +1,46 @@
+team_id,name,short_name,kind,country,city,founded_year,refounded_on,active_from,active_to,colour,alternate_colour,colour_luminance,alternate_colour_luminance
+82,Arsenal,Arsenal,club,England,London,1886,,,,E20520,003399,0.1638,0.0467
+93,Liverpool,Liverpool,club,England,Liverpool,1892,,,,D11317,FFFFFF,0.1408,1.0
+99,Chelsea,Chelsea,club,England,London,1905,,,,144992,FFFFFF,0.0699,1.0
+100,Manchester City,Man City,club,England,,1894,,,,99C5EA,000000,0.5265,0.0
+133,Manchester United,Man United,club,England,Manchester,1878,,,,DA020E,4169E1,0.1498,0.1666
+158,Leicester City,Leicester,club,England,Leicester,1884,,,,0202FB,000000,0.0702,0.0
+159,Tottenham Hotspur,Spurs,club,England,London,1882,,,,FFFFFF,0B1426,1.0,0.0071
+207,Newcastle United,Newcastle,club,England,,1892,,,,000000,0B1B3D,0.0,0.0119
+213,Aston Villa,Aston Villa,club,England,Birmingham,1874,,,,660E36,000000,0.0341,0.0
+309,West Ham United,West Ham,club,England,London,1895,,,,7C2C3B,F1E7E0,0.064,0.8123
+320,Crystal Palace,Crystal Palace,club,England,London,1905,,,,0202FB,000000,0.0702,0.0
+483,Brighton & Hove Albion,Brighton,club,England,Falmer,1901,,,,0606FA,005F60,0.0707,0.0903
+545,Hull City,Hull,club,England,Hull,1904,,,,F28800,FFFFFF,0.3649,1.0
+559,Everton,Everton,club,England,Liverpool,1878,,,,0606FA,FFFFFF,0.0707,1.0
+583,Southampton,Southampton,club,England,Southampton,1885,,,,ED1A3B,F1EE13,0.1906,0.799
+634,Burnley,Burnley,club,England,Burnley,1882,,,,6C1D45,00FFFF,0.045,0.7874
+643,Wolverhampton Wanderers,Wolves,club,England,Wolverhampton,1877,,,,FDB913,32A8DD,0.5563,0.339
+648,Nottingham Forest,Nottm Forest,club,England,Nottingham,1865,,,,C8102E,1B3624,0.1285,0.03
+649,Sunderland,Sunderland,club,England,Sunderland,1879,,,,EB172B,FFB6C1,0.1845,0.5857
+652,AFC Bournemouth,Bournemouth,club,England,Bournemouth,1899,,,,F42727,B57EDC,0.2083,0.2991
+705,Charlton Athletic,Charlton,club,England,London,1905,,,,C8142F,020202,0.1298,0.0006
+706,Derby County,Derby,club,England,Derby,1884,,,,FFFFFF,ABEBC5,1.0,0.7211
+707,Blackburn Rovers,Blackburn,club,England,Blackburn,1875,,,,0000FA,1A1A1A,0.069,0.0103
+708,Leeds United,Leeds,club,England,Leeds,1919,,,,FFFFFF,FFCD00,1.0,0.6492
+709,Bolton Wanderers,Bolton,club,England,Bolton,1874,,,,FFFFFF,1A1A1A,1.0,0.0103
+710,Middlesbrough,Boro,club,England,,1876,,,,F42727,87CCED,0.2083,0.5445
+711,Ipswich Town,Ipswich,club,England,Ipswich,1878,,,,0000FA,F5F2DC,0.069,0.8808
+712,Fulham,Fulham,club,England,London,1879,,,,FFFFFF,CC0000,1.0,0.1284
+713,West Bromwich Albion,West Brom,club,England,West Bromwich,1878,,,,091453,FFFF00,0.0118,0.9278
+714,Birmingham City,Birmingham,club,England,,1875,,,,0000FA,FE5442,0.069,0.278
+715,Portsmouth,Portsmouth,club,England,Portsmouth,1898,,,,0000FA,1A1A1A,0.069,0.0103
+716,Norwich City,Norwich City,club,England,Norwich,1902,,,,FFFF00,1D428A,0.9278,0.0599
+717,Wigan Athletic,Wigan,club,England,Wigan,1932,,,,0000FA,1A1A1A,0.069,0.0103
+718,Sheffield United,Sheffield Utd,club,England,Sheffield,1889,,,,F42727,1D428A,0.2083,0.0599
+719,Watford,Watford,club,England,Watford,1881,,,,FFFF00,1D428A,0.9278,0.0599
+720,Reading,Reading,club,England,Reading,1871,,,,0000FA,E4C8DE,0.069,0.6308
+721,Stoke City,Stoke,club,England,Stoke-on-Trent,1863,,,,F42727,1A1A1A,0.2083,0.0103
+722,Blackpool,Blackpool,club,England,,1887,,,,F5A12D,FFFFFF,0.4509,1.0
+723,Queens Park Rangers,QPR,club,England,London,1882,,,,0000D4,1A1A1A,0.0475,0.0103
+724,Swansea City,Swansea,club,Wales,Swansea,1912,,,,FFFFFF,1D428A,1.0,0.0599
+725,Cardiff City,Cardiff,club,Wales,Cardiff,1899,,,,0000FA,C6D4DB,0.069,0.6421
+771,Huddersfield Town,Huddersfield,club,England,Huddersfield,1908,,,,0074D0,F4E874,0.1704,0.7821
+773,Brentford,Brentford,club,England,Brentford,1889,,,,F42727,0F1C3F,0.2083,0.0129
+774,Luton Town,Luton,club,England,Luton,1885,,,,FF4F00,1D428A,0.2685,0.0599
+775,Coventry City,Coventry,club,England,Coventry,1883,,,,87CCED,FFFFFF,0.5445,1.0

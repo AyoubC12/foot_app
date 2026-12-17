@@ -1,0 +1,37 @@
+{{Infobox Fußballspieler
+| kurzname                   = 
+| bildname                   = Loc-Nicca (1).jpg
+| bildunterschrift           = Alassane Pléa, 2018
+| langname                   = 
+| geburtstag                 = [[10. März]] [[1993]]
+| geburtsort                 = [[Lille]]
+| geburtsland                = [[Frankreich]]
+| sterbedatum                = 
+| sterbeort                  = 
+| sterbeland                 = 
+| größe                      = 180 cm
+| position                   = [[Stürmer (Fußball)|Sturm]]
+| jugendvereine_tabelle      =
+{{Team-Station|2008–2009|[[ES Wasquehal]]}}
+{{Team-Station|2009–2012|[[Olympique Lyon]]}}
+| vereine_tabelle            =
+{{Team-Station|2012–2014|[[Olympique Lyon]]|7 {{0}}(0)}}
+{{Team-Station|2014     |[[AJ Auxerre]]|15 {{0}}(3)|leihe=1}}
+{{Team-Station|2014–2018|[[OGC Nizza]]|112 (36)}}
+{{Team-Station|2018–2025|[[Borussia Mönchengladbach]]|209 (58)}}
+{{Team-Station|2025–    |[[PSV Eindhoven]]|2 {{0}}(0)}}
+| nationalmannschaft_tabelle =
+{{Team-Station|2010|[[Französische Fußballnationalmannschaft (U-18-Junioren)|Frankreich U18]]|3 (1)}}
+{{Team-Station|2011–2012|[[Französische Fußballnationalmannschaft (U-19-Junioren)|Frankreich U19]]|15 (2)}}
+{{Team-Station|2012–2013|[[Französische Fußballnationalmannschaft (U-20-Männer)|Frankreich U20]]|6 (3)}}
+{{Team-Station|2014|[[Französische Fußballnationalmannschaft (U-21-Männer)|Frankreich U21]]|1 (0)}}
+{{Team-Station|2018|[[Französische Fußballnationalmannschaft|Frankreich]]|1 (0)}}
+| trainer_tabelle =
+| lgupdate = 30 September 2025
+| nmupdate =
+}}
+'''Alassane „Lasso“ Pléa''' (* [[10. März]] [[1993]] in [[Lille]]) ist ein [[Frankreich|französischer]] [[Fußball]]spieler. Der [[Stürmer (Fußball)|Stürmer]] steht bei der [[PSV Eindhoven]] unter Vertrag.
+
+== Karriere ==
+=== Vereine ===
+Pléa, dessen Wurzeln in [[Mali]] liegen<ref>{{Webarchiv |url=https://niarela.net/sports/france-ou-mali-alassane-plea-a-fait-son-choix |text=France ou Mali : Alass

@@ -1,0 +1,20 @@
+match_id,fact,value_before,value_after,applied_at
+58186,result,1-1,1-1,build
+58311,half_time,0-0,0-0,build
+58331,half_time,2-0,2-0,build
+58379,half_time,0-1,0-1,build
+58591,result,0-2,0-2 awarded (on the pitch 0-2),build
+58926,result,2-0,2-0,build
+59459,stage,,play-off,build
+59460,stage,,play-off,build
+59855,half_time,0-1,0-1,build
+59863,half_time,1-1,1-1,build
+59883,half_time,1-1,1-1,build
+59912,half_time,1-2,1-2,build
+60225,result,1-2,1-2,build
+60374,half_time,0-2,0-2,build
+60612,half_time,1-1,1-1,build
+61760,half_time,2-1,2-1,build
+61925,half_time,1-2,1-2,build
+62643,half_time,2-1,2-1,build
+63659,result,2-1,0-3 awarded (on the pitch 2-1),build

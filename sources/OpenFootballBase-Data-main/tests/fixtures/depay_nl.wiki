@@ -1,0 +1,38 @@
+{{Infobox voetballer
+| spelernaam                  = Memphis
+| volledigenaam               = Memphis Depay
+| afbeelding                  = Memphis Depay Barca 2021.jpg
+| onderschrift                = Memphis bij Barcelona, 2021
+| geboortedatum               = [[13 februari]] [[1994]]
+| geboortestad                = [[Moordrecht]]
+| geboorteland                = {{NL}}
+| overlijddatum               = 
+| stadvanoverlijden           = 
+| landvanoverlijden           = 
+| nationaliteit               = [[Nederland]]se
+| lengte                      = 178
+| been                        = [[Rechtsvoetig|Rechts]]
+| positie                     = [[Aanvaller (voetbal)|Aanvaller]]
+| gestopt                     = 
+| huidigeclub                 = {{BR-VLAG}} [[SC Corinthians Paulista|Corinthians]]
+| rugnummer                   = 10
+| functie                     = 
+| contracttot                 = 31 december 2028
+| verhuurdtot                 = 
+| jeugdjaren                  = 2000–2003 <br /> 2003–2006 <br /> 2006–2011
+| jeugdteams                  = {{NL-VLAG}} [[VV Moordrecht|Moordrecht]] <br /> {{NL-VLAG}} [[Sparta Rotterdam]] <br /> {{NL-VLAG}} [[PSV (voetbalclub)|PSV]]
+| seizoen                     = 2011–2015 <br /> 2015–2017 <br /> 2017–2021 <br /> 2021–2023 <br /> 2023–2024 <br /> 2024–
+| club                        = {{NL-VLAG}} [[PSV (voetbalclub)|PSV]] <br /> {{EN-VLAG}} [[Manchester United FC|Manchester United]] <br /> {{FR-VLAG}} [[Olympique Lyonnais]] <br /> {{ES-VLAG}} [[FC Barcelona]] <br /> {{ES-VLAG}} [[Atlético Madrid]] <br /> {{BR-VLAG}} [[SC Corinthians Paulista|Corinthians]]
+| wedstr(goals)               = 90{{0}}(39) <br /> 33{{0|00}}(2) <br /> 139{{0}}(63) <br /> 30{{0}}(13) <br /> 31{{0|00}}(9) <br /> 58{{0}}(16)
+| interlandjaren              = 2008 <br /> 2009 <br /> 2010–2011 <br /> 2011–2013 <br /> 2013 <br /> 2013–
+| interlandteam               = {{NL-VLAG}} [[Nederlands voetbalelftal onder 15 (mannen)|Nederland –15]] <br /> {{NL-VLAG}} [[Nederlands voetbalelftal onder 16 (mannen)|Nederland –16]] <br /> {{NL-VLAG}} [[Nederlands voetbalelftal onder 17 (mannen)|Nederland –17]] <br /> {{NL-VLAG}} [[Nederlands voetbalelftal onder 19 (mannen)|Nederland –19]] <br /> {{NL-VLAG}} [[Nederlands voetbalelftal onder 21 (mannen)|Nederland –21]] <br /> {{NEDf}}
+| interlandwedstrijden(goals) = 4{{0|00}}(2) <br /> 6{{0|00}}(2) <br /> 17{{0|00}}(8) <br /> 8{{0|00}}(7) <br /> 7{{0|00}}(0) <br /> 112{{0}}(55)
+| trainersjaren               = 
+| getraindeclubs              = 
+| bestuursjaren               = 
+| bestuurlijkefuncties        = 
+| clubupdate                  = 28 mei 2026
+| landupdate                  = 30 juni 2026
+}}
+
+Texte.

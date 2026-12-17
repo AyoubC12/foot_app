@@ -1,0 +1,102 @@
+venue_id,name,city,country,capacity,home_team_id
+120,Grand Stade Lille Metropole,,,,76
+134,Stade Louis II,Monaco,France,18523,92
+146,Parc des Princes,Paris,France,47930,102
+195,Stade de Gerland,Lyon,France,,139
+218,Groupama Stadium,Lyon,France,,139
+238,Allianz Riviera,Nice,France,36178,176
+278,Decathlon Arena - Stade Pierre-Mauroy,Lille,France,50000,76
+280,Roazhon Park,Rennes,France,31127,202
+283,Orange Vélodrome,Marseille,France,67394,203
+285,Stade de France,Saint-Denis,France,,211
+291,Stade Félix Bollaert-Delélis,Lens,France,38223,211
+295,Stade Municipal de Roudourou,Guingamp,France,18250,558
+306,Stade Vélodrome,Marseille,France,67394,203
+311,Stade Bollaert-Delelis,Lens,France,38223,211
+368,Stade du Hainaut,Valenciennes,France,25000,678
+423,Stade de la Meinau,Strasbourg,France,26109,324
+658,Stade Geoffroy-Guichard,Saint-Etienne,France,41965,553
+693,Stade Atlantique,Bordeaux,France,42566,580
+767,La Beaujoire-Louis-Fonteneau,Nantes,France,35318,646
+768,Stadium de Toulouse,Toulouse,France,33150,647
+789,Parc Lescure,,France,,580
+790,Parc de Princes,,France,47930,102
+791,Armand-Cesari-Furiani Stadium,,France,16000,664
+792,Felix-Bollaert Stadium,,France,38223,211
+793,Le Moustoir,,France,19010,666
+794,Louis II Stadium,,France,18523,92
+795,La Mosson,,France,32900,669
+796,Route du Lorient Stadium,,France,,202
+797,Stade l'Aube,,France,20400,671
+798,Velodrome,,France,67394,203
+799,La Beaujoire-Louis-Fonteneau Stadium,,France,35318,646
+800,Abbe-Deschamps,,France,18541,670
+801,Municipal du Roudourou,,France,18250,558
+802,Grimonprez-Jooris,,France,,76
+803,Gerland Stadium,,France,,139
+804,Saint-Symphorien Stadium,,France,26671,667
+805,Auguste-Bonal,,France,20025,668
+806,Dugauguez,,France,23189,665
+807,Municipal De Gerland,,France,,139
+808,Saint-Symphorien ,,France,26671,667
+809,La Beaujoire,,France,35318,646
+810,Route de Lorient ,,France,,202
+811,Du Roudourou,,France,18250,558
+812,Yves-Allainmat,,France,,666
+813,Louis-Duguaguez,,France,23189,665
+814,Felix-Bollaert ,,France,38223,211
+815,Stade Municipal du Ray,Nice,France,,176
+816,La Meinau,,France,26109,324
+817,Francois-Coty ,,France,,673
+818,Jules-Dechasseaux,,France,,672
+819,Geoffroy-Guichard,,France,41965,553
+820,Michel-d'Ornano,,France,21068,675
+821,Lille Metropole,,,,76
+822,Stade Grimonprez-Jooris,,France,,76
+823,Marcel-Picot,,France,20087,677
+824,Leon Bollee,,France,,674
+825,Brabrand Stadion,,France,,139
+826,Arke Stadion,,Netherlands,,282
+827,Het Zuiderpark,,Netherlands,,670
+828,Stade de la Route-de-Lorient,,,,202
+829,Stade Marcel-Picot,Nancy,France,20087,677
+831,Stade Jacques-Chaban-Delmas,Bordeaux,France,,580
+833,Stade Louis-Dugauguez,Sedan,France,23189,665
+834,Stade du Moustoir - Yves Allainmat,Lorient,France,19010,666
+835,Stade Bonal,Montbéliard,France,20025,668
+836,Stade de l'Aube,,France,20400,671
+837,Stade Nungesser,Valenciennes,France,,678
+838,Stadium Lille Métropole,Lille,France,50000,76
+839,Stadium Vélodrome,,,67394,203
+840,Stade Michel-d'Ornano,Caen,France,21068,675
+841,Stade Saint-Symphorien,Metz,France,26671,667
+842,Stade Jules-Deschaseaux,Le Havre,,,672
+843,Stade des Alpes,Grenoble,France,20068,679
+844,Stade de la Mosson,Montpellier,France,32900,669
+845,Stade de la Libération,Boulogne,France,6600,680
+846,Stade du Ray,,,,176
+848,Stade Francis-Le Blé,Brest,France,15097,216
+849,Stade Fernand-Fournier,Arles,,,681
+850,Stade Michel-Moretti,Ajaccio,France,10660,673
+851,Stade Gaston-Gérard,Dijon,France,15995,683
+852,Parc des Sports,Annecy,France,15714,682
+853,Stade Auguste-Delaune II,Reims,France,21684,660
+854,Stade Armand-Cesari,Furiani,France,16000,664
+855,Stade Jean-Laville,Gueugnon,France,,664
+856,Chaban-Delmas,,France,,580
+857,Auguste Delaune,,France,21684,660
+858,Armand-Cesari-Furiani,,France,16000,664
+1512,Stade Charlety,,,20000,764
+1648,Stade Marie-Marvingt,Le Mans,France,25000,674
+1650,Stade Océane,Le Havre,France,33000,672
+1861,Stade Crédit Agricole de la Licorne,Amiens,France,12097,761
+1979,Stade de la Beaujoire,Nantes,France,35318,646
+2021,Stade de l'Abbé-Deschamps,Auxerre,France,18541,670
+2022,Altrad Stadium,,,,669
+2023,Stade Parsemain,Fos-Sur-Mer,France,,664
+2024,Stade Raymond Kopa,Angers,France,18000,759
+2025,Stade Ange-Casanova,Ajaccio,France,6000,760
+2026,Stade des Costières,Nîmes,France,18482,762
+2027,Stade Gabriel-Montpied,Clermont,France,11980,763
+2028,Stade Jean Bouin,Paris,France,,764
+2029,Stadium Municipal de Toulouse,Toulouse,France,33150,647

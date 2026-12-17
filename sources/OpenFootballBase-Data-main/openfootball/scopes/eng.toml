@@ -1,0 +1,21 @@
+code = "ENG"
+name_en = "England"
+name_fr = "Angleterre"
+
+# Langues des pages « saison du club », dans l'ordre : la langue du pays d'abord, l'anglais en secours.
+# Une langue sans analyseur (es, de) est ignorée : elle est listée pour le jour où elle sera ajoutée.
+langs = ["en", "it", "fr"]
+
+[competition]
+code = "ENG-PL"
+name_en = "Premier League"
+name_fr = "Premier League"
+level = 1
+
+[[team_count]]
+from = 2000
+n = 20
+
+[[team_count]]
+from = 2010
+n = 20

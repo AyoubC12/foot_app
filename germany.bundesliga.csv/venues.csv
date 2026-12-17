@@ -1,0 +1,84 @@
+venue_id,name,city,country,capacity,home_team_id
+1,Olympic Stadium,,Germany,15000,1
+2,BayArena,Leverkusen,Germany,30210,3
+3,Westfalen Stadium,,Germany,81359,5
+4,Stadium Bokelberg,,Germany,,7
+5,Stadium 'Der Freundschaft',,Germany,22528,9
+6,Dreisamstadion ,,Germany,24000,11
+7,Gottlieb-Daimler Satdium,,Germany,,13
+8,Wilhem-Koch-Stadion,,Germany,29546,15
+9,Mungersdorfer Stadium,,Germany,46195,14
+10,"Volksparkstadion, Marl",Hamburg,Germany,57000,10
+11,Ostseestadion,,Germany,29000,18
+12,Olympia Stadium,,Germany,,16
+13,Weserstadion,Bremen,Germany,42500,12
+14,VFL Stadium ,,Germany,,4
+15,Fritz-Walter Stadium,,Germany,49780,2
+16,Frankenstadion,Nuremberg,Germany,,6
+17,Millerntor Stadium,,Germany,29546,15
+18,Olympiastadion Berlin,Berlin,Germany,,16
+19,Arena Auf Schalke,,Germany,62271,17
+20,VFL-Stadion,,Germany,,4
+21,Mungersdorfer Stadion,,Germany,46195,14
+22,Westfalenstadion,Dortmund,Germany,81359,5
+23,LEAG Energie Stadion,Cottbus,Germany,22528,9
+24,Gottlieb-Daimler Stadion,Stuttgart,Germany,,13
+25,Fritz-Walter Stadion,Kaiserslautern,Germany,49780,2
+26,Almstadion,,Germany,27300,20
+27,Niedersachsenstadion,Hannover,Germany,49000,21
+28,Ruhr Stadium,,Germany,29299,19
+29,Volkswagen Arena,,,30000,4
+30,Waldstadion,Frankfurt,Germany,51500,22
+31,Bruchwegstadion,Mainz,Germany,,23
+32,Schuco-Arena,,Germany,,20
+33,Ruhrstadion,,Germany,29299,19
+34,AOL-Arena,Hamburg,Germany,,10
+35,BORUSSIA-PARK,Mönchengladbach,Germany,59749,7
+36,Heinz von Heiden-Arena,Hannover,Germany,,21
+37,badenova-Stadion,,Germany,34700,11
+38,Arena AufSchalke,Gelsenkirchen,Germany,62271,17
+39,Allianz Arena,München,Germany,75024,8
+40,Rhein Energie Stadion,Cologne,Germany,46195,14
+41,Wedaustadion,,Germany,,24
+42,Commerz Bank Arena,,Germany,,22
+43,Signal Iduna Park,Dortmund,Germany,,5
+44,VELTINS-Arena,Gelsenkirchen,Germany,62271,17
+45,Imtech Arena,,,,10
+46,Mercedes-Benz Arena,,,,13
+47,HDI-Arena,,,,21
+48,Grundig Stadion,,,50000,6
+49,Tivoli,Aachen,Germany,32960,25
+50,Commerzbank Arena,,,,22
+51,SchücoArena,,,,20
+52,Vonovia Ruhrstadion,Bochum,Germany,29299,19
+53,BBBank Wildpark,Karlsruhe,Germany,33180,26
+54,Schauinsland-Reisen-Arena,,,31500,24
+55,Carl-Benz-Stadion,Mannheim,Germany,,27
+56,RheinEnergieStadion,Cologne,Germany,46195,14
+57,WIRSOL Rhein-Neckar-Arena,,,30150,27
+58,ESPRIT arena,,,,3
+59,Max-Morlock-Stadion,Nürnberg,Germany,50000,6
+60,PreZero Arena,Sinsheim,Germany,30150,27
+61,Deutsche Bank Park,Frankfurt,Germany,,22
+62,WWK Arena,Augsburg,Germany,30660,28
+63,Volksparkstadion,Hamburg Norderstedt,Germany,57000,10
+64,Millerntor-Stadion,Hamburg Norderstedt,Germany,29546,15
+65,MHPArena,Stuttgart,Germany,60058,13
+66,MEWA ARENA,Mainz,Germany,34034,23
+67,Merkur Spiel-Arena,Düsseldorf,Germany,66500,29
+68,Playmobil-Stadion,,,,30
+69,impuls arena,,,30660,28
+70,easyCredit Stadion,,Germany,50000,6
+71,Rhein-Neckar Arena,,,30150,27
+72,Espirit Arena,,,66500,29
+73,Sportpark Ronhof | Thomas Sommer,Fürth,Germany,,30
+74,Eintracht-Stadion,Braunschweig,Germany,24406,31
+125,Red Bull Arena,Leipzig,Germany,42000,178
+411,Voith-Arena,Heidenheim,Germany,10001,315
+582,Europa-Park Stadion,Freiburg im Breisgau,Germany,34700,11
+766,Stadion An der Alten Försterei,Berlin,Germany,21704,209
+1209,Home Deluxe Arena,Paderborn,Germany,15000,752
+1210,Merck-Stadion am Böllenfalltor,Darmstadt,Germany,19000,754
+1211,Audi Sportpark,Ingolstadt,Germany,15000,753
+1212,Holstein-Stadion,Kiel,Germany,15034,757
+1213,URSAPHARM-Arena an der Kaiserlinde,Spiesen-Elversberg,Germany,10000,758

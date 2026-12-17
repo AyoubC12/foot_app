@@ -1,0 +1,50 @@
+{{Ébauche|footballeur autrichien}}
+{{Infobox Footballeur
+ | image               = 
+ | taille image        = 
+ | légende             = 
+ | nom                 = Roman Mählich
+ | nationalité         = {{AUT-d}} [[Autriche|Autrichien]]
+ | période pro         = [[1988 en football|1988]]-[[2008 en football|2008]]
+ | date de naissance   = {{date de naissance|17|septembre|1971|âge=oui}}
+ | lieu de naissance   = [[Vienne (Autriche)|Vienne]] ([[Autriche]])
+ | date de décès       = 
+ | lieu de décès       = 
+ | taille              = {{Taille|m=1.72}}
+ | club actuel         = 
+ | numéro en club      = 
+ | position            = [[Milieu de terrain]] puis [[Entraîneur (football)|entraîneur]]
+ | parcours junior     = {{parcours junior
+        |[[1978 en football|1978]]-[[1988 en football|1988]]|{{AUT-d}} Citizen Kagran
+        |[[1988 en football|1988]]-[[1989 en football|1989]]|{{AUT-d}} [[Wiener Sport-Club|Wiener SC]]
+	}}
+ | parcours pro        = {{parcours pro
+        |[[1989 en football|1989]]-[[1994 en football|1994]]|{{AUT-d}} [[Wiener Sport-Club|Wiener SC]]|
+        |[[1994 en football|1994]]-[[1995 en football|1995]]|{{AUT-d}} [[FC Tirol Innsbruck|Tirol Innsbruck]]|
+        |[[1995 en football|1995]]-[[2003 en football|2003]]|{{AUT-d}} [[SK Sturm Graz|Sturm Graz]]|
+        |[[2003 en football|2003]]-[[2004 en football|2004]]|{{nobr|{{AUT-d}} SC Untersiebenbrunn}}|
+        |[[2005 en football|2005]]-[[2006 en football|2006]]|{{AUT-d}} [[FK Austria Vienne|Austria Vienne]] II|
+        |[[2007 en football|2007]]|{{AUT-d}} [[ASK Schwadorf]]|
+        |[[2008 en football|2008]]|{{AUT-d}} SV Wienerberger|
+        |[[2008 en football|2008]]|{{AUT-d}} SCU Kilb|
+        |[[2009 en football|2009]]|{{AUT-d}} SC Lassee|
+	}}
+ | sélection nationale = {{parcours national	
+        |[[1992 en football|1992]]-[[2002 en football|2002]] |{{AUT football}}| {{0}}20 {{0}}(0)
+	}}
+ |carrière entraîneur = {{trois colonnes
+     | [[2009 en football|2009]] | {{AUT-d}} [[SC-ESV Parndorf]] | 
+     | [[2009 en football|2009]]-[[2012 en football|2012]] | {{AUT-d}} SC Lassee | 
+     | [[2012 en football|2012]]-[[2013 en football|2013]] | {{AUT-d}} SC Mannsdorf | 
+     | [[2014 en football|2014]]-[[2015 en football|2015]] | {{AUT-d}} SV St. Margarethen | 
+     | [[2015 en football|2015]] | {{AUT-d}} [[FK Austria Vienne|Austria Vienne]] II | 
+     | [[2016 en football|2016]]-[[2017 en football|2017]] | {{AUT-d}} [[FK Austria Vienne|Austria Vienne]] II | <small>adjoint</small>
+     | [[2017 en football|2017]]-[[2018 en football|2018]] | {{AUT-d}} [[SC Wiener Neustadt|Wiener Neustadt]] | 
+     | [[2018 en football|2018]]-[[2019 en football|2019]] | {{AUT-d}} [[SK Sturm Graz|Sturm Graz]] | 
+     | [[2019 en football|2019]]-[[2020 en football|2020]] | {{AUT-d}} [[SC Austria Lustenau|Austria Lustenau]] | 
+                         }}
+}}
+
+'''Roman Mählich''' est un [[football]]eur [[Autriche|autrichien]] né le {{date|1|septembre|1971}} à [[Vienne (Autriche)|Vienne]], qui évolue au poste de [[Dispositifs tactiques en football|milieu de terrain]] au SV Wienerberger et en [[équipe d'Autriche de football|équipe d'Autriche]].
+
+Mählich n'a marqué aucun but lors de ses vingt sélections avec l'[[équipe d'Autriche de football|équipe d'Autriche]] entre 1992 et 2002.

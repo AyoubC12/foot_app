@@ -1,0 +1,6 @@
+match_id,fact,value_before,value_after,applied_at
+49220,half_time,0-3,0-3,build
+49228,result,1-1,2-1,build
+49287,result,1-0,2-0,build
+51668,result,1-2,1-2,build
+52689,half_time,1-0,1-0,build

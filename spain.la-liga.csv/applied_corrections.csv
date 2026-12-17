@@ -1,0 +1,327 @@
+match_id,fact,value_before,value_after,applied_at
+38475,half_time,1-0,1-0,build
+38807,half_time,0-1,0-1,build
+39126,result,5-0,5-0,build
+40322,half_time,2-0,2-0,build
+40327,half_time,0-1,0-1,build
+40334,half_time,1-1,1-1,build
+40344,half_time,0-1,0-1,build
+40358,half_time,1-0,1-0,build
+40371,half_time,2-1,2-1,build
+40381,half_time,2-0,2-0,build
+40693,half_time,1-1,1-1,build
+40963,result,1-2,1-2,build
+41184,half_time,0-3,0-3,build
+41355,half_time,1-0,1-0,build
+41406,half_time,1-0,1-0,build
+41419,half_time,1-1,1-1,build
+41435,half_time,0-1,0-1,build
+41436,half_time,0-1,0-1,build
+41456,half_time,1-0,1-0,build
+42215,goal,,goal 88' Rubén Castro,build
+42215,result,0-0,0-1,build
+42215,sheet,,Abel started=1,build
+42215,sheet,,Allan Nyom started=1,build
+42215,sheet,,Alvaro Vadillo started=1,build
+42215,sheet,,Beñat started=1,build
+42215,sheet,,Carlos Martins started=0,build
+42215,sheet,,Casto started=1,build
+42215,sheet,,Dani Benítez started=1,build
+42215,sheet,,Diego Mainz started=1,build
+42215,sheet,,Guilherme Siqueira started=1,build
+42215,sheet,,Hassan Yebda started=0,build
+42215,sheet,,Iriney started=1,build
+42215,sheet,,Jaime Romero started=1,build
+42215,sheet,,Javier Chica started=1,build
+42215,sheet,,Jefferson Montero started=1,build
+42215,sheet,,Jorge Molina started=0,build
+42215,sheet,,Jose Dorado started=1,build
+42215,sheet,,Manuel Lucena started=1,build
+42215,sheet,,Mario started=1,build
+42215,sheet,,Mikel Rico started=1,build
+42215,sheet,,Nacho started=1,build
+42215,sheet,,Noe Pamarot started=1,build
+42215,sheet,,Odion Ighalo started=1,build
+42215,sheet,,Roberto started=1,build
+42215,sheet,,Rubén Castro started=1,build
+42215,sheet,,Salva Sevilla started=1,build
+42235,goal,,goal 56' Ikechukwu Uche,build
+42235,result,0-0,1-0,build
+42235,sheet,,Abel started=0,build
+42235,sheet,,Alex Geijo started=0,build
+42235,sheet,,Allan Nyom started=1,build
+42235,sheet,,Borja Valero started=1,build
+42235,sheet,,Bruno started=1,build
+42235,sheet,,Cani started=1,build
+42235,sheet,,Carlos Marchena started=1,build
+42235,sheet,,Carlos Martins started=1,build
+42235,sheet,,Cesar Sanchez started=1,build
+42235,sheet,,Cristian Zapata started=1,build
+42235,sheet,,Dani Benítez started=1,build
+42235,sheet,,Diego Mainz started=1,build
+42235,sheet,,Franco Jara started=1,build
+42235,sheet,,Giuseppe Rossi started=1,build
+42235,sheet,,Guilherme Siqueira started=1,build
+42235,sheet,,Hassan Yebda started=1,build
+42235,sheet,,Ikechukwu Uche started=1,build
+42235,sheet,,Javier Camuñas started=0,build
+42235,sheet,,Jonathan de Guzmán started=0,build
+42235,sheet,,José Catalá started=1,build
+42235,sheet,,Marco Ruben started=1,build
+42235,sheet,,Mario started=1,build
+42235,sheet,,Mateo Musacchio started=1,build
+42235,sheet,,Mikel Rico started=0,build
+42235,sheet,,Moisés Hurtado started=1,build
+42235,sheet,,Nilmar started=0,build
+42235,sheet,,Pape Diakhate started=1,build
+42235,sheet,,Roberto started=1,build
+42259,goal,,goal 29' Raul García,build
+42259,goal,,goal 64' Fran Rico,build
+42259,result,0-0,1-1,build
+42259,sheet,,Alex Geijo started=0,build
+42259,sheet,,Allan Nyom started=1,build
+42259,sheet,,Andrés started=1,build
+42259,sheet,,Carlos Martins started=1,build
+42259,sheet,,Damia started=1,build
+42259,sheet,,Dani Benítez started=1,build
+42259,sheet,,Diego Mainz started=1,build
+42259,sheet,,Fran Rico started=0,build
+42259,sheet,,Franco Jara started=1,build
+42259,sheet,,Guilherme Siqueira started=1,build
+42259,sheet,,Hassan Yebda started=1,build
+42259,sheet,,Ibrahima Balde started=0,build
+42259,sheet,,Ikechukwu Uche started=1,build
+42259,sheet,,Jaime Romero started=0,build
+42259,sheet,,Javad Nekounam started=0,build
+42259,sheet,,Javier Calleja started=0,build
+42259,sheet,,Kike Sola started=1,build
+42259,sheet,,Marc Bertrán started=1,build
+42259,sheet,,Miguel Flano started=1,build
+42259,sheet,,Moisés Hurtado started=1,build
+42259,sheet,,Nino started=1,build
+42259,sheet,,Patxi Punal started=1,build
+42259,sheet,,Raul García started=1,build
+42259,sheet,,Roberto started=1,build
+42259,sheet,,Roland Lamah started=1,build
+42259,sheet,,Ruben Parraga started=1,build
+42259,sheet,,Ruben started=1,build
+42259,sheet,,Álvaro Cejudo started=1,build
+42277,half_time,0-0,0-0,build
+42293,goal,,goal 33' Xavi,build
+42293,result,0-0,0-1,build
+42293,sheet,,Abel started=1,build
+42293,sheet,,Alex Geijo started=0,build
+42293,sheet,,Allan Nyom started=1,build
+42293,sheet,,Andrés Iniesta started=0,build
+42293,sheet,,Cesc Fàbregas started=1,build
+42293,sheet,,Dani Alves started=1,build
+42293,sheet,,Dani Benítez started=1,build
+42293,sheet,,David Villa started=0,build
+42293,sheet,,Diego Mainz started=1,build
+42293,sheet,,Eric Abidal started=1,build
+42293,sheet,,Fran Rico started=1,build
+42293,sheet,,Guilherme Siqueira started=1,build
+42293,sheet,,Ikechukwu Uche started=1,build
+42293,sheet,,Inigo Lopez started=1,build
+42293,sheet,,Isaac Cuenca started=1,build
+42293,sheet,,Jaime Romero started=1,build
+42293,sheet,,Javier Mascherano started=1,build
+42293,sheet,,Lionel Messi started=1,build
+42293,sheet,,Maxwell started=1,build
+42293,sheet,,Mikel Rico started=1,build
+42293,sheet,,Pedro started=1,build
+42293,sheet,,Roberto started=1,build
+42293,sheet,,Sergio Busquets started=1,build
+42293,sheet,,Seydou Keita started=0,build
+42293,sheet,,Victor Valdes started=1,build
+42293,sheet,,Xavi started=1,build
+42293,sheet,,Yohan Mollo started=0,build
+42318,half_time,0-0,0-0,build
+42339,goal,,goal 32' Inigo Lopez,build
+42339,result,0-0,0-1,build
+42339,sheet,,Abel started=0,build
+42339,sheet,,Alex Geijo started=0,build
+42339,sheet,,Allan Nyom started=1,build
+42339,sheet,,Ander Herrera started=1,build
+42339,sheet,,Ander Iturraspe started=1,build
+42339,sheet,,Andoni Iraola started=1,build
+42339,sheet,,Carlos Martins started=1,build
+42339,sheet,,Dani Benítez started=0,build
+42339,sheet,,David Lopez started=0,build
+42339,sheet,,Fernando Amorebieta started=1,build
+42339,sheet,,Fernando Llorente started=1,build
+42339,sheet,,Franco Jara started=1,build
+42339,sheet,,Gorka Iraizoz started=1,build
+42339,sheet,,Guilherme Siqueira started=1,build
+42339,sheet,,Hassan Yebda started=1,build
+42339,sheet,,Igor Gabilondo started=0,build
+42339,sheet,,Ikechukwu Uche started=1,build
+42339,sheet,,Iker Muniain started=1,build
+42339,sheet,,Inigo Lopez started=1,build
+42339,sheet,,Inigo Perez started=0,build
+42339,sheet,,Javi Martínez started=1,build
+42339,sheet,,Jon Aurtenetxe started=1,build
+42339,sheet,,Markel Susaeta started=1,build
+42339,sheet,,Mikel Rico started=1,build
+42339,sheet,,Odion Ighalo started=1,build
+42339,sheet,,Pape Diakhate started=1,build
+42339,sheet,,Roberto started=1,build
+42339,sheet,,Óscar de Marcos started=1,build
+42351,goal,,goal 45' Odion Ighalo,build
+42351,result,0-0,1-0,build
+42351,sheet,,Abel started=0,build
+42351,sheet,,Abraham started=1,build
+42351,sheet,,Adam Pinter started=1,build
+42351,sheet,,Alex Geijo started=0,build
+42351,sheet,,Carlos Martins started=1,build
+42351,sheet,,Dani Benítez started=0,build
+42351,sheet,,David Cortes started=1,build
+42351,sheet,,Edu Oriol started=0,build
+42351,sheet,,Franco Jara started=1,build
+42351,sheet,,Franco Zuculini started=1,build
+42351,sheet,,Guilherme Siqueira started=1,build
+42351,sheet,,Hassan Yebda started=1,build
+42351,sheet,,Hélder Postiga started=1,build
+42351,sheet,,Ikechukwu Uche started=1,build
+42351,sheet,,Inigo Lopez started=1,build
+42351,sheet,,Jorge Orti started=0,build
+42351,sheet,,Leonardo Ponzio started=1,build
+42351,sheet,,Luis García started=1,build
+42351,sheet,,Maurizio Lanzaro started=1,build
+42351,sheet,,Mikel Rico started=1,build
+42351,sheet,,Odion Ighalo started=1,build
+42351,sheet,,Pablo Barrera started=1,build
+42351,sheet,,Pape Diakhate started=1,build
+42351,sheet,,Roberto started=1,build
+42351,sheet,,Ruben Micael started=1,build
+42351,sheet,,Ángel Lafita started=1,build
+42359,goal,,goal 78' Javier Casquero,build
+42359,result,0-0,1-0,build
+42359,sheet,,Abdelaziz Barrada started=1,build
+42359,sheet,,Abel started=1,build
+42359,sheet,,Adrian Colunga started=0,build
+42359,sheet,,Alex Geijo started=0,build
+42359,sheet,,Allan Nyom started=1,build
+42359,sheet,,Cata Diaz started=1,build
+42359,sheet,,Dani Guiza started=0,build
+42359,sheet,,David Cortes started=0,build
+42359,sheet,,Diego Castro started=1,build
+42359,sheet,,Franco Jara started=1,build
+42359,sheet,,Guilherme Siqueira started=1,build
+42359,sheet,,Hassan Yebda started=1,build
+42359,sheet,,Ikechukwu Uche started=1,build
+42359,sheet,,Inigo Lopez started=1,build
+42359,sheet,,Javier Casquero started=0,build
+42359,sheet,,Juan Valera started=1,build
+42359,sheet,,Mane started=1,build
+42359,sheet,,Medhi Lacen started=1,build
+42359,sheet,,Michel started=1,build
+42359,sheet,,Miguel Ángel Moyá started=1,build
+42359,sheet,,Mikel Rico started=1,build
+42359,sheet,,Miku started=1,build
+42359,sheet,,Moisés Hurtado started=0,build
+42359,sheet,,Noe Pamarot started=1,build
+42359,sheet,,Odion Ighalo started=1,build
+42359,sheet,,Pablo Sarabia started=1,build
+42359,sheet,,Rafa started=1,build
+42359,sheet,,Roberto started=1,build
+42369,goal,,goal 45' Abel,build
+42369,goal,,goal 60' Arouna Kone,build
+42369,goal,,penalty_goal 35' Guilherme Siqueira,build
+42369,result,0-0,2-1,build
+42369,sheet,,Abel started=1,build
+42369,sheet,,Allan Nyom started=1,build
+42369,sheet,,Arouna Kone started=1,build
+42369,sheet,,Carlos Martins started=0,build
+42369,sheet,,Dani Benítez started=0,build
+42369,sheet,,Fran Rico started=1,build
+42369,sheet,,Franco Jara started=1,build
+42369,sheet,,Guilherme Siqueira started=1,build
+42369,sheet,,Gustavo Munúa started=1,build
+42369,sheet,,Ikechukwu Uche started=1,build
+42369,sheet,,Inigo Lopez started=1,build
+42369,sheet,,Jaime Romero started=0,build
+42369,sheet,,Javi Venta started=1,build
+42369,sheet,,Javier Farinos started=1,build
+42369,sheet,,Jose Barkero started=1,build
+42369,sheet,,Juanfran started=1,build
+42369,sheet,,Juanlu started=1,build
+42369,sheet,,Mikel Rico started=1,build
+42369,sheet,,Nabil El Zhar started=0,build
+42369,sheet,,Nano started=1,build
+42369,sheet,,Odion Ighalo started=1,build
+42369,sheet,,Pape Diakhate started=1,build
+42369,sheet,,Roberto started=1,build
+42369,sheet,,Ruben Suarez started=0,build
+42369,sheet,,Sergio Ballesteros started=1,build
+42369,sheet,,Valdo started=1,build
+42369,sheet,,Vicente Iborra started=0,build
+42369,sheet,,Xavi Torres started=1,build
+42376,goal,,goal 19' Karim Benzema,build
+42376,goal,,goal 22' Mikel Rico,build
+42376,goal,,goal 34' Sergio Ramos,build
+42376,goal,,goal 47' Gonzalo Higuaín,build
+42376,goal,,goal 50' Karim Benzema,build
+42376,goal,,goal 89' Cristiano Ronaldo,build
+42376,result,0-0,5-1,build
+42376,sheet,,Abel started=0,build
+42376,sheet,,Alex Geijo started=0,build
+42376,sheet,,Allan Nyom started=1,build
+42376,sheet,,Carlos Martins started=1,build
+42376,sheet,,Cristiano Ronaldo started=1,build
+42376,sheet,,Dani Benítez started=1,build
+42376,sheet,,Fran Rico started=0,build
+42376,sheet,,Gonzalo Higuaín started=1,build
+42376,sheet,,Guilherme Siqueira started=1,build
+42376,sheet,,Hamit Altintop started=0,build
+42376,sheet,,Hassan Yebda started=1,build
+42376,sheet,,Ikechukwu Uche started=1,build
+42376,sheet,,Iker Casillas started=1,build
+42376,sheet,,Inigo Lopez started=1,build
+42376,sheet,,José Callejón started=0,build
+42376,sheet,,Kaka started=0,build
+42376,sheet,,Karim Benzema started=1,build
+42376,sheet,,Lassana Diarra started=1,build
+42376,sheet,,Marcelo started=1,build
+42376,sheet,,Mesut Özil started=1,build
+42376,sheet,,Mikel Rico started=1,build
+42376,sheet,,Odion Ighalo started=1,build
+42376,sheet,,Pape Diakhate started=1,build
+42376,sheet,,Raphael Varane started=1,build
+42376,sheet,,Roberto started=1,build
+42376,sheet,,Sami Khedira started=1,build
+42376,sheet,,Sergio Ramos started=1,build
+42376,sheet,,Xabi Alonso started=1,build
+42394,goal,,goal 26' Raul Baena,build
+42394,goal,,goal 82' Rui Fonte,build
+42394,goal,,penalty_goal 45' Joan Verdú,build
+42394,result,0-0,3-0,build
+42394,sheet,,Abel started=1,build
+42394,sheet,,Alex Geijo started=1,build
+42394,sheet,,Allan Nyom started=1,build
+42394,sheet,,Borja Gomez started=1,build
+42394,sheet,,Christian Alfonso started=0,build
+42394,sheet,,Cristian Gomez started=0,build
+42394,sheet,,Dani Benítez started=1,build
+42394,sheet,,Didac Vila started=1,build
+42394,sheet,,Diego Mainz started=1,build
+42394,sheet,,Ernesto Galan started=1,build
+42394,sheet,,Fran Rico started=1,build
+42394,sheet,,Franco Jara started=0,build
+42394,sheet,,Guilherme Siqueira started=1,build
+42394,sheet,,Héctor Moreno started=1,build
+42394,sheet,,Ikechukwu Uche started=1,build
+42394,sheet,,Jaime Romero started=0,build
+42394,sheet,,Joan Verdú started=1,build
+42394,sheet,,Juan Forlin started=1,build
+42394,sheet,,Julio César started=1,build
+42394,sheet,,Kiko Casilla started=1,build
+42394,sheet,,Mikel Rico started=1,build
+42394,sheet,,Odion Ighalo started=0,build
+42394,sheet,,Raul Baena started=1,build
+42394,sheet,,Raul Rodriguez started=1,build
+42394,sheet,,Romaric started=1,build
+42394,sheet,,Rui Fonte started=0,build
+42394,sheet,,Thievy started=1,build
+42394,sheet,,Vladimir Weiss started=1,build
+43729,result,2-2,2-3,build

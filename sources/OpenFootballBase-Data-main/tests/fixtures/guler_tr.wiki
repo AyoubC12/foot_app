@@ -1,0 +1,37 @@
+{{Futbolcu bilgi kutusu
+<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| ad = Arda Güler
+| resim = Arda Güler 2025.jpg
+| resimboyutu =
+| altyazı = Arda Güler, 2025
+| tamadı = Arda Güler
+| doğumtarihi = {{Doğum tarihi ve yaşı|2005|2|25}}
+| doğumyeri = [[Altındağ]], [[Ankara]], [[Türkiye]]
+| pozisyon = [[Orta saha#Ofansif orta saha|Ofansif orta saha]]
+| boyu = {{boy|m=1.76}}<ref>{{Web kaynağı | url = https://www.realmadrid.com/en-US/football/first-team/players/arda-guler | başlık = Arda Güler | erişimtarihi = 21 Mart 2026 | arşivurl = https://web.archive.org/web/20251208113724/https://www.realmadrid.com/en-US/football/first-team/players/arda-guler | arşivtarihi = 8 Aralık 2025}}</ref>
+| bulunduğukulüp = [[Real Madrid CF|Real Madrid]]
+| numarası = 15
+| altyapıyıl1 = 2014-2019
+| altyapıkulübü1 = [[Gençlerbirliği (futbol takımı)|Gençlerbirliği]]
+| altyapıyıl2 = 2019-2021
+| altyapıkulübü2 = [[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+| kulüpyıl1 = 2021-2023
+| kulüp1 = [[Fenerbahçe (futbol takımı)|Fenerbahçe]]
+| maç1 = 32<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol1 = 7
+| kulüpyıl2 = 2023-
+| kulüp2 = [[Real Madrid CF|Real Madrid]]
+| maç2 = 88<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol2 = 18
+| milliyıl1 = 2021-2022
+| millitakım1 = {{fbu|17|TUR|name=Türkiye U-17}}
+| millimaç1 = 10
+| milligol1 = 4
+| milliyıl2 = 2022-
+| millitakım2 = {{fb|TUR}}
+| millimaç2 = 38
+| milligol2 = 8
+| güncelleme = {{Başlangıç tarihi|2026|12|14}}
+}}
+
+Texte.

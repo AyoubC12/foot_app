@@ -1,0 +1,27 @@
+match_id,fact,value_before,value_after,applied_at
+28843,half_time,2-0,2-0,build
+28854,half_time,0-1,0-1,build
+29070,half_time,1-0,1-0,build
+29103,half_time,1-2,1-2,build
+29107,half_time,1-0,1-0,build
+29149,half_time,1-2,1-2,build
+29568,result,2-4,2-4,build
+29749,result,2-0,2-0,build
+30334,result,1-2,1-2,build
+30672,half_time,0-1,0-1,build
+30753,half_time,1-1,1-1,build
+30829,result,0-1,1-2,build
+30880,result,0-1,0-1,build
+30903,half_time,0-1,0-1,build
+30937,result,1-1,1-2,build
+31516,half_time,1-0,1-0,build
+31648,half_time,0-1,0-1,build
+31820,half_time,0-2,0-2,build
+31872,half_time,0-1,0-1,build
+32458,half_time,2-0,2-0,build
+32559,half_time,2-0,2-0,build
+32628,half_time,2-0,2-0,build
+32950,half_time,0-1,0-1,build
+32953,half_time,0-0,0-0,build
+32957,half_time,0-1,0-1,build
+33330,result,0-0,0-0 awarded to the away side (on the pitch 2-0),build

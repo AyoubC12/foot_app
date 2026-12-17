@@ -1,0 +1,5 @@
+tie_id,season_id,stage,first_leg_match_id,second_leg_match_id,winner_team_id,decided_by
+4520,47,play-off,4520,4521,6,aggregate
+4828,48,play-off,4828,4829,6,aggregate
+5136,49,play-off,5136,5137,7,aggregate
+5444,50,play-off,5444,5445,29,aggregate
