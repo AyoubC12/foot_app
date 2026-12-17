@@ -1,0 +1,17 @@
+# Deuxième division : même pays que la première (fichier voisin), autre compétition de niveau 2.
+code = "ENG"
+name_en = "England"
+name_fr = "Angleterre"
+
+langs = ["en", "it", "fr"]
+
+[competition]
+code = "ENG-CH"
+name_en = "EFL Championship"
+name_fr = "Championship"
+level = 2
+page_names = ["Football League Championship", "Football League First Division"]   # nom avant le renommage de la ligue
+
+[[team_count]]
+from = 2000
+n = 24

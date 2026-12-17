@@ -1,0 +1,43 @@
+{{voir homonymes|Pléa}}
+{{Infobox Footballeur
+ | image               = Loc-Nicca (1).jpg
+ | taille image        = 250
+ | légende             = Alassane Pléa avec l'[[Olympique Gymnaste Club Nice|OGC Nice]] en {{date|février 2018}}.
+ | club actuel         = {{Drapeau|Pays-Bas}} [[PSV Eindhoven ]]
+ | numéro en club      = 14
+ | nom de naissance    = Alassane Alexandre Pléa<ref>{{Lien web |titre=A. Pléa : Résumé |url=https://fr.soccerway.com/players/alassane-plea/161113/ |site=Soccerway |consulté le=1 avril 2025}}</ref>
+ | nationalité         = [[France|Française]]<br />[[Mali|Malienne]]
+ | nation sportive     = [[France|Française]]
+ | date de naissance   = {{date de naissance|10|3|1993|en football|âge=oui}}
+ | lieu de naissance   = [[Lille]] ([[France]])
+ | position            = [[Attaquant (football)|Attaquant]]
+ | pied                = Droit
+ | parcours junior     = {{deux colonnes
+| [[2002 en football|2002]]-[[2008 en football|2008]]| {{FRA-d}} [[Ascq#Football|US Ascq]]
+| [[2008 en football|2008]]-[[2009 en football|2009]]| {{FRA-d}} [[Wasquehal Football|ES Wasquehal]]
+| [[2009 en football|2009]]-[[2010 en football|2010]]| {{nobr|{{FRA-d}} [[Olympique lyonnais]]}}
+}}
+ | parcours senior     = {{trois colonnes
+|[[2010 en football|2010]]-[[2014 en football|2014]]| {{nobr|{{FRA-d}} [[Centre de formation de l'Olympique Lyonnais|Olympique lyonnais]] {{équipe réserve}}}}|{{0}}67 (23)
+|[[2012 en football|2012]]-[[2014 en football|2014]]| {{FRA-d}} [[Olympique lyonnais]]|{{0}}12 {{0}}(1)
+|[[2014 en football|2014]]| {{prêt}} {{FRA-d}} [[Association de la jeunesse auxerroise|AJ Auxerre]]|{{0}}16 {{0}}(3)
+|[[2014 en football|2014]]-[[2018 en football|2018]] | {{FRA-d}} [[Olympique Gymnaste Club de Nice|OGC Nice]]| 135 (44)
+|[[2018 en football|2018]]-[[2025 en football|2025]]| {{GER-d}} [[Borussia Mönchengladbach|Borussia M'gladbach]]| 236 (68)
+|[[2025 en football|2025]]-|{{NED-d}} [[PSV Eindhoven]]| {{0|00}}4 {{0}}(1)
+}}
+ | sélection nationale = {{trois colonnes
+|[[2010 en football|2010]]| {{FRA-d}} [[Équipe de France des moins de 18 ans de football|France -18 ans]]|{{0|00}}4 {{0}}(1)
+|[[2011 en football|2011]]-[[2012 en football|2012]]| {{FRA-d}} [[Équipe de France des moins de 19 ans de football|France -19 ans]]|{{0}}15 {{0}}(2)  
+|[[2012 en football|2012]]-[[2013 en football|2013]]| {{FRA-d}} [[Équipe de France des moins de 20 ans de football|France -20 ans]]|{{0|00}}6 {{0}}(3)
+|[[2014 en football|2014]]| {{FRA-d}} [[Équipe de France espoirs de football|France espoirs]]|{{0|00}}1 {{0}}(0)
+|[[2018 en football|2018]]| {{FRA football}}|{{0|00}}1 {{0}}(0)
+}}
+ | date de mise à jour ={{date|08/08/2026}}
+}}
+
+'''Alassane Pléa''', né le {{date de naissance|10|mars|1993}} à [[Lille]] en [[France]], est un [[footballeur]] [[Équipe de France de football|international]] [[France|français]] jouant au poste d'[[Attaquant (football)|attaquant]] au [[Borussia Mönchengladbach|PSV Eindhoven]].
+
+Il est sélectionné en [[Équipe de France de football|équipe de France]] à partir de 2018.
+
+== Biographie ==
+Son père es

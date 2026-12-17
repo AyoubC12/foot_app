@@ -1,0 +1,28 @@
+{{Weiterleitungshinweis|Neuer}}
+{{Infobox Fußballspieler
+| kurzname                   = 
+| bildname                   = Manuel Neuer Ecuador v Germany 25 June 2026-148.jpg
+| bildunterschrift           = Manuel Neuer bei der WM 2026
+| langname                   = Manuel Peter Neuer
+| geburtstag                 = [[27. März]] [[1986]] ({{Alter|1986|03|27}} Jahre)
+| geburtsort                 = [[Gelsenkirchen]]
+| geburtsland                = [[Deutschland]]
+| sterbedatum                = 
+| sterbeort                  = 
+| sterbeland                 = 
+| größe                      = 193 cm
+| position                   = [[Torwart#Fußball|Tor]]
+| jugendvereine_tabelle      = {{Team-Station|1991–2005|[[FC Schalke 04]]}}
+| vereine_tabelle            = {{Team-Station|2004–2008|[[FC Schalke 04#Amateurmannschaft|FC Schalke 04 Amateure/II]]|26 (0)}}
+{{Team-Station|2005–2011|[[FC Schalke 04]]|156 (0)}}
+{{Team-Station|2011–    |[[FC Bayern München]]|394 (0)}}
+| nationalmannschaft_tabelle = {{Team-Station|2004     |[[Deutsche Fußballnationalmannschaft (U-18-Junioren)|Deutschland U18]]|1 (0)}}
+{{Team-Station|2004–2005|[[Deutsche Fußballnationalmannschaft (U-19-Junioren)|Deutschland U19]]|11 (0)}}
+{{Team-Station|2005–2006|[[Deutsche Fußballnationalmannschaft (U-20-Männer)|Deutschland U20]]|4 (0)}}
+{{Team-Station|2006–2009|[[Deutsche Fußballnationalmannschaft (U-21-Männer)|Deutschland U21]]|20 (0)}}
+{{Team-Station|2009–2026|[[Deutsche Fußballnationalmannschaft|Deutschland]]|128 (0)}}
+| trainer_tabelle            = 
+| lgupdate                   = 2026-11-07
+| nmupdate                   = 2026-06-29
+}}
+'''Manuel Peter Neuer'''<ref>siehe beispielsweise Profil auf {{Transfermarkt|17259}}, Feld „Name im Heimatland“</ref> (* [[27. März]] [[1986]] in [[Gelsenkirchen]]) ist ein [[Deutschland|deutscher]] [[Torwart|Fußballtorwart]]. Er stammt aus der Jugend des [[FC Schalke 04]], zu dessen erster Mannschaft er ab 2005 gehörte. 2011 gewann er mit dem FC Schalke 04 den [[DFB-Pokal]]. Seit 2011 steht er b

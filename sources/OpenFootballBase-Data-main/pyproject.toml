@@ -1,0 +1,32 @@
+[project]
+name = "openfootball"
+version = "0.1.0"
+description = "Football club squads by season, built from Wikipedia and Wikidata."
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "duckdb>=1.1",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+openfootball = "openfootball.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["openfootball*"]
+
+[tool.setuptools.package-data]
+"openfootball.migrations" = ["*.sql"]
+"openfootball.scopes" = ["*.toml"]
+"openfootball.data" = ["*.json", "*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

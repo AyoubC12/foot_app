@@ -1,0 +1,93 @@
+{{Info/Futebol
+|nome              = Cristiano Ronaldo
+|imagem            = Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg
+|imagem_tamanho    = 250px
+|imagem_legenda    = Cristiano pela [[Seleção Portuguesa de Futebol|Seleção Portuguesa]] no [[Copa do Mundo FIFA de 2026|Mundial de 2026]]
+|nome completo     = Cristiano Ronaldo dos Santos Aveiro
+|data de nascimento = {{dni|5|2|1985}}
+|local de nascimento = [[Funchal]], [[Ilha da Madeira]], [[Portugal]]
+|nacionalidade     = {{PORn|o}}
+|altura            = 1,87 m{{refn|group=nota|Existem variações entre 1.85 e 1.89 m dependendo da fonte. A [[FIFA]] diz 1.85,<ref>{{citar web|url=https://fdp.fifa.org/assetspublic/ce44/pdf/SquadLists-English.pdf |title=FIFA World Cup Qatar 2022™ – Squad List: Portugal (POR) |publisher=[[FIFA]] |página=22 |data=18-12-2022 |acessodata=20-10-2024 |arquivourl=https://web.archive.org/web/20221218195301/https://fdp.fifa.org/assetspublic/ce44/pdf/SquadLists-English.pdf |arquivodata=
+18-12-2022 |urlmorta=não}}</ref> o {{Futebol Real Madrid}} 1.87<ref>{{citar web|url=https://www.realmadrid.com/en/football/squad/cristiano-ronaldo-dos-santos?pid=1330528088945 |title=Cristiano Ronaldo (CR7) {{!}} Official Website |data=2018 |publisher=[[Real Madrid CF]] |website=realmadrid.com
+|acessodata=29-01-2019 |arquivourl=https://web.archive.org/web/20190129183438/https://www.realmadrid.com/en/football/squad/cristiano-ronaldo-dos-santos?pid=1330528088945 |arquivodata=29-01-2019 |urlmorta=sim}}</ref> e a [[Federação Portuguesa de Futebol]] 1.89 m.<ref>{{citar web|url=https://www.fpf.pt/Jogadores/Cristiano-Ronaldo|titulo=Cristiano Ronaldo|publicado=Federação Portuguesa de Futebol|acessodata=30/09/2025|wayb=20260410151235}}</ref>}}
+|pé                = [[ambidestro]]<ref>{{citar web|url=https://www.90min.com/pt-BR/posts/cinco-jogadores-ambidestros-da-atualidade|titulo=Cinco jogadores ambidestros da atualidade|data=04/10/2020|acessodata=22/06/2023|publicado=90min|autor=Pedro José Domingues |arquivourl=http://web.archive.org/web/20230523010632/https://www.90min.com/pt-BR/posts/cinco-jogadores-ambidestros-da-atualidade |arquivodata=2023-05-23}}</ref>
+|apelido           = {{Lista simples|
+*''CR7''
+*''Robozão''<ref>{{citar web|url=https://www.uol.com.br/esporte/futebol/ultimas-noticias/2018/02/26/cr7-diz-que-sabia-desde-crianca-que-era-especial-e-se-diverte-com-apelido.htm|titulo=CR7 diz que sabia desde criança que era especial e se diverte com apelido|data=2018-02-26|acessodata=2026-10-01|website=UOL|wayb=20261002010653}}</ref>
+*''El Bicho''<ref>{{citar web|url=https://www.espn.com.br/futebol/artigo/_/id/6916115/laliga-os-dez-apelidos-mais-famosos-da-competicao-e-como-eles-surgiram|titulo=LaLiga: os dez apelidos mais famosos da competição e como eles surgiram|data=2020-05-06|acessodata=2026-10-01|website=ESPN Brasil|wayb=20261002105547}}</ref>
+*''El Comandante''<ref>{{Citar web|ultimo=|primeiro=|url=https://www.rtp.pt/noticias/futebol-internacional/el-comandante-ronaldo_d692089|titulo=El comandante Ronaldo|data=2013-10-30|acessodata=2026-10-15|website=[[RTP Notícias]]|língua=|wayb=20261015122514}}</ref> 
+*''Cris''<ref>{{Citar web|ultimo=|primeiro=|url=https://www.rtp.pt/noticias/desporto/jorge-jesus-o-cris-e-um-simbolo-da-selecao-e-de-portugal_v1769415|titulo=Jorge Jesus: "O Cris é um símbolo da seleção e de Portugal"|data=2026-10-03|acessodata=2026-10-03|website=[[RTP Notícias]]|wayb=20261004100717}}</ref>
+}}
+|atividade         = 2002–presente
+|clube atual       = {{Futebol Al-Nassr}}
+|número            = 7
+|posição           = [[Atacante (futebol)|avançado]]<ref>{{Citar web|url=https://www.realmadrid.com/pt/sobre-o-real-madrid/o-clube/historia/jogadores-lendarios-futebol/cristiano-ronaldo-dos-santos-aveiro|titulo=Cristiano Ronaldo - Real Madrid CF|acessodata=2023-06-16|website=Real Madrid C.F. - Web Oficial|lingua=pt |arquivourl=http://web.archive.org/web/20190322153911/https://www.realmadrid.com/pt/sobre-o-real-madrid/o-clube/historia/jogadores-lendarios-futebol/cristiano-ronaldo-dos-santos-aveiro |arquivodata=2019-03-22}}</ref><ref>{{Citar web|url=https://www.dw.com/pt-002/cristiano-ronaldo/t-44578760|titulo=Cristiano Ronaldo – DW|acessodata=2023-06-16|website=dw.com|lingua=pt |arquivourl=http://web.archive.org/web/20200729233706/https://www.dw.com/pt-002/cristiano-ronaldo/t-44578760 |arquivodata=2020-07-29}}</ref>
+|base-ano1         = 1993–1995
+|base-clube1       = {{Futebol Andorinha}}
+|base-ano2         = 1995–1997
+|base-clube2       = {{Futebol Nacional da Madeira}}
+|base-ano3         = 1997–2002
+|base-clube3       = {{Futebol Sporting}}
+|ano1              = 2002–2003
+|clube1            = {{Futebol Sporting}}
+|jogos1            = 31
+|gols1             = 5
+|ano2              = 2003–2009
+|clube2            = {{Futebol Manchester United}}
+|jogos2            = 292
+|gols2             = 118
+|ano3              = 2009–2018
+|clube3            = {{Futebol Real Madrid}}
+|jogos3            = 438
+|gols3             = 450
+|ano4              = 2018–2021
+|clube4            = {{Futebol Juventus}}
+|jogos4            = 134
+|gols4             = 101
+|ano5              = 2021–2022
+|clube5            = {{Futebol Manchester United}}
+|jogos5            = 54
+|gols5             = 27
+|ano6              = 2023–
+|clube6            = {{Futebol Al-Nassr}}
+|jogos6            = 165 <!-- NÃO ALTERAR SEM ATUALIZAR data de atualização no final da infobox -->
+|gols6             = 142 <!-- NÃO ALTERAR SEM ATUALIZAR data de atualização no final da infobox -->
+|seleção-ano1      = 2001
+|seleção1          = Portugal {{pequeno|Sub-15}}
+|seleção-jogos1    = 9
+|seleção-gols1     = 7
+|seleção-ano2      = 2001–2002
+|seleção2          = [[Seleção Portuguesa de Futebol Sub-17|Portugal {{pequeno|Sub-17}}]]
+|seleção-jogos2    = 7
+|seleção-gols2     = 5
+|seleção-ano3      = 2003
+|seleção3          = [[Seleção Portuguesa de Futebol Sub-20|Portugal {{pequeno|Sub-20}}]]
+|seleção-jogos3    = 5
+|seleção-gols3     = 1
+|seleção-ano4      = 2002–2003
+|seleção4          = [[Seleção Portuguesa de Futebol Sub-21|Portugal {{pequeno|Sub-21}}]]
+|seleção-jogos4    = 10
+|seleção-gols4     = 3
+|seleção-ano5      = 2004
+|seleção5          = Portugal {{pequeno|Sub-23}}
+|seleção-jogos5    = 3
+|seleção-gols5     = 2
+|seleção-ano6      = 2003–2026
+|seleção6          = {{PORf|sb}}
+|seleção-jogos6    = 234 <!-- NÃO ALTERAR SEM ATUALIZAR data de atualização no final da infobox -->
+|seleção-gols6     = [[Lista de golos de Cristiano Ronaldo pela Seleção Portuguesa de Futebol|146]] <!-- NÃO ALTERAR SEM ATUALIZAR data de atualização no final da infobox -->
+|assinatura        = Cristiano Ronaldo Signature.svg
+|medalhas          = {{MedalCountry|[[Portugal]]||e}}
+{{MedalCompetition|[[Campeonato Europeu de Futebol]]}}
+{{MedalGold|[[Campeonato Europeu de Futebol de 2016|França 2016]]|Jogador}}
+{{MedalSilver|[[Campeonato Europeu de Futebol de 2004|Portugal 2004]]|Jogador}}
+{{MedalBronze|[[Campeonato Europeu de Futebol de 2012|Polónia/Ucrânia 2012]]|Jogador{{efn|Embora não tenha havido disputa de terceiro lugar, ambas as seleções derrotadas nas semifinais (Alemanha e Portugal) receberam medalhas de bronze da UEFA.<ref name=regulations2012>{{citar web|url=https://www.uefa.com/MultimediaFiles/Download/competitions/euro/91/87/57/918757_download.pdf |title=Regulations for UEFA Euro 2012|publisher=UEFA|acessodata=2020-12-29|arquivodata=2010-2-15|arquivourl=https://web.archive.org/web/20100215034039/https://www.uefa.com/multimediafiles/download/competitions/euro/91/87/57/918757_download.pdf|urlmorta=sim}}</ref>}}}}
+{{MedalCompetition|[[Liga das Nações da UEFA]]}}
+{{MedalGold|[[Liga das Nações da UEFA de 2018–19|Portugal 2019]]|Jogador}}
+{{MedalGold|[[Liga das Nações da UEFA de 2024–25|Alemanha 2025]]|Jogador}}
+{{MedalCompetition|[[Taça das Confederações FIFA]]}}
+{{MedalBronze|[[Taça das Confederações FIFA de 2017|Rússia 2017]]|Jogador}}
+|clube-atualização = 12 de dezembro de 2026
+|seleção-atualização = 
+}}
+'''Cristiano''' '''Ronaldo dos Santos Aveiro''' ([[Funchal]], [[5 de fevereiro]] de [[1985]]) é um [[futebolista]] [[Portugueses|português]] que joga como [[Atacante (futebol)|avançado]] no [[Al-Nassr]]. Tornou-se [[Lista dos maiores artilheiros da história do futebol|o maior goleador da história do futebol]], simultaneamente por clubes e seleções, trajetória que o levou ao recorde de cinco nomea

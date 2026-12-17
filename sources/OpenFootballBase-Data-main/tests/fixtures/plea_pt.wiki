@@ -1,0 +1,29 @@
+{{Info/Futebolista
+|nome              = Alassane Pléa
+|nomecompleto      = Alassane Alexandre Pléa
+|imagem            = 2022128154313 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0983 - B70I7094 (cropped).jpg
+|imagem_tamanho    = 200px
+|datadenascimento  = {{dni|10|3|1993}}
+|cidadenatal       = [[Lille]]
+|paisnatal         = [[França]]
+|altura            = 1,81 m
+|pé                = [[destro]]
+|actualclube       = {{Futebol PSV Eindhoven}}
+|clubenumero       = 14
+|posição           = [[centroavante]]
+|jovemanos         = 
+|jovemclubes       = 
+|ano               = 2010–2014<br />2011–2014<br>2014<br>2014–2018<br>2018–2025<br>2025–
+|clubes            = {{Futebol Lyon}} II<br />{{Futebol Lyon}}<br />{{seta fut}} {{Futebol Auxerre}} {{emp fut}}<br>{{Futebol Nice}}<br>[[Borussia Verein für Leibesübungen 1900 Mönchengladbach e. V.|Borussia Mönchengladbach]]<br />{{Futebol PSV Eindhoven}}
+|jogos(golos)      = {{0|000}}67 {{0|00}}(23)<br>{{0|000}}12 {{0|000}}(1)<br>{{0|000}}16 {{0|000}}(3)<br>{{0|00}}135 {{0|00}}(44)<br>{{0|00}}236 {{0|00}}(68)<br>{{0|0000}}3 {{0|000}}(0)
+|anoselecao        = 2010<br />2011–2012<br />2012–2013<br />2014<br />2018
+|selecaonacional   = [[Seleção Francesa de Futebol|França]] <small>sub-18</small><br />[[Seleção Francesa de Futebol|França]] <small>sub-19</small><br />[[Seleção Francesa de Futebol|França]] <small>sub-20</small><br />[[Seleção Francesa de Futebol Sub-21|França <small>sub-21</small>]]<br />[[Seleção Francesa de Futebol|França]]
+|partidasselecao   = {{0|0000}}4 {{0|000}}(1)<br>{{0|000}}15 {{0|000}}(2)<br>{{0|0000}}6 {{0|000}}(3)<br>{{0|0000}}1 {{0|000}}(0)<br>{{0|0000}}1 {{0|000}}(0)
+|tupdate           = 30 de setembro de 2025
+|ntupdate          = 17 de julho de 2025
+|nacionalidade     = {{FRAn|o}}<br>{{MLIn|o}}
+}}
+'''Alassane Alexandre Pléa''' ([[Lille]], [[10 de março]] de [[1993]]) é um [[futebolista]] [[Franceses|francês]] que atua como [[centroavante]]. Atualmente, joga pelo {{Futebol PSV Eindhoven}}.
+
+== Carreira ==
+Alassane Pléa começou a carreira no {{Futebol Nice}}.<ref>{{citar web|URL=https://br.soccerway.com/players/-/161113/|título=França - A. Pléa|autor=|data=|publicado=Soccerway|acessodata=3 d

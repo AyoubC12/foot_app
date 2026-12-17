@@ -1,0 +1,65 @@
+{{Futbolcu bilgi kutusu
+<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| ad = {{SAYFAADI}}
+| resim = AUT_vs._TUR_2016-03-29_(342).jpg
+| resimboyutu = 220
+| altyazı = 2016'da Çalhanoğlu, [[Türkiye millî futbol takımı|Türkiye]] formasıyla
+| tamadı = Hakan Çalhanoğlu
+| doğumtarihi = {{Doğum tarihi ve yaşı|1994|2|8}}
+| doğumyeri = [[Mannheim]], [[Almanya]]
+| boyu = {{boy|m=1.78}}
+| bulunduğukulüp = [[FC Internazionale Milano|Internazionale]]
+| numarası = 20
+| pozisyon = [[Orta saha]]
+| altyapıyıl1 = 2001-2009
+| altyapıkulübü1 = [[SV Waldhof Mannheim|Waldhof Mannheim]]
+| altyapıyıl2 = 2009-2011
+| altyapıkulübü2 = [[Karlsruher SC|Karlsruher]]
+| kulüpyıl1 = 2011-2013
+| kulüp1 = [[Karlsruher SC|Karlsruher]]
+| maç1 = 52<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol1 = 17
+| kulüpyıl2 = 2013-2014
+| kulüp2 = [[Hamburger SV|Hamburg]]
+| maç2 = 34<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol2 = 11
+| kulüpyıl4 = 2014-2017
+| kulüp4 = [[Bayer 04 Leverkusen|Bayer Leverkusen]]
+| maç4 = 79<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol4 = 17
+| kulüpyıl5 = 2017-2021
+| kulüp5 = [[AC Milan|Milan]]
+| maç5 = 135<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol5 = 22
+| kulüpyıl6 = 2021-
+| kulüp6 = [[FC Internazionale Milano|Internazionale]]
+| maç6 = 153<!--SADECE LİG MAÇLARI VE GOLLERİ BİLGİ KUTUSUNDA GÖRÜNMEKTEDİR! -->
+| gol6 = 39
+| milliyıl1 = 2010
+| millitakım1 = {{fbu|16|TUR|name=Türkiye U-16}}
+| millimaç1 = 6
+| milligol1 = 1
+| milliyıl2 = 2010-2011
+| millitakım2 = {{fbu|17|TUR|name=Türkiye U-17}}
+| millimaç2 = 11
+| milligol2 = 1
+| milliyıl3 = 2011-2013
+| millitakım3 = {{fbu|19|TUR|name=Türkiye U-19}}
+| millimaç3 = 15
+| milligol3 = 5
+| milliyıl4 = 2012-2013
+| millitakım4 = {{fbu|20|TUR|name=Türkiye U-20}}
+| millimaç4 = 13
+| milligol4 = 1
+| milliyıl5 = 2012-2014
+| millitakım5 = {{fbu|21|TUR|name=Türkiye U-21}}
+| millimaç5 = 2
+| milligol5 = 0
+| milliyıl6 = 2013-
+| millitakım6 = {{fb|TUR}}
+| millimaç6 = 110
+| milligol6 = 22
+| güncelleme = {{Başlangıç tarihi|2026|11|15}}
+}}
+
+Texte.

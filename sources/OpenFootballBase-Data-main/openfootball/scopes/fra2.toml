@@ -1,0 +1,21 @@
+# Deuxième division : même pays que la première (fichier voisin), autre compétition de niveau 2.
+code = "FRA"
+name_en = "France"
+name_fr = "France"
+
+langs = ["fr", "en", "it"]
+
+[competition]
+code = "FRA-L2"
+name_en = "Ligue 2"
+name_fr = "Ligue 2"
+level = 2
+page_names = ["French Division 2"]   # nom avant 2002
+
+[[team_count]]
+from = 2000
+n = 20
+
+[[team_count]]
+from = 2024
+n = 18

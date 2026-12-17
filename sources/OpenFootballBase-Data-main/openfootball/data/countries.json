@@ -1,0 +1,4043 @@
+[
+ {
+  "fifa": "AND",
+  "ioc": "AND",
+  "iso3": "AND",
+  "flag": "ad",
+  "names": [
+   "Andorra",
+   "Andorre"
+  ],
+  "name_en": "Andorra",
+  "name_fr": "Andorre"
+ },
+ {
+  "fifa": "UAE",
+  "ioc": "UAE",
+  "iso3": "ARE",
+  "flag": "ae",
+  "names": [
+   "Birleşik Arap Emirlikleri",
+   "Emirados Árabes Unidos",
+   "Emirati Arabi Uniti",
+   "Emiratos Árabes Unidos",
+   "United Arab Emirates",
+   "Vereinigte Arabische Emirate",
+   "Verenigde Arabische Emiraten",
+   "Émirats arabes unis"
+  ],
+  "name_en": "United Arab Emirates",
+  "name_fr": "Émirats arabes unis"
+ },
+ {
+  "fifa": "AFG",
+  "ioc": "AFG",
+  "iso3": "AFG",
+  "flag": "af",
+  "names": [
+   "Afeganistão",
+   "Afganistan",
+   "Afganistán",
+   "Afghanistan"
+  ],
+  "name_en": "Afghanistan",
+  "name_fr": "Afghanistan"
+ },
+ {
+  "fifa": "ATG",
+  "ioc": "ANT",
+  "iso3": "ATG",
+  "flag": "ag",
+  "names": [
+   "Antigua and Barbuda",
+   "Antigua e Barbuda",
+   "Antigua en Barbuda",
+   "Antigua und Barbuda",
+   "Antigua ve Barbuda",
+   "Antigua y Barbuda",
+   "Antigua-et-Barbuda",
+   "Antígua e Barbuda"
+  ],
+  "name_en": "Antigua and Barbuda",
+  "name_fr": "Antigua-et-Barbuda"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "AIA",
+  "flag": "ai",
+  "names": [
+   "Anguila",
+   "Anguilla"
+  ],
+  "name_en": "Anguilla",
+  "name_fr": "Anguilla"
+ },
+ {
+  "fifa": "ALB",
+  "ioc": "ALB",
+  "iso3": "ALB",
+  "flag": "al",
+  "names": [
+   "Albania",
+   "Albanie",
+   "Albanien",
+   "Albanië",
+   "Albânia",
+   "Arnavutluk"
+  ],
+  "name_en": "Albania",
+  "name_fr": "Albanie"
+ },
+ {
+  "fifa": "ARM",
+  "ioc": "ARM",
+  "iso3": "ARM",
+  "flag": "am",
+  "names": [
+   "Armenia",
+   "Armenien",
+   "Armenië",
+   "Arménia",
+   "Arménie",
+   "Ermenistan"
+  ],
+  "name_en": "Armenia",
+  "name_fr": "Arménie"
+ },
+ {
+  "fifa": "ANT",
+  "ioc": "AHO",
+  "iso3": "ANT",
+  "flag": "an",
+  "names": [
+   "Antilhas Neerlandesas",
+   "Antillas Neerlandesas",
+   "Antille Olandesi",
+   "Antilles néerlandaises",
+   "Hollanda Antilleri",
+   "Nederlandse Antillen",
+   "Netherlands Antilles",
+   "Niederländische Antillen"
+  ],
+  "name_en": "Netherlands Antilles",
+  "name_fr": "Antilles néerlandaises"
+ },
+ {
+  "fifa": "ANG",
+  "ioc": "ANG",
+  "iso3": "AGO",
+  "flag": "ao",
+  "names": [
+   "Angola"
+  ],
+  "name_en": "Angola",
+  "name_fr": "Angola"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "ATA",
+  "flag": "aq",
+  "names": [
+   "Antarctica",
+   "Antarctique",
+   "Antarktika",
+   "Antartide",
+   "Antártida"
+  ],
+  "name_en": "Antarctica",
+  "name_fr": "Antarctique"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "ATA",
+  "flag": "aq",
+  "names": [
+   "Antarctic Treaty area",
+   "Antarctica",
+   "Antarktika Antlaşması bölgesi",
+   "Gebiet des Antarktis-Vertrags",
+   "Región del Tratado Antártico",
+   "Sistema do Tratado da Antártica",
+   "regione del Trattato Antartico",
+   "région du Traité sur l'Antarctique"
+  ],
+  "name_en": "Antarctic Treaty area",
+  "name_fr": "région du Traité sur l'Antarctique"
+ },
+ {
+  "fifa": "ARG",
+  "ioc": "ARG",
+  "iso3": "ARG",
+  "flag": "ar",
+  "names": [
+   "Argentina",
+   "Argentine",
+   "Argentinien",
+   "Argentinië",
+   "Arjantin"
+  ],
+  "name_en": "Argentina",
+  "name_fr": "Argentine"
+ },
+ {
+  "fifa": "ASA",
+  "ioc": "ASA",
+  "iso3": "ASM",
+  "flag": "as",
+  "names": [
+   "American Samoa",
+   "Amerikaans-Samoa",
+   "Amerikan Samoası",
+   "Amerikanisch-Samoa",
+   "Samoa Americana",
+   "Samoa Americane",
+   "Samoa américaines"
+  ],
+  "name_en": "American Samoa",
+  "name_fr": "Samoa américaines"
+ },
+ {
+  "fifa": "AUT",
+  "ioc": "AUT",
+  "iso3": "AUT",
+  "flag": "at",
+  "names": [
+   "Austria",
+   "Autriche",
+   "Avusturya",
+   "Oostenrijk",
+   "Áustria",
+   "Österreich"
+  ],
+  "name_en": "Austria",
+  "name_fr": "Autriche"
+ },
+ {
+  "fifa": "AUS",
+  "ioc": "AUS",
+  "iso3": "AUS",
+  "flag": "au",
+  "names": [
+   "Australia",
+   "Australie",
+   "Australien",
+   "Australië",
+   "Austrália",
+   "Avustralya"
+  ],
+  "name_en": "Australia",
+  "name_fr": "Australie"
+ },
+ {
+  "fifa": "ARU",
+  "ioc": "ARU",
+  "iso3": "ABW",
+  "flag": "aw",
+  "names": [
+   "Aruba"
+  ],
+  "name_en": "Aruba",
+  "name_fr": "Aruba"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "ALA",
+  "flag": "ax",
+  "names": [
+   "Isole Åland",
+   "Åland"
+  ],
+  "name_en": "Åland",
+  "name_fr": "Åland"
+ },
+ {
+  "fifa": "AZE",
+  "ioc": "AZE",
+  "iso3": "AZE",
+  "flag": "az",
+  "names": [
+   "Aserbaidschan",
+   "Azerbaigian",
+   "Azerbaijan",
+   "Azerbaijão",
+   "Azerbaiyán",
+   "Azerbaycan",
+   "Azerbaïdjan",
+   "Azerbeidzjan"
+  ],
+  "name_en": "Azerbaijan",
+  "name_fr": "Azerbaïdjan"
+ },
+ {
+  "fifa": "BIH",
+  "ioc": "BIH",
+  "iso3": "BIH",
+  "flag": "ba",
+  "names": [
+   "Bosna Hersek",
+   "Bosnia and Herzegovina",
+   "Bosnia ed Erzegovina",
+   "Bosnia y Herzegovina",
+   "Bosnie-Herzégovine",
+   "Bosnien und Herzegowina",
+   "Bosnië en Herzegovina",
+   "Bósnia e Herzegovina"
+  ],
+  "name_en": "Bosnia and Herzegovina",
+  "name_fr": "Bosnie-Herzégovine"
+ },
+ {
+  "fifa": null,
+  "ioc": "BAR",
+  "iso3": "BRB",
+  "flag": "bb",
+  "names": [
+   "Barbade",
+   "Barbados"
+  ],
+  "name_en": "Barbados",
+  "name_fr": "Barbade"
+ },
+ {
+  "fifa": "BAN",
+  "ioc": "BAN",
+  "iso3": "BGD",
+  "flag": "bd",
+  "names": [
+   "Bangladesch",
+   "Bangladesh",
+   "Bangladeş",
+   "Bangladés"
+  ],
+  "name_en": "Bangladesh",
+  "name_fr": "Bangladesh"
+ },
+ {
+  "fifa": "BEL",
+  "ioc": "BEL",
+  "iso3": "BEL",
+  "flag": "be",
+  "names": [
+   "Belgien",
+   "Belgio",
+   "Belgique",
+   "Belgium",
+   "België",
+   "Belçika",
+   "Bélgica"
+  ],
+  "name_en": "Belgium",
+  "name_fr": "Belgique"
+ },
+ {
+  "fifa": "BFA",
+  "ioc": "BUR",
+  "iso3": "BFA",
+  "flag": "bf",
+  "names": [
+   "Burkina Faso",
+   "Burquina Fasso"
+  ],
+  "name_en": "Burkina Faso",
+  "name_fr": "Burkina Faso"
+ },
+ {
+  "fifa": "BUL",
+  "ioc": "BUL",
+  "iso3": "BGR",
+  "flag": "bg",
+  "names": [
+   "Bulgaria",
+   "Bulgarie",
+   "Bulgarien",
+   "Bulgarije",
+   "Bulgaristan",
+   "Bulgária"
+  ],
+  "name_en": "Bulgaria",
+  "name_fr": "Bulgarie"
+ },
+ {
+  "fifa": "BHR",
+  "ioc": "BRN",
+  "iso3": "BHR",
+  "flag": "bh",
+  "names": [
+   "Bahrain",
+   "Bahrein",
+   "Bahreyn",
+   "Bahreïn",
+   "Baréin"
+  ],
+  "name_en": "Bahrain",
+  "name_fr": "Bahreïn"
+ },
+ {
+  "fifa": null,
+  "ioc": "BDI",
+  "iso3": "BDI",
+  "flag": "bi",
+  "names": [
+   "Burundi"
+  ],
+  "name_en": "Burundi",
+  "name_fr": "Burundi"
+ },
+ {
+  "fifa": null,
+  "ioc": "BEN",
+  "iso3": "BEN",
+  "flag": "bj",
+  "names": [
+   "Benim",
+   "Benin",
+   "Benín",
+   "Bénin"
+  ],
+  "name_en": "Benin",
+  "name_fr": "Bénin"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "BLM",
+  "flag": "bl",
+  "names": [
+   "Saint Barthélemy",
+   "Saint-Barthélemy",
+   "San Bartolomé",
+   "São Bartolomeu"
+  ],
+  "name_en": "Saint Barthélemy",
+  "name_fr": "Saint-Barthélemy"
+ },
+ {
+  "fifa": "BER",
+  "ioc": "BER",
+  "iso3": "BMU",
+  "flag": "bm",
+  "names": [
+   "Bermuda",
+   "Bermudas",
+   "Bermudes"
+  ],
+  "name_en": "Bermuda",
+  "name_fr": "Bermudes"
+ },
+ {
+  "fifa": "BRU",
+  "ioc": "BRU",
+  "iso3": "BRN",
+  "flag": "bn",
+  "names": [
+   "Brunei",
+   "Brunéi"
+  ],
+  "name_en": "Brunei",
+  "name_fr": "Brunei"
+ },
+ {
+  "fifa": "BOL",
+  "ioc": "BOL",
+  "iso3": "BOL",
+  "flag": "bo",
+  "names": [
+   "Bolivia",
+   "Bolivie",
+   "Bolivien",
+   "Bolivya",
+   "Bolívia"
+  ],
+  "name_en": "Bolivia",
+  "name_fr": "Bolivie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "BES",
+  "flag": "bq",
+  "names": [
+   "Caribbean Netherlands",
+   "Caribe neerlandés",
+   "Caribisch Nederland",
+   "Karayip Hollandası",
+   "Karibische Niederlande",
+   "Paesi Bassi caraibici",
+   "Pays-Bas caribéens",
+   "Países Baixos Caribenhos"
+  ],
+  "name_en": "Caribbean Netherlands",
+  "name_fr": "Pays-Bas caribéens"
+ },
+ {
+  "fifa": "BRA",
+  "ioc": "BRA",
+  "iso3": "BRA",
+  "flag": "br",
+  "names": [
+   "Brasil",
+   "Brasile",
+   "Brasilien",
+   "Brazil",
+   "Brazilië",
+   "Brezilya",
+   "Brésil"
+  ],
+  "name_en": "Brazil",
+  "name_fr": "Brésil"
+ },
+ {
+  "fifa": null,
+  "ioc": "BAH",
+  "iso3": "BHS",
+  "flag": "bs",
+  "names": [
+   "Bahama's",
+   "Bahamalar",
+   "Bahamas",
+   "The Bahamas"
+  ],
+  "name_en": "The Bahamas",
+  "name_fr": "Bahamas"
+ },
+ {
+  "fifa": "BHU",
+  "ioc": "BHU",
+  "iso3": "BTN",
+  "flag": "bt",
+  "names": [
+   "Bhoutan",
+   "Bhutan",
+   "Butan",
+   "Bután",
+   "Butão"
+  ],
+  "name_en": "Bhutan",
+  "name_fr": "Bhoutan"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "BVT",
+  "flag": "bv",
+  "names": [
+   "Bouvet Adası",
+   "Bouvet Island",
+   "Bouveteiland",
+   "Bouvetinsel",
+   "Ilha Bouvet",
+   "Isla Bouvet",
+   "isola Bouvet",
+   "île Bouvet"
+  ],
+  "name_en": "Bouvet Island",
+  "name_fr": "île Bouvet"
+ },
+ {
+  "fifa": "BOT",
+  "ioc": "BOT",
+  "iso3": "BWA",
+  "flag": "bw",
+  "names": [
+   "Botsuana",
+   "Botsvana",
+   "Botswana"
+  ],
+  "name_en": "Botswana",
+  "name_fr": "Botswana"
+ },
+ {
+  "fifa": "BLR",
+  "ioc": "BLR",
+  "iso3": "BLR",
+  "flag": "by",
+  "names": [
+   "Belarus",
+   "Bielorrusia",
+   "Bielorrússia",
+   "Bielorussia",
+   "Biélorussie",
+   "Wit-Rusland"
+  ],
+  "name_en": "Belarus",
+  "name_fr": "Biélorussie"
+ },
+ {
+  "fifa": null,
+  "ioc": "BIZ",
+  "iso3": "BLZ",
+  "flag": "bz",
+  "names": [
+   "Belice",
+   "Belize"
+  ],
+  "name_en": "Belize",
+  "name_fr": "Belize"
+ },
+ {
+  "fifa": "CAN",
+  "ioc": "CAN",
+  "iso3": "CAN",
+  "flag": "ca",
+  "names": [
+   "Canada",
+   "Canadá",
+   "Kanada"
+  ],
+  "name_en": "Canada",
+  "name_fr": "Canada"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "CCK",
+  "flag": "cc",
+  "names": [
+   "Cocos (Keeling) Islands",
+   "Cocos Adaları",
+   "Cocoseilanden",
+   "Ilhas Cocos",
+   "Isole Cocos",
+   "Kokosinseln",
+   "islas Cocos",
+   "îles Cocos"
+  ],
+  "name_en": "Cocos (Keeling) Islands",
+  "name_fr": "îles Cocos"
+ },
+ {
+  "fifa": "COD",
+  "ioc": "COD",
+  "iso3": "COD",
+  "flag": "cd",
+  "names": [
+   "Congo DR",
+   "Congo-Kinshasa",
+   "DR Congo",
+   "Democratic Republic of the Congo",
+   "Demokratische Republik Kongo",
+   "Kongo Demokratik Cumhuriyeti",
+   "RD Congo",
+   "RDC",
+   "Repubblica Democratica del Congo",
+   "República Democrática del Congo",
+   "República Democrática do Congo",
+   "République démocratique du Congo"
+  ],
+  "name_en": "Democratic Republic of the Congo",
+  "name_fr": "République démocratique du Congo"
+ },
+ {
+  "fifa": "CTA",
+  "ioc": "CAF",
+  "iso3": "CAF",
+  "flag": "cf",
+  "names": [
+   "Centraal-Afrikaanse Republiek",
+   "Central African Republic",
+   "Orta Afrika Cumhuriyeti",
+   "Repubblica Centrafricana",
+   "República Centro-Africana",
+   "República Centroafricana",
+   "République centrafricaine",
+   "Zentralafrikanische Republik"
+  ],
+  "name_en": "Central African Republic",
+  "name_fr": "République centrafricaine"
+ },
+ {
+  "fifa": null,
+  "ioc": "CGO",
+  "iso3": "COG",
+  "flag": "cg",
+  "names": [
+   "Congo",
+   "Congo-Brazzaville",
+   "Kongo",
+   "Repubblica del Congo",
+   "Republic of the Congo",
+   "Republik Kongo",
+   "República do Congo",
+   "République du Congo"
+  ],
+  "name_en": "Republic of the Congo",
+  "name_fr": "République du Congo"
+ },
+ {
+  "fifa": "SUI",
+  "ioc": "SUI",
+  "iso3": "CHE",
+  "flag": "ch",
+  "names": [
+   "Schweiz",
+   "Suisse",
+   "Suiza",
+   "Suíça",
+   "Svizzera",
+   "Switzerland",
+   "Zwitserland",
+   "İsviçre"
+  ],
+  "name_en": "Switzerland",
+  "name_fr": "Suisse"
+ },
+ {
+  "fifa": "CIV",
+  "ioc": "CIV",
+  "iso3": "CIV",
+  "flag": "ci",
+  "names": [
+   "Costa d'Avorio",
+   "Costa de Marfil",
+   "Costa do Marfim",
+   "Cote d'Ivoire",
+   "Côte d'Ivoire",
+   "Elfenbeinküste",
+   "Fildişi Sahili",
+   "Ivoorkust",
+   "Ivory Coast"
+  ],
+  "name_en": "Ivory Coast",
+  "name_fr": "Côte d'Ivoire"
+ },
+ {
+  "fifa": "COK",
+  "ioc": "COK",
+  "iso3": "COK",
+  "flag": "ck",
+  "names": [
+   "Cook Adaları",
+   "Cook Islands",
+   "Cookeilanden",
+   "Cookinseln",
+   "Ilhas Cook",
+   "Islas Cook",
+   "Isole Cook",
+   "Îles Cook"
+  ],
+  "name_en": "Cook Islands",
+  "name_fr": "Îles Cook"
+ },
+ {
+  "fifa": "CHI",
+  "ioc": "CHI",
+  "iso3": "CHL",
+  "flag": "cl",
+  "names": [
+   "Chile",
+   "Chili",
+   "Cile",
+   "Şili"
+  ],
+  "name_en": "Chile",
+  "name_fr": "Chili"
+ },
+ {
+  "fifa": "CMR",
+  "ioc": "CMR",
+  "iso3": "CMR",
+  "flag": "cm",
+  "names": [
+   "Camarões",
+   "Cameroon",
+   "Cameroun",
+   "Camerun",
+   "Camerún",
+   "Kameroen",
+   "Kamerun"
+  ],
+  "name_en": "Cameroon",
+  "name_fr": "Cameroun"
+ },
+ {
+  "fifa": "CHN",
+  "ioc": "CHN",
+  "iso3": "CHN",
+  "flag": "cn",
+  "names": [
+   "China",
+   "Cina",
+   "People's Republic of China",
+   "República Popular China",
+   "République populaire de Chine",
+   "Volksrepubliek China",
+   "Volksrepublik China",
+   "Çin Halk Cumhuriyeti"
+  ],
+  "name_en": "People's Republic of China",
+  "name_fr": "République populaire de Chine"
+ },
+ {
+  "fifa": "COL",
+  "ioc": "COL",
+  "iso3": "COL",
+  "flag": "co",
+  "names": [
+   "Colombia",
+   "Colombie",
+   "Colômbia",
+   "Kolombiya",
+   "Kolumbien"
+  ],
+  "name_en": "Colombia",
+  "name_fr": "Colombie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": null,
+  "flag": "cp",
+  "names": [
+   "Clipperton",
+   "Clipperton Adası",
+   "Clipperton Island",
+   "Clipperton-Insel",
+   "Ilha de Clipperton",
+   "Isla Clipperton",
+   "Isola Clipperton",
+   "La Passion–Clipperton"
+  ],
+  "name_en": "Clipperton Island",
+  "name_fr": "La Passion–Clipperton"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "CRQ",
+  "flag": "cq",
+  "names": [
+   "Sark",
+   "Sercq"
+  ],
+  "name_en": "Sark",
+  "name_fr": "Sercq"
+ },
+ {
+  "fifa": "CRC",
+  "ioc": "CRC",
+  "iso3": "CRI",
+  "flag": "cr",
+  "names": [
+   "Costa Rica",
+   "Kosta Rika"
+  ],
+  "name_en": "Costa Rica",
+  "name_fr": "Costa Rica"
+ },
+ {
+  "fifa": "CUB",
+  "ioc": "CUB",
+  "iso3": "CUB",
+  "flag": "cu",
+  "names": [
+   "Cuba",
+   "Kuba",
+   "Küba"
+  ],
+  "name_en": "Cuba",
+  "name_fr": "Cuba"
+ },
+ {
+  "fifa": "CPV",
+  "ioc": "CPV",
+  "iso3": "CPV",
+  "flag": "cv",
+  "names": [
+   "Cabo Verde",
+   "Cap-Vert",
+   "Cape Verde",
+   "Capo Verde",
+   "Kaapverdië",
+   "Kap Verde"
+  ],
+  "name_en": "Cape Verde",
+  "name_fr": "Cap-Vert"
+ },
+ {
+  "fifa": "CUW",
+  "ioc": null,
+  "iso3": "CUW",
+  "flag": "cw",
+  "names": [
+   "Curacao",
+   "Curazao",
+   "Curaçao",
+   "Curaçau"
+  ],
+  "name_en": "Curaçao",
+  "name_fr": "Curaçao"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "CXR",
+  "flag": "cx",
+  "names": [
+   "Christmas Adası (I)",
+   "Christmas Island",
+   "Ilha Christmas",
+   "Isla de Navidad",
+   "Isola di Natale",
+   "Kersteiland",
+   "Weihnachtsinsel",
+   "île Christmas"
+  ],
+  "name_en": "Christmas Island",
+  "name_fr": "île Christmas"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": null,
+  "flag": "cy",
+  "names": [
+   "Chipre",
+   "Chypre",
+   "Cipro",
+   "Cyprus",
+   "Isla de Chipre",
+   "Kıbrıs",
+   "Zypern"
+  ],
+  "name_en": "Cyprus",
+  "name_fr": "Chypre"
+ },
+ {
+  "fifa": "CYP",
+  "ioc": "CYP",
+  "iso3": "CYP",
+  "flag": "cy",
+  "names": [
+   "Chipre",
+   "Chypre",
+   "Cipro",
+   "Cyprus",
+   "Kıbrıs",
+   "Zypern"
+  ],
+  "name_en": "Cyprus",
+  "name_fr": "Chypre"
+ },
+ {
+  "fifa": "CZE",
+  "ioc": "CZE",
+  "iso3": "CZE",
+  "flag": "cz",
+  "names": [
+   "Chéquia",
+   "Czech Republic",
+   "Czechia",
+   "Repubblica Ceca",
+   "República Checa",
+   "Tchéquie",
+   "Tschechien",
+   "Tsjechië",
+   "Çekya"
+  ],
+  "name_en": "Czech Republic",
+  "name_fr": "Tchéquie"
+ },
+ {
+  "fifa": "RDA",
+  "ioc": "GDR",
+  "iso3": "DDR",
+  "flag": "dd",
+  "names": [
+   "Alemanha Oriental",
+   "Alemania Oriental",
+   "Deutsche Demokratische Republik",
+   "Doğu Almanya",
+   "Duitse Democratische Republiek",
+   "East Germany",
+   "Repubblica Democratica Tedesca",
+   "République démocratique allemande"
+  ],
+  "name_en": "East Germany",
+  "name_fr": "République démocratique allemande"
+ },
+ {
+  "fifa": "GER",
+  "ioc": "GER",
+  "iso3": "DEU",
+  "flag": "de",
+  "names": [
+   "Alemanha",
+   "Alemania",
+   "Allemagne",
+   "Almanya",
+   "Deutschland",
+   "Duitsland",
+   "Germania",
+   "Germany"
+  ],
+  "name_en": "Germany",
+  "name_fr": "Allemagne"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": null,
+  "flag": "dg",
+  "names": [
+   "Diego Garcia",
+   "Diego García"
+  ],
+  "name_en": "Diego Garcia",
+  "name_fr": "Diego Garcia"
+ },
+ {
+  "fifa": "DJI",
+  "ioc": "DJI",
+  "iso3": "DJI",
+  "flag": "dj",
+  "names": [
+   "Cibuti",
+   "Djibouti",
+   "Dschibuti",
+   "Gibuti",
+   "Yibuti"
+  ],
+  "name_en": "Djibouti",
+  "name_fr": "Djibouti"
+ },
+ {
+  "fifa": "FRO",
+  "ioc": "DEN",
+  "iso3": "DNK",
+  "flag": "dk",
+  "names": [
+   "Danemark",
+   "Danimarca",
+   "Danimarka",
+   "Denemarken",
+   "Denmark",
+   "Dinamarca",
+   "Dänemark"
+  ],
+  "name_en": "Denmark",
+  "name_fr": "Danemark"
+ },
+ {
+  "fifa": "DMA",
+  "ioc": "DMA",
+  "iso3": "DMA",
+  "flag": "dm",
+  "names": [
+   "Dominica",
+   "Dominika",
+   "Dominique"
+  ],
+  "name_en": "Dominica",
+  "name_fr": "Dominique"
+ },
+ {
+  "fifa": "DOM",
+  "ioc": "DOM",
+  "iso3": "DOM",
+  "flag": "do",
+  "names": [
+   "Dominicaanse Republiek",
+   "Dominican Republic",
+   "Dominik Cumhuriyeti",
+   "Dominikanische Republik",
+   "Repubblica Dominicana",
+   "República Dominicana",
+   "République dominicaine"
+  ],
+  "name_en": "Dominican Republic",
+  "name_fr": "République dominicaine"
+ },
+ {
+  "fifa": "ALG",
+  "ioc": "ALG",
+  "iso3": "DZA",
+  "flag": "dz",
+  "names": [
+   "Algeria",
+   "Algerien",
+   "Algerije",
+   "Algérie",
+   "Argelia",
+   "Argélia",
+   "Cezayir"
+  ],
+  "name_en": "Algeria",
+  "name_fr": "Algérie"
+ },
+ {
+  "fifa": "ECU",
+  "ioc": "ECU",
+  "iso3": "ECU",
+  "flag": "ec",
+  "names": [
+   "Ecuador",
+   "Ekvador",
+   "Equador",
+   "Équateur"
+  ],
+  "name_en": "Ecuador",
+  "name_fr": "Équateur"
+ },
+ {
+  "fifa": "EST",
+  "ioc": "EST",
+  "iso3": "EST",
+  "flag": "ee",
+  "names": [
+   "Estland",
+   "Estonia",
+   "Estonie",
+   "Estonya",
+   "Estónia"
+  ],
+  "name_en": "Estonia",
+  "name_fr": "Estonie"
+ },
+ {
+  "fifa": "EGY",
+  "ioc": "EGY",
+  "iso3": "EGY",
+  "flag": "eg",
+  "names": [
+   "Egipto",
+   "Egito",
+   "Egitto",
+   "Egypt",
+   "Egypte",
+   "Mısır",
+   "Ägypten",
+   "Égypte"
+  ],
+  "name_en": "Egypt",
+  "name_fr": "Égypte"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "ESH",
+  "flag": "eh",
+  "names": [
+   "Batı Sahra",
+   "Sahara Occidental",
+   "Sahara Occidentale",
+   "Sahara occidental",
+   "Sara Ocidental",
+   "Westelijke Sahara",
+   "Western Sahara",
+   "Westsahara"
+  ],
+  "name_en": "Western Sahara",
+  "name_fr": "Sahara occidental"
+ },
+ {
+  "fifa": "ERI",
+  "ioc": "ERI",
+  "iso3": "ERI",
+  "flag": "er",
+  "names": [
+   "Eritre",
+   "Eritrea",
+   "Eritreia",
+   "Érythrée"
+  ],
+  "name_en": "Eritrea",
+  "name_fr": "Érythrée"
+ },
+ {
+  "fifa": "ESP",
+  "ioc": "ESP",
+  "iso3": "ESP",
+  "flag": "es",
+  "names": [
+   "Espagne",
+   "Espanha",
+   "España",
+   "Spagna",
+   "Spain",
+   "Spanien",
+   "Spanje",
+   "İspanya"
+  ],
+  "name_en": "Spain",
+  "name_fr": "Espagne"
+ },
+ {
+  "fifa": "ETH",
+  "ioc": "ETH",
+  "iso3": "ETH",
+  "flag": "et",
+  "names": [
+   "Ethiopia",
+   "Ethiopië",
+   "Etiopia",
+   "Etiopía",
+   "Etiyopya",
+   "Etiópia",
+   "Äthiopien",
+   "Éthiopie"
+  ],
+  "name_en": "Ethiopia",
+  "name_fr": "Éthiopie"
+ },
+ {
+  "fifa": "FIN",
+  "ioc": "FIN",
+  "iso3": "FIN",
+  "flag": "fi",
+  "names": [
+   "Finland",
+   "Finlande",
+   "Finlandia",
+   "Finlandiya",
+   "Finlândia",
+   "Finnland"
+  ],
+  "name_en": "Finland",
+  "name_fr": "Finlande"
+ },
+ {
+  "fifa": "FIJ",
+  "ioc": "FIJ",
+  "iso3": "FJI",
+  "flag": "fj",
+  "names": [
+   "Fidji",
+   "Fidschi",
+   "Figi",
+   "Fiji",
+   "Fiyi"
+  ],
+  "name_en": "Fiji",
+  "name_fr": "Fidji"
+ },
+ {
+  "fifa": null,
+  "ioc": "FLK",
+  "iso3": "FLK",
+  "flag": "fk",
+  "names": [
+   "Falkland Adaları",
+   "Falkland Islands",
+   "Falklandeilanden",
+   "Falklandinseln",
+   "Ilhas Malvinas",
+   "Islas Malvinas",
+   "Isole Falkland",
+   "îles Malouines"
+  ],
+  "name_en": "Falkland Islands",
+  "name_fr": "îles Malouines"
+ },
+ {
+  "fifa": "FSM",
+  "ioc": "FSM",
+  "iso3": "FSM",
+  "flag": "fm",
+  "names": [
+   "Estados Federados de Micronesia",
+   "Federated States of Micronesia",
+   "Föderierte Staaten von Mikronesien",
+   "Micronesië",
+   "Micronésia",
+   "Mikronezya",
+   "Stati Federati di Micronesia",
+   "États fédérés de Micronésie"
+  ],
+  "name_en": "Federated States of Micronesia",
+  "name_fr": "États fédérés de Micronésie"
+ },
+ {
+  "fifa": "FRO",
+  "ioc": "FRO",
+  "iso3": "FRO",
+  "flag": "fo",
+  "names": [
+   "Faeröer",
+   "Faroe Adaları",
+   "Faroe Islands",
+   "Färöer",
+   "Fær Øer",
+   "Ilhas Feroe",
+   "Islas Feroe",
+   "îles Féroé"
+  ],
+  "name_en": "Faroe Islands",
+  "name_fr": "îles Féroé"
+ },
+ {
+  "fifa": "FRA",
+  "ioc": "FRA",
+  "iso3": "FRA",
+  "flag": "fr",
+  "names": [
+   "France",
+   "Francia",
+   "Frankreich",
+   "Frankrijk",
+   "Fransa",
+   "França"
+  ],
+  "name_en": "France",
+  "name_fr": "France"
+ },
+ {
+  "fifa": "GAB",
+  "ioc": "GAB",
+  "iso3": "GAB",
+  "flag": "ga",
+  "names": [
+   "Gabon",
+   "Gabun",
+   "Gabão",
+   "Gabón"
+  ],
+  "name_en": "Gabon",
+  "name_fr": "Gabon"
+ },
+ {
+  "fifa": null,
+  "ioc": "GBR",
+  "iso3": "GBR",
+  "flag": "gb",
+  "names": [
+   "Birleşik Krallık",
+   "Regno Unito",
+   "Reino Unido",
+   "Royaume-Uni",
+   "United Kingdom",
+   "Vereinigtes Königreich",
+   "Verenigd Koninkrijk"
+  ],
+  "name_en": "United Kingdom",
+  "name_fr": "Royaume-Uni"
+ },
+ {
+  "fifa": "ENG",
+  "ioc": null,
+  "iso3": null,
+  "flag": "gb-eng",
+  "names": [
+   "Angleterre",
+   "Engeland",
+   "England",
+   "Inghilterra",
+   "Inglaterra"
+  ],
+  "name_en": "England",
+  "name_fr": "Angleterre"
+ },
+ {
+  "fifa": "NIR",
+  "ioc": null,
+  "iso3": null,
+  "flag": "gb-nir",
+  "names": [
+   "Irlanda del Nord",
+   "Irlanda del Norte",
+   "Irlande du Nord",
+   "Nordirland",
+   "Northern Ireland"
+  ],
+  "name_en": "Northern Ireland",
+  "name_fr": "Irlande du Nord"
+ },
+ {
+  "fifa": "SCO",
+  "ioc": null,
+  "iso3": null,
+  "flag": "gb-sct",
+  "names": [
+   "Escocia",
+   "Schottland",
+   "Scotland",
+   "Scozia",
+   "Écosse"
+  ],
+  "name_en": "Scotland",
+  "name_fr": "Écosse"
+ },
+ {
+  "fifa": "WAL",
+  "ioc": null,
+  "iso3": null,
+  "flag": "gb-wls",
+  "names": [
+   "Gales",
+   "Galles",
+   "Pays de Galles",
+   "País de Gales",
+   "Wales"
+  ],
+  "name_en": "Wales",
+  "name_fr": "Pays de Galles"
+ },
+ {
+  "fifa": null,
+  "ioc": "GRN",
+  "iso3": "GRD",
+  "flag": "gd",
+  "names": [
+   "Granada",
+   "Grenada",
+   "Grenade"
+  ],
+  "name_en": "Grenada",
+  "name_fr": "Grenade"
+ },
+ {
+  "fifa": "GEO",
+  "ioc": "GEO",
+  "iso3": "GEO",
+  "flag": "ge",
+  "names": [
+   "Georgia",
+   "Georgien",
+   "Georgië",
+   "Geórgia",
+   "Géorgie",
+   "Gürcistan"
+  ],
+  "name_en": "Georgia",
+  "name_fr": "Géorgie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "GUF",
+  "flag": "gf",
+  "names": [
+   "Frans-Guyana",
+   "Fransız Guyanası",
+   "Französisch-Guayana",
+   "French Guiana",
+   "Guayana Francesa",
+   "Guiana Francesa",
+   "Guyana francese",
+   "Guyane"
+  ],
+  "name_en": "French Guiana",
+  "name_fr": "Guyane"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "GGY",
+  "flag": "gg",
+  "names": [
+   "Guernesey",
+   "Guernsey",
+   "Guernsey Kraliyet Muhafızlığı"
+  ],
+  "name_en": "Guernsey",
+  "name_fr": "Guernesey"
+ },
+ {
+  "fifa": "GHA",
+  "ioc": "GHA",
+  "iso3": "GHA",
+  "flag": "gh",
+  "names": [
+   "Gana",
+   "Ghana"
+  ],
+  "name_en": "Ghana",
+  "name_fr": "Ghana"
+ },
+ {
+  "fifa": "GIB",
+  "ioc": null,
+  "iso3": "GIB",
+  "flag": "gi",
+  "names": [
+   "Cebelitarık",
+   "Gibilterra",
+   "Gibraltar"
+  ],
+  "name_en": "Gibraltar",
+  "name_fr": "Gibraltar"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "GRL",
+  "flag": "gl",
+  "names": [
+   "Greenland",
+   "Groenland",
+   "Groenlandia",
+   "Gronelândia",
+   "Grönland"
+  ],
+  "name_en": "Greenland",
+  "name_fr": "Groenland"
+ },
+ {
+  "fifa": "GAM",
+  "ioc": "GAM",
+  "iso3": "GMB",
+  "flag": "gm",
+  "names": [
+   "Gambia",
+   "Gambie",
+   "Gambiya",
+   "Gâmbia",
+   "The Gambia"
+  ],
+  "name_en": "The Gambia",
+  "name_fr": "Gambie"
+ },
+ {
+  "fifa": "GUI",
+  "ioc": "GUI",
+  "iso3": "GIN",
+  "flag": "gn",
+  "names": [
+   "Gine",
+   "Guinea",
+   "Guinee",
+   "Guiné",
+   "Guinée"
+  ],
+  "name_en": "Guinea",
+  "name_fr": "Guinée"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "GLP",
+  "flag": "gp",
+  "names": [
+   "Guadalupa",
+   "Guadalupe",
+   "Guadeloupe"
+  ],
+  "name_en": "Guadeloupe",
+  "name_fr": "Guadeloupe"
+ },
+ {
+  "fifa": null,
+  "ioc": "GEQ",
+  "iso3": "GNQ",
+  "flag": "gq",
+  "names": [
+   "Ekvator Ginesi",
+   "Equatoriaal-Guinea",
+   "Equatorial Guinea",
+   "Guinea Ecuatorial",
+   "Guinea Equatoriale",
+   "Guiné Equatorial",
+   "Guinée équatoriale",
+   "Äquatorialguinea"
+  ],
+  "name_en": "Equatorial Guinea",
+  "name_fr": "Guinée équatoriale"
+ },
+ {
+  "fifa": "GRE",
+  "ioc": "GRE",
+  "iso3": "GRC",
+  "flag": "gr",
+  "names": [
+   "Grecia",
+   "Greece",
+   "Griechenland",
+   "Griekenland",
+   "Grèce",
+   "Grécia",
+   "Yunanistan"
+  ],
+  "name_en": "Greece",
+  "name_fr": "Grèce"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "SGS",
+  "flag": "gs",
+  "names": [
+   "Georgia del Sud e isole Sandwich meridionali",
+   "Géorgie du Sud-et-les Îles Sandwich du Sud",
+   "Güney Georgia ve Güney Sandwich Adaları",
+   "Ilhas Geórgia do Sul e Sandwich do Sul",
+   "Islas Georgias del Sur y Sandwich del Sur",
+   "South Georgia and the South Sandwich Islands",
+   "Südgeorgien und die Südlichen Sandwichinseln",
+   "Zuid-Georgia en de Zuidelijke Sandwicheilanden"
+  ],
+  "name_en": "South Georgia and the South Sandwich Islands",
+  "name_fr": "Géorgie du Sud-et-les Îles Sandwich du Sud"
+ },
+ {
+  "fifa": "GUA",
+  "ioc": "GUA",
+  "iso3": "GTM",
+  "flag": "gt",
+  "names": [
+   "Guatemala"
+  ],
+  "name_en": "Guatemala",
+  "name_fr": "Guatemala"
+ },
+ {
+  "fifa": null,
+  "ioc": "GUM",
+  "iso3": "GUM",
+  "flag": "gu",
+  "names": [
+   "Guam"
+  ],
+  "name_en": "Guam",
+  "name_fr": "Guam"
+ },
+ {
+  "fifa": "GNB",
+  "ioc": "GBS",
+  "iso3": "GNB",
+  "flag": "gw",
+  "names": [
+   "Gine-Bissau",
+   "Guinea-Bissau",
+   "Guinea-Bisáu",
+   "Guinee-Bissau",
+   "Guiné-Bissau",
+   "Guinée-Bissau"
+  ],
+  "name_en": "Guinea-Bissau",
+  "name_fr": "Guinée-Bissau"
+ },
+ {
+  "fifa": null,
+  "ioc": "GUY",
+  "iso3": "GUY",
+  "flag": "gy",
+  "names": [
+   "Guiana",
+   "Guyana"
+  ],
+  "name_en": "Guyana",
+  "name_fr": "Guyana"
+ },
+ {
+  "fifa": "HKG",
+  "ioc": "HKG",
+  "iso3": "HKG",
+  "flag": "hk",
+  "names": [
+   "Hong Kong",
+   "Hongkong"
+  ],
+  "name_en": "Hong Kong",
+  "name_fr": "Hong Kong"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "HMD",
+  "flag": "hm",
+  "names": [
+   "Heard Adası ve McDonald Adaları",
+   "Heard Island and McDonald Islands",
+   "Heard en McDonaldeilanden",
+   "Heard und McDonaldinseln",
+   "Ilha Heard e Ilhas McDonald",
+   "Islas Heard y McDonald",
+   "Isole Heard e McDonald",
+   "îles Heard-et-MacDonald"
+  ],
+  "name_en": "Heard Island and McDonald Islands",
+  "name_fr": "îles Heard-et-MacDonald"
+ },
+ {
+  "fifa": "HON",
+  "ioc": "HON",
+  "iso3": "HND",
+  "flag": "hn",
+  "names": [
+   "Honduras"
+  ],
+  "name_en": "Honduras",
+  "name_fr": "Honduras"
+ },
+ {
+  "fifa": "CRO",
+  "ioc": "CRO",
+  "iso3": "HRV",
+  "flag": "hr",
+  "names": [
+   "Croacia",
+   "Croatia",
+   "Croatie",
+   "Croazia",
+   "Croácia",
+   "Hırvatistan",
+   "Kroatien",
+   "Kroatië"
+  ],
+  "name_en": "Croatia",
+  "name_fr": "Croatie"
+ },
+ {
+  "fifa": "HAI",
+  "ioc": "HAI",
+  "iso3": "HTI",
+  "flag": "ht",
+  "names": [
+   "Haiti",
+   "Haití",
+   "Haïti"
+  ],
+  "name_en": "Haiti",
+  "name_fr": "Haïti"
+ },
+ {
+  "fifa": "HUN",
+  "ioc": "HUN",
+  "iso3": "HUN",
+  "flag": "hu",
+  "names": [
+   "Hongarije",
+   "Hongrie",
+   "Hungary",
+   "Hungria",
+   "Hungría",
+   "Macaristan",
+   "Ungarn",
+   "Ungheria"
+  ],
+  "name_en": "Hungary",
+  "name_fr": "Hongrie"
+ },
+ {
+  "fifa": "IDN",
+  "ioc": "INA",
+  "iso3": "IDN",
+  "flag": "id",
+  "names": [
+   "Endonezya",
+   "Indonesia",
+   "Indonesien",
+   "Indonesië",
+   "Indonésia",
+   "Indonésie"
+  ],
+  "name_en": "Indonesia",
+  "name_fr": "Indonésie"
+ },
+ {
+  "fifa": "IRL",
+  "ioc": "IRL",
+  "iso3": "IRL",
+  "flag": "ie",
+  "names": [
+   "Eire",
+   "Ierland",
+   "Ireland",
+   "Irish Republic",
+   "Irland",
+   "Irlanda",
+   "Irlande",
+   "Republic of Ireland",
+   "République d'Irlande",
+   "République irlandaise",
+   "Éire",
+   "İrlanda"
+  ],
+  "name_en": "Ireland",
+  "name_fr": "Irlande"
+ },
+ {
+  "fifa": "ISR",
+  "ioc": "ISR",
+  "iso3": "ISR",
+  "flag": "il",
+  "names": [
+   "Israel",
+   "Israele",
+   "Israël",
+   "İsrail"
+  ],
+  "name_en": "Israel",
+  "name_fr": "Israël"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "IMN",
+  "flag": "im",
+  "names": [
+   "Ilha de Man",
+   "Isla de Man",
+   "Isle of Man",
+   "Man",
+   "Man Adası",
+   "isola di Man",
+   "Île de Man"
+  ],
+  "name_en": "Isle of Man",
+  "name_fr": "Île de Man"
+ },
+ {
+  "fifa": "IND",
+  "ioc": "IND",
+  "iso3": "IND",
+  "flag": "in",
+  "names": [
+   "Hindistan",
+   "Inde",
+   "India",
+   "Indien",
+   "Índia"
+  ],
+  "name_en": "India",
+  "name_fr": "Inde"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "IOT",
+  "flag": "io",
+  "names": [
+   "Britanya Hint Okyanusu Toprakları",
+   "Britisches Territorium im Indischen Ozean",
+   "British Indian Ocean Territory",
+   "Brits Indische Oceaanterritorium",
+   "Territoire britannique de l’océan Indien",
+   "Territorio Britannico dell'Oceano Indiano",
+   "Territorio Británico del Océano Índico",
+   "Território Britânico do Oceano Índico"
+  ],
+  "name_en": "British Indian Ocean Territory",
+  "name_fr": "Territoire britannique de l’océan Indien"
+ },
+ {
+  "fifa": "IRQ",
+  "ioc": "IRQ",
+  "iso3": "IRQ",
+  "flag": "iq",
+  "names": [
+   "Irak",
+   "Iraq",
+   "Iraque"
+  ],
+  "name_en": "Iraq",
+  "name_fr": "Irak"
+ },
+ {
+  "fifa": "IRN",
+  "ioc": "IRI",
+  "iso3": "IRN",
+  "flag": "ir",
+  "names": [
+   "Iran",
+   "Irán",
+   "Irão",
+   "İran"
+  ],
+  "name_en": "Iran",
+  "name_fr": "Iran"
+ },
+ {
+  "fifa": "ISL",
+  "ioc": "ISL",
+  "iso3": "ISL",
+  "flag": "is",
+  "names": [
+   "IJsland",
+   "Iceland",
+   "Island",
+   "Islanda",
+   "Islande",
+   "Islandia",
+   "Islândia",
+   "İzlanda"
+  ],
+  "name_en": "Iceland",
+  "name_fr": "Islande"
+ },
+ {
+  "fifa": "ITA",
+  "ioc": "ITA",
+  "iso3": "ITA",
+  "flag": "it",
+  "names": [
+   "Italia",
+   "Italie",
+   "Italien",
+   "Italië",
+   "Italy",
+   "Itália",
+   "İtalya"
+  ],
+  "name_en": "Italy",
+  "name_fr": "Italie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "JEY",
+  "flag": "je",
+  "names": [
+   "Jersey"
+  ],
+  "name_en": "Jersey",
+  "name_fr": "Jersey"
+ },
+ {
+  "fifa": "JAM",
+  "ioc": "JAM",
+  "iso3": "JAM",
+  "flag": "jm",
+  "names": [
+   "Giamaica",
+   "Jamaica",
+   "Jamaika",
+   "Jamaïque"
+  ],
+  "name_en": "Jamaica",
+  "name_fr": "Jamaïque"
+ },
+ {
+  "fifa": "JOR",
+  "ioc": "JOR",
+  "iso3": "JOR",
+  "flag": "jo",
+  "names": [
+   "Giordania",
+   "Jordan",
+   "Jordania",
+   "Jordanie",
+   "Jordanien",
+   "Jordanië",
+   "Jordânia",
+   "Ürdün"
+  ],
+  "name_en": "Jordan",
+  "name_fr": "Jordanie"
+ },
+ {
+  "fifa": "JPN",
+  "ioc": "JPN",
+  "iso3": "JPN",
+  "flag": "jp",
+  "names": [
+   "Giappone",
+   "Japan",
+   "Japon",
+   "Japonya",
+   "Japão",
+   "Japón"
+  ],
+  "name_en": "Japan",
+  "name_fr": "Japon"
+ },
+ {
+  "fifa": "KEN",
+  "ioc": "KEN",
+  "iso3": "KEN",
+  "flag": "ke",
+  "names": [
+   "Kenia",
+   "Kenya",
+   "Quénia"
+  ],
+  "name_en": "Kenya",
+  "name_fr": "Kenya"
+ },
+ {
+  "fifa": "KGZ",
+  "ioc": "KGZ",
+  "iso3": "KGZ",
+  "flag": "kg",
+  "names": [
+   "Kirghizistan",
+   "Kirgisistan",
+   "Kirgizië",
+   "Kirguistán",
+   "Kyrgyzstan",
+   "Kırgızistan",
+   "Quirguistão"
+  ],
+  "name_en": "Kyrgyzstan",
+  "name_fr": "Kirghizistan"
+ },
+ {
+  "fifa": "CAM",
+  "ioc": "CAM",
+  "iso3": "KHM",
+  "flag": "kh",
+  "names": [
+   "Cambodge",
+   "Cambodia",
+   "Cambodja",
+   "Cambogia",
+   "Camboja",
+   "Camboya",
+   "Kambodscha",
+   "Kamboçya"
+  ],
+  "name_en": "Cambodia",
+  "name_fr": "Cambodge"
+ },
+ {
+  "fifa": null,
+  "ioc": "KIR",
+  "iso3": "KIR",
+  "flag": "ki",
+  "names": [
+   "Kiribati",
+   "Quiribáti"
+  ],
+  "name_en": "Kiribati",
+  "name_fr": "Kiribati"
+ },
+ {
+  "fifa": null,
+  "ioc": "COM",
+  "iso3": "COM",
+  "flag": "km",
+  "names": [
+   "Comoras",
+   "Comore",
+   "Comoren",
+   "Comores",
+   "Comoros",
+   "Komoren",
+   "Komorlar"
+  ],
+  "name_en": "Comoros",
+  "name_fr": "Comores"
+ },
+ {
+  "fifa": "SKN",
+  "ioc": "SKN",
+  "iso3": "KNA",
+  "flag": "kn",
+  "names": [
+   "Saint Kitts and Nevis",
+   "Saint Kitts e Nevis",
+   "Saint Kitts en Nevis",
+   "Saint Kitts ve Nevis",
+   "Saint-Christophe-et-Niévès",
+   "San Cristóbal y Nieves",
+   "St. Kitts und Nevis",
+   "São Cristóvão e Neves"
+  ],
+  "name_en": "Saint Kitts and Nevis",
+  "name_fr": "Saint-Christophe-et-Niévès"
+ },
+ {
+  "fifa": "PRK",
+  "ioc": "PRK",
+  "iso3": "PRK",
+  "flag": "kp",
+  "names": [
+   "Corea del Nord",
+   "Corea del Norte",
+   "Coreia do Norte",
+   "Corée du Nord",
+   "Kuzey Kore",
+   "Noord-Korea",
+   "Nordkorea",
+   "North Korea"
+  ],
+  "name_en": "North Korea",
+  "name_fr": "Corée du Nord"
+ },
+ {
+  "fifa": "KOR",
+  "ioc": "KOR",
+  "iso3": "KOR",
+  "flag": "kr",
+  "names": [
+   "Corea del Sud",
+   "Corea del Sur",
+   "Coreia do Sul",
+   "Corée du Sud",
+   "Güney Kore",
+   "Korea Republic",
+   "South Korea",
+   "Südkorea",
+   "Zuid-Korea"
+  ],
+  "name_en": "South Korea",
+  "name_fr": "Corée du Sud"
+ },
+ {
+  "fifa": "KUW",
+  "ioc": "KUW",
+  "iso3": "KWT",
+  "flag": "kw",
+  "names": [
+   "Koeweit",
+   "Koweït",
+   "Kuveyt",
+   "Kuwait"
+  ],
+  "name_en": "Kuwait",
+  "name_fr": "Koweït"
+ },
+ {
+  "fifa": null,
+  "ioc": "CAY",
+  "iso3": "CYM",
+  "flag": "ky",
+  "names": [
+   "Cayman Adaları",
+   "Cayman Islands",
+   "Ilhas Cayman",
+   "Islas Caimán",
+   "Isole Cayman",
+   "Kaaimaneilanden",
+   "îles Caïmans"
+  ],
+  "name_en": "Cayman Islands",
+  "name_fr": "îles Caïmans"
+ },
+ {
+  "fifa": "KAZ",
+  "ioc": "KAZ",
+  "iso3": "KAZ",
+  "flag": "kz",
+  "names": [
+   "Cazaquistão",
+   "Kasachstan",
+   "Kazachstan",
+   "Kazajistán",
+   "Kazakhstan",
+   "Kazakistan"
+  ],
+  "name_en": "Kazakhstan",
+  "name_fr": "Kazakhstan"
+ },
+ {
+  "fifa": "LAO",
+  "ioc": "LAO",
+  "iso3": "LAO",
+  "flag": "la",
+  "names": [
+   "Laos"
+  ],
+  "name_en": "Laos",
+  "name_fr": "Laos"
+ },
+ {
+  "fifa": "LIB",
+  "ioc": "LBN",
+  "iso3": "LBN",
+  "flag": "lb",
+  "names": [
+   "Lebanon",
+   "Liban",
+   "Libano",
+   "Libanon",
+   "Líbano",
+   "Lübnan"
+  ],
+  "name_en": "Lebanon",
+  "name_fr": "Liban"
+ },
+ {
+  "fifa": "LCA",
+  "ioc": "LCA",
+  "iso3": "LCA",
+  "flag": "lc",
+  "names": [
+   "Saint Lucia",
+   "Sainte-Lucie",
+   "Santa Lucía",
+   "Santa Lúcia",
+   "St. Lucia"
+  ],
+  "name_en": "Saint Lucia",
+  "name_fr": "Sainte-Lucie"
+ },
+ {
+  "fifa": "LIE",
+  "ioc": "LIE",
+  "iso3": "LIE",
+  "flag": "li",
+  "names": [
+   "Liechtenstein",
+   "Lihtenştayn"
+  ],
+  "name_en": "Liechtenstein",
+  "name_fr": "Liechtenstein"
+ },
+ {
+  "fifa": "SRI",
+  "ioc": "SRI",
+  "iso3": "LKA",
+  "flag": "lk",
+  "names": [
+   "Sri Lanka"
+  ],
+  "name_en": "Sri Lanka",
+  "name_fr": "Sri Lanka"
+ },
+ {
+  "fifa": "LBR",
+  "ioc": "LBR",
+  "iso3": "LBR",
+  "flag": "lr",
+  "names": [
+   "Liberia",
+   "Liberya",
+   "Libéria"
+  ],
+  "name_en": "Liberia",
+  "name_fr": "Liberia"
+ },
+ {
+  "fifa": "LES",
+  "ioc": "LES",
+  "iso3": "LSO",
+  "flag": "ls",
+  "names": [
+   "Lesotho",
+   "Lesoto"
+  ],
+  "name_en": "Lesotho",
+  "name_fr": "Lesotho"
+ },
+ {
+  "fifa": "LTU",
+  "ioc": "LTU",
+  "iso3": "LTU",
+  "flag": "lt",
+  "names": [
+   "Litauen",
+   "Lithuania",
+   "Litouwen",
+   "Lituania",
+   "Lituanie",
+   "Lituânia",
+   "Litvanya"
+  ],
+  "name_en": "Lithuania",
+  "name_fr": "Lituanie"
+ },
+ {
+  "fifa": "LUX",
+  "ioc": "LUX",
+  "iso3": "LUX",
+  "flag": "lu",
+  "names": [
+   "Lussemburgo",
+   "Luxembourg",
+   "Luxemburg",
+   "Luxemburgo",
+   "Lüksemburg"
+  ],
+  "name_en": "Luxembourg",
+  "name_fr": "Luxembourg"
+ },
+ {
+  "fifa": "LVA",
+  "ioc": "LAT",
+  "iso3": "LVA",
+  "flag": "lv",
+  "names": [
+   "Latvia",
+   "Letland",
+   "Letonia",
+   "Letonya",
+   "Lettland",
+   "Lettonia",
+   "Lettonie",
+   "Letónia"
+  ],
+  "name_en": "Latvia",
+  "name_fr": "Lettonie"
+ },
+ {
+  "fifa": "LBY",
+  "ioc": "LBA",
+  "iso3": "LBY",
+  "flag": "ly",
+  "names": [
+   "Libia",
+   "Libië",
+   "Libya",
+   "Libye",
+   "Libyen",
+   "Líbia"
+  ],
+  "name_en": "Libya",
+  "name_fr": "Libye"
+ },
+ {
+  "fifa": "MAR",
+  "ioc": "MAR",
+  "iso3": "MAR",
+  "flag": "ma",
+  "names": [
+   "Fas",
+   "Maroc",
+   "Marocco",
+   "Marokko",
+   "Marrocos",
+   "Marruecos",
+   "Morocco"
+  ],
+  "name_en": "Morocco",
+  "name_fr": "Maroc"
+ },
+ {
+  "fifa": null,
+  "ioc": "MON",
+  "iso3": "MCO",
+  "flag": "mc",
+  "names": [
+   "Monaco",
+   "Monako",
+   "Mónaco",
+   "Principato di Monaco"
+  ],
+  "name_en": "Monaco",
+  "name_fr": "Monaco"
+ },
+ {
+  "fifa": "MDA",
+  "ioc": "MDA",
+  "iso3": "MDA",
+  "flag": "md",
+  "names": [
+   "Moldau",
+   "Moldavia",
+   "Moldavie",
+   "Moldavië",
+   "Moldova",
+   "Moldávia"
+  ],
+  "name_en": "Moldova",
+  "name_fr": "Moldavie"
+ },
+ {
+  "fifa": "MNE",
+  "ioc": "MNE",
+  "iso3": "MNE",
+  "flag": "me",
+  "names": [
+   "Karadağ",
+   "Montenegro",
+   "Monténégro"
+  ],
+  "name_en": "Montenegro",
+  "name_fr": "Monténégro"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "MAF",
+  "flag": "mf",
+  "names": [
+   "Saint Martin",
+   "Saint-Martin",
+   "San Martín",
+   "Sint-Maarten",
+   "São Martinho"
+  ],
+  "name_en": "Saint-Martin",
+  "name_fr": "Saint-Martin"
+ },
+ {
+  "fifa": "MAD",
+  "ioc": "MAD",
+  "iso3": "MDG",
+  "flag": "mg",
+  "names": [
+   "Madagascar",
+   "Madagaskar",
+   "Madagáscar"
+  ],
+  "name_en": "Madagascar",
+  "name_fr": "Madagascar"
+ },
+ {
+  "fifa": null,
+  "ioc": "MHL",
+  "iso3": "MHL",
+  "flag": "mh",
+  "names": [
+   "Ilhas Marshall",
+   "Islas Marshall",
+   "Isole Marshall",
+   "Marshall Adaları",
+   "Marshall Islands",
+   "Marshalleilanden",
+   "Marshallinseln",
+   "Îles Marshall"
+  ],
+  "name_en": "Marshall Islands",
+  "name_fr": "Îles Marshall"
+ },
+ {
+  "fifa": "MKD",
+  "ioc": "MKD",
+  "iso3": "MKD",
+  "flag": "mk",
+  "names": [
+   "Kuzey Makedonya",
+   "Macedonia del Nord",
+   "Macedonia del Norte",
+   "Macedónia do Norte",
+   "Macédoine du Nord",
+   "Noord-Macedonië",
+   "Nordmazedonien",
+   "North Macedonia"
+  ],
+  "name_en": "North Macedonia",
+  "name_fr": "Macédoine du Nord"
+ },
+ {
+  "fifa": "MLI",
+  "ioc": "MLI",
+  "iso3": "MLI",
+  "flag": "ml",
+  "names": [
+   "Mali"
+  ],
+  "name_en": "Mali",
+  "name_fr": "Mali"
+ },
+ {
+  "fifa": "MYA",
+  "ioc": "MYA",
+  "iso3": "MMR",
+  "flag": "mm",
+  "names": [
+   "Birmania",
+   "Birmanie",
+   "Myanmar"
+  ],
+  "name_en": "Myanmar",
+  "name_fr": "Birmanie"
+ },
+ {
+  "fifa": null,
+  "ioc": "MGL",
+  "iso3": "MNG",
+  "flag": "mn",
+  "names": [
+   "Mongolei",
+   "Mongolia",
+   "Mongolie",
+   "Mongolië",
+   "Mongólia",
+   "Moğolistan"
+  ],
+  "name_en": "Mongolia",
+  "name_fr": "Mongolie"
+ },
+ {
+  "fifa": null,
+  "ioc": "MAC",
+  "iso3": "MAC",
+  "flag": "mo",
+  "names": [
+   "Macao",
+   "Macau",
+   "Makao"
+  ],
+  "name_en": "Macau",
+  "name_fr": "Macao"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "MNP",
+  "flag": "mp",
+  "names": [
+   "Islas Marianas del Norte",
+   "Isole Marianne Settentrionali",
+   "Kuzey Mariana Adaları",
+   "Marianas Setentrionais",
+   "Noordelijke Marianen",
+   "Northern Mariana Islands",
+   "Nördliche Marianen",
+   "îles Mariannes du Nord"
+  ],
+  "name_en": "Northern Mariana Islands",
+  "name_fr": "îles Mariannes du Nord"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "MTQ",
+  "flag": "mq",
+  "names": [
+   "Martinica",
+   "Martinique"
+  ],
+  "name_en": "Martinique",
+  "name_fr": "Martinique"
+ },
+ {
+  "fifa": "MTN",
+  "ioc": "MTN",
+  "iso3": "MRT",
+  "flag": "mr",
+  "names": [
+   "Mauretanien",
+   "Mauritania",
+   "Mauritanie",
+   "Mauritanië",
+   "Mauritânia",
+   "Moritanya"
+  ],
+  "name_en": "Mauritania",
+  "name_fr": "Mauritanie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "MSR",
+  "flag": "ms",
+  "names": [
+   "Monserrate",
+   "Montserrat"
+  ],
+  "name_en": "Montserrat",
+  "name_fr": "Montserrat"
+ },
+ {
+  "fifa": "MLT",
+  "ioc": "MLT",
+  "iso3": "MLT",
+  "flag": "mt",
+  "names": [
+   "Malta",
+   "Malte"
+  ],
+  "name_en": "Malta",
+  "name_fr": "Malte"
+ },
+ {
+  "fifa": "MRI",
+  "ioc": "MRI",
+  "iso3": "MUS",
+  "flag": "mu",
+  "names": [
+   "Maurice",
+   "Mauricio",
+   "Mauritius",
+   "Maurícia"
+  ],
+  "name_en": "Mauritius",
+  "name_fr": "Maurice"
+ },
+ {
+  "fifa": "MDV",
+  "ioc": "MDV",
+  "iso3": "MDV",
+  "flag": "mv",
+  "names": [
+   "Maldivas",
+   "Maldive",
+   "Maldives",
+   "Maldivler",
+   "Malediven"
+  ],
+  "name_en": "Maldives",
+  "name_fr": "Maldives"
+ },
+ {
+  "fifa": "MWI",
+  "ioc": "MAW",
+  "iso3": "MWI",
+  "flag": "mw",
+  "names": [
+   "Malaui",
+   "Malavi",
+   "Malawi"
+  ],
+  "name_en": "Malawi",
+  "name_fr": "Malawi"
+ },
+ {
+  "fifa": "MEX",
+  "ioc": "MEX",
+  "iso3": "MEX",
+  "flag": "mx",
+  "names": [
+   "Meksika",
+   "Messico",
+   "Mexico",
+   "Mexiko",
+   "Mexique",
+   "México"
+  ],
+  "name_en": "Mexico",
+  "name_fr": "Mexique"
+ },
+ {
+  "fifa": "MAS",
+  "ioc": "MAS",
+  "iso3": "MYS",
+  "flag": "my",
+  "names": [
+   "Malaisie",
+   "Malasia",
+   "Malaysia",
+   "Maleisië",
+   "Malezya",
+   "Malásia"
+  ],
+  "name_en": "Malaysia",
+  "name_fr": "Malaisie"
+ },
+ {
+  "fifa": "MOZ",
+  "ioc": "MOZ",
+  "iso3": "MOZ",
+  "flag": "mz",
+  "names": [
+   "Mosambik",
+   "Mozambico",
+   "Mozambik",
+   "Mozambique",
+   "Moçambique"
+  ],
+  "name_en": "Mozambique",
+  "name_fr": "Mozambique"
+ },
+ {
+  "fifa": "NAM",
+  "ioc": "NAM",
+  "iso3": "NAM",
+  "flag": "na",
+  "names": [
+   "Namibia",
+   "Namibie",
+   "Namibië",
+   "Namibya",
+   "Namíbia"
+  ],
+  "name_en": "Namibia",
+  "name_fr": "Namibie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "NCL",
+  "flag": "nc",
+  "names": [
+   "Neukaledonien",
+   "New Caledonia",
+   "Nieuw-Caledonië",
+   "Nouvelle-Calédonie",
+   "Nova Caledónia",
+   "Nueva Caledonia",
+   "Nuova Caledonia",
+   "Yeni Kaledonya"
+  ],
+  "name_en": "New Caledonia",
+  "name_fr": "Nouvelle-Calédonie"
+ },
+ {
+  "fifa": "NIG",
+  "ioc": "NIG",
+  "iso3": "NER",
+  "flag": "ne",
+  "names": [
+   "Niger",
+   "Nijer",
+   "Níger"
+  ],
+  "name_en": "Niger",
+  "name_fr": "Niger"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "NFK",
+  "flag": "nf",
+  "names": [
+   "Ilha Norfolk",
+   "Isla Norfolk",
+   "Isola Norfolk",
+   "Norfolk",
+   "Norfolk Adası",
+   "Norfolk Island",
+   "Norfolkinsel",
+   "île Norfolk"
+  ],
+  "name_en": "Norfolk Island",
+  "name_fr": "île Norfolk"
+ },
+ {
+  "fifa": "NGA",
+  "ioc": "NGR",
+  "iso3": "NGA",
+  "flag": "ng",
+  "names": [
+   "Nigeria",
+   "Nigéria",
+   "Nijerya"
+  ],
+  "name_en": "Nigeria",
+  "name_fr": "Nigeria"
+ },
+ {
+  "fifa": "NCA",
+  "ioc": "NCA",
+  "iso3": "NIC",
+  "flag": "ni",
+  "names": [
+   "Nicaragua",
+   "Nicarágua",
+   "Nikaragua"
+  ],
+  "name_en": "Nicaragua",
+  "name_fr": "Nicaragua"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "NLD",
+  "flag": "nl",
+  "names": [
+   "Hollanda Krallığı",
+   "Kingdom of the Netherlands",
+   "Koninkrijk der Nederlanden",
+   "Königreich der Niederlande",
+   "Regno dei Paesi Bassi",
+   "Reino de los Países Bajos",
+   "Reino dos Países Baixos",
+   "Royaume des Pays-Bas"
+  ],
+  "name_en": "Kingdom of the Netherlands",
+  "name_fr": "Royaume des Pays-Bas"
+ },
+ {
+  "fifa": "NOR",
+  "ioc": "NOR",
+  "iso3": "NOR",
+  "flag": "no",
+  "names": [
+   "Noorwegen",
+   "Noruega",
+   "Norvegia",
+   "Norveç",
+   "Norvège",
+   "Norway",
+   "Norwegen"
+  ],
+  "name_en": "Norway",
+  "name_fr": "Norvège"
+ },
+ {
+  "fifa": "NEP",
+  "ioc": "NEP",
+  "iso3": "NPL",
+  "flag": "np",
+  "names": [
+   "Nepal",
+   "Népal"
+  ],
+  "name_en": "Nepal",
+  "name_fr": "Népal"
+ },
+ {
+  "fifa": null,
+  "ioc": "NRU",
+  "iso3": "NRU",
+  "flag": "nr",
+  "names": [
+   "Naoero",
+   "Naoëro",
+   "Nauru"
+  ],
+  "name_en": "Nauru",
+  "name_fr": "Nauru"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "NIU",
+  "flag": "nu",
+  "names": [
+   "Niue"
+  ],
+  "name_en": "Niue",
+  "name_fr": "Niue"
+ },
+ {
+  "fifa": "NZL",
+  "ioc": "NZL",
+  "iso3": "NZL",
+  "flag": "nz",
+  "names": [
+   "Neuseeland",
+   "New Zealand",
+   "Nieuw-Zeeland",
+   "Nouvelle-Zélande",
+   "Nova Zelândia",
+   "Nueva Zelanda",
+   "Nuova Zelanda",
+   "Yeni Zelanda"
+  ],
+  "name_en": "New Zealand",
+  "name_fr": "Nouvelle-Zélande"
+ },
+ {
+  "fifa": "OMA",
+  "ioc": "OMA",
+  "iso3": "OMN",
+  "flag": "om",
+  "names": [
+   "Oman",
+   "Omán",
+   "Omã",
+   "Umman"
+  ],
+  "name_en": "Oman",
+  "name_fr": "Oman"
+ },
+ {
+  "fifa": "PAN",
+  "ioc": "PAN",
+  "iso3": "PAN",
+  "flag": "pa",
+  "names": [
+   "Panama",
+   "Panamá"
+  ],
+  "name_en": "Panama",
+  "name_fr": "Panama"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "PCI",
+  "flag": "pc",
+  "names": [
+   "Pasifik Adaları Güven Bölgesi",
+   "Protectorado das Ilhas do Pacífico das Nações Unidas",
+   "Territorio en Fideicomiso de las Islas del Pacífico",
+   "Territorio fiduciario delle Isole del Pacifico",
+   "Treuhandgebiet Pazifische Inseln",
+   "Trust Territory of the Pacific Islands",
+   "Trustgebied van de Pacifische Eilanden",
+   "territoire sous tutelle des îles du Pacifique"
+  ],
+  "name_en": "Trust Territory of the Pacific Islands",
+  "name_fr": "territoire sous tutelle des îles du Pacifique"
+ },
+ {
+  "fifa": "PER",
+  "ioc": "PER",
+  "iso3": "PER",
+  "flag": "pe",
+  "names": [
+   "Peru",
+   "Perù",
+   "Perú",
+   "Pérou"
+  ],
+  "name_en": "Peru",
+  "name_fr": "Pérou"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "PYF",
+  "flag": "pf",
+  "names": [
+   "Frans-Polynesië",
+   "Fransız Polinezyası",
+   "Französisch-Polynesien",
+   "French Polynesia",
+   "Polinesia Francesa",
+   "Polinesia francese",
+   "Polinésia Francesa",
+   "Polynésie française"
+  ],
+  "name_en": "French Polynesia",
+  "name_fr": "Polynésie française"
+ },
+ {
+  "fifa": "PNG",
+  "ioc": "PNG",
+  "iso3": "PNG",
+  "flag": "pg",
+  "names": [
+   "Papoea-Nieuw-Guinea",
+   "Papouasie-Nouvelle-Guinée",
+   "Papua New Guinea",
+   "Papua Nuova Guinea",
+   "Papua Yeni Gine",
+   "Papua-Neuguinea",
+   "Papua-Nova Guiné",
+   "Papúa Nueva Guinea"
+  ],
+  "name_en": "Papua New Guinea",
+  "name_fr": "Papouasie-Nouvelle-Guinée"
+ },
+ {
+  "fifa": "PHI",
+  "ioc": "PHI",
+  "iso3": "PHL",
+  "flag": "ph",
+  "names": [
+   "Filipijnen",
+   "Filipinas",
+   "Filipinler",
+   "Filippine",
+   "Philippinen",
+   "Philippines"
+  ],
+  "name_en": "Philippines",
+  "name_fr": "Philippines"
+ },
+ {
+  "fifa": "PAK",
+  "ioc": "PAK",
+  "iso3": "PAK",
+  "flag": "pk",
+  "names": [
+   "Pakistan",
+   "Pakistán",
+   "Paquistão"
+  ],
+  "name_en": "Pakistan",
+  "name_fr": "Pakistan"
+ },
+ {
+  "fifa": "POL",
+  "ioc": "POL",
+  "iso3": "POL",
+  "flag": "pl",
+  "names": [
+   "Poland",
+   "Polen",
+   "Pologne",
+   "Polonia",
+   "Polonya",
+   "Polónia"
+  ],
+  "name_en": "Poland",
+  "name_fr": "Pologne"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "SPM",
+  "flag": "pm",
+  "names": [
+   "Saint Pierre and Miquelon",
+   "Saint-Pierre e Miquelon",
+   "Saint-Pierre en Miquelon",
+   "Saint-Pierre und Miquelon",
+   "Saint-Pierre-et-Miquelon",
+   "San Pedro y Miquelón"
+  ],
+  "name_en": "Saint Pierre and Miquelon",
+  "name_fr": "Saint-Pierre-et-Miquelon"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "PCN",
+  "flag": "pn",
+  "names": [
+   "Ilhas Pitcairn",
+   "Islas Pitcairn",
+   "Isole Pitcairn",
+   "Pitcairn Adaları",
+   "Pitcairn Islands",
+   "Pitcairneilanden",
+   "Pitcairninseln",
+   "îles Pitcairn"
+  ],
+  "name_en": "Pitcairn Islands",
+  "name_fr": "îles Pitcairn"
+ },
+ {
+  "fifa": "PUR",
+  "ioc": "PUR",
+  "iso3": "PRI",
+  "flag": "pr",
+  "names": [
+   "Porto Rico",
+   "Porto Riko",
+   "Puerto Rico"
+  ],
+  "name_en": "Puerto Rico",
+  "name_fr": "Porto Rico"
+ },
+ {
+  "fifa": "PLE",
+  "ioc": "PLE",
+  "iso3": "PSE",
+  "flag": "ps",
+  "names": [
+   "Estado da Palestina",
+   "Filistin",
+   "Palestina",
+   "Palestine",
+   "Palästina",
+   "Stato di Palestina",
+   "État de Palestine"
+  ],
+  "name_en": "Palestine",
+  "name_fr": "État de Palestine"
+ },
+ {
+  "fifa": "POR",
+  "ioc": "POR",
+  "iso3": "PRT",
+  "flag": "pt",
+  "names": [
+   "Portekiz",
+   "Portogallo",
+   "Portugal"
+  ],
+  "name_en": "Portugal",
+  "name_fr": "Portugal"
+ },
+ {
+  "fifa": null,
+  "ioc": "PLW",
+  "iso3": "PLW",
+  "flag": "pw",
+  "names": [
+   "Palaos",
+   "Palau"
+  ],
+  "name_en": "Palau",
+  "name_fr": "Palaos"
+ },
+ {
+  "fifa": "PAR",
+  "ioc": "PAR",
+  "iso3": "PRY",
+  "flag": "py",
+  "names": [
+   "Paraguai",
+   "Paraguay"
+  ],
+  "name_en": "Paraguay",
+  "name_fr": "Paraguay"
+ },
+ {
+  "fifa": "QAT",
+  "ioc": "QAT",
+  "iso3": "QAT",
+  "flag": "qa",
+  "names": [
+   "Catar",
+   "Katar",
+   "Qatar"
+  ],
+  "name_en": "Qatar",
+  "name_fr": "Qatar"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "REU",
+  "flag": "re",
+  "names": [
+   "La Réunion",
+   "Reunião",
+   "Reunión",
+   "Riunione",
+   "Réunion"
+  ],
+  "name_en": "Réunion",
+  "name_fr": "La Réunion"
+ },
+ {
+  "fifa": "ROU",
+  "ioc": "ROU",
+  "iso3": "ROU",
+  "flag": "ro",
+  "names": [
+   "Roemenië",
+   "Romania",
+   "Romanya",
+   "Roménia",
+   "Roumanie",
+   "Rumania",
+   "Rumänien"
+  ],
+  "name_en": "Romania",
+  "name_fr": "Roumanie"
+ },
+ {
+  "fifa": "SRB",
+  "ioc": "SRB",
+  "iso3": "SRB",
+  "flag": "rs",
+  "names": [
+   "Serbia",
+   "Serbie",
+   "Serbien",
+   "Servië",
+   "Sérvia",
+   "Sırbistan"
+  ],
+  "name_en": "Serbia",
+  "name_fr": "Serbie"
+ },
+ {
+  "fifa": "RUS",
+  "ioc": "RUS",
+  "iso3": "RUS",
+  "flag": "ru",
+  "names": [
+   "Rusia",
+   "Rusland",
+   "Russia",
+   "Russie",
+   "Russland",
+   "Rusya",
+   "Rússia"
+  ],
+  "name_en": "Russia",
+  "name_fr": "Russie"
+ },
+ {
+  "fifa": "RWA",
+  "ioc": "RWA",
+  "iso3": "RWA",
+  "flag": "rw",
+  "names": [
+   "Ruanda",
+   "Rwanda"
+  ],
+  "name_en": "Rwanda",
+  "name_fr": "Rwanda"
+ },
+ {
+  "fifa": "KSA",
+  "ioc": "KSA",
+  "iso3": "SAU",
+  "flag": "sa",
+  "names": [
+   "Arabia Saudita",
+   "Arabia Saudí",
+   "Arabie saoudite",
+   "Arábia Saudita",
+   "Saoedi-Arabië",
+   "Saudi Arabia",
+   "Saudi-Arabien",
+   "Suudi Arabistan"
+  ],
+  "name_en": "Saudi Arabia",
+  "name_fr": "Arabie saoudite"
+ },
+ {
+  "fifa": "SOL",
+  "ioc": "SOL",
+  "iso3": "SLB",
+  "flag": "sb",
+  "names": [
+   "Ilhas Salomão",
+   "Islas Salomón",
+   "Isole Salomone",
+   "Salomonen",
+   "Salomonseilanden",
+   "Solomon Adaları",
+   "Solomon Islands",
+   "Îles Salomon"
+  ],
+  "name_en": "Solomon Islands",
+  "name_fr": "Îles Salomon"
+ },
+ {
+  "fifa": "SEY",
+  "ioc": "SEY",
+  "iso3": "SYC",
+  "flag": "sc",
+  "names": [
+   "Seychellen",
+   "Seychelles",
+   "Seyşeller"
+  ],
+  "name_en": "Seychelles",
+  "name_fr": "Seychelles"
+ },
+ {
+  "fifa": "SDN",
+  "ioc": "SUD",
+  "iso3": "SDN",
+  "flag": "sd",
+  "names": [
+   "Soedan",
+   "Soudan",
+   "Sudan",
+   "Sudán",
+   "Sudão"
+  ],
+  "name_en": "Sudan",
+  "name_fr": "Soudan"
+ },
+ {
+  "fifa": "SWE",
+  "ioc": "SWE",
+  "iso3": "SWE",
+  "flag": "se",
+  "names": [
+   "Schweden",
+   "Suecia",
+   "Suède",
+   "Suécia",
+   "Svezia",
+   "Sweden",
+   "Zweden",
+   "İsveç"
+  ],
+  "name_en": "Sweden",
+  "name_fr": "Suède"
+ },
+ {
+  "fifa": "SIN",
+  "ioc": "SGP",
+  "iso3": "SGP",
+  "flag": "sg",
+  "names": [
+   "Singapore",
+   "Singapour",
+   "Singapur",
+   "Singapura"
+  ],
+  "name_en": "Singapore",
+  "name_fr": "Singapour"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "SHN",
+  "flag": "sh",
+  "names": [
+   "Saint Helena, Ascension and Tristan da Cunha",
+   "Saint Helena, Ascension ve Tristan da Cunha",
+   "Sainte-Hélène, Ascension et Tristan da Cunha",
+   "Sant'Elena, Ascensione e Tristan da Cunha",
+   "Santa Elena, Ascensión y Tristán de Acuña",
+   "Santa Helena, Ascensão e Tristão da Cunha",
+   "Sint-Helena, Ascension en Tristan da Cunha",
+   "St. Helena, Ascension und Tristan da Cunha"
+  ],
+  "name_en": "Saint Helena, Ascension and Tristan da Cunha",
+  "name_fr": "Sainte-Hélène, Ascension et Tristan da Cunha"
+ },
+ {
+  "fifa": "SVN",
+  "ioc": "SLO",
+  "iso3": "SVN",
+  "flag": "si",
+  "names": [
+   "Eslovenia",
+   "Eslovénia",
+   "Slovenia",
+   "Slovenië",
+   "Slovenya",
+   "Slovénie",
+   "Slowenien"
+  ],
+  "name_en": "Slovenia",
+  "name_fr": "Slovénie"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "SJM",
+  "flag": "sj",
+  "names": [
+   "Spitsbergen en Jan Mayen",
+   "Svalbard and Jan Mayen",
+   "Svalbard e Jan Mayen",
+   "Svalbard et Jan Mayen",
+   "Svalbard und Jan Mayen",
+   "Svalbard ve Jan Mayen",
+   "Svalbard y Jan Mayen"
+  ],
+  "name_en": "Svalbard and Jan Mayen",
+  "name_fr": "Svalbard et Jan Mayen"
+ },
+ {
+  "fifa": "SVK",
+  "ioc": "SVK",
+  "iso3": "SVK",
+  "flag": "sk",
+  "names": [
+   "Eslovaquia",
+   "Eslováquia",
+   "Slovacchia",
+   "Slovakia",
+   "Slovakya",
+   "Slovaquie",
+   "Slowakei",
+   "Slowakije"
+  ],
+  "name_en": "Slovakia",
+  "name_fr": "Slovaquie"
+ },
+ {
+  "fifa": "SLE",
+  "ioc": "SLE",
+  "iso3": "SLE",
+  "flag": "sl",
+  "names": [
+   "Serra Leoa",
+   "Sierra Leona",
+   "Sierra Leone"
+  ],
+  "name_en": "Sierra Leone",
+  "name_fr": "Sierra Leone"
+ },
+ {
+  "fifa": "SMR",
+  "ioc": "SMR",
+  "iso3": "SMR",
+  "flag": "sm",
+  "names": [
+   "Saint-Marin",
+   "San Marino"
+  ],
+  "name_en": "San Marino",
+  "name_fr": "Saint-Marin"
+ },
+ {
+  "fifa": "SEN",
+  "ioc": "SEN",
+  "iso3": "SEN",
+  "flag": "sn",
+  "names": [
+   "Senegal",
+   "Sénégal"
+  ],
+  "name_en": "Senegal",
+  "name_fr": "Sénégal"
+ },
+ {
+  "fifa": "SOM",
+  "ioc": "SOM",
+  "iso3": "SOM",
+  "flag": "so",
+  "names": [
+   "Somali",
+   "Somalia",
+   "Somalie",
+   "Somalië",
+   "Somália"
+  ],
+  "name_en": "Somalia",
+  "name_fr": "Somalie"
+ },
+ {
+  "fifa": null,
+  "ioc": "SUR",
+  "iso3": "SUR",
+  "flag": "sr",
+  "names": [
+   "Surinam",
+   "Suriname"
+  ],
+  "name_en": "Suriname",
+  "name_fr": "Suriname"
+ },
+ {
+  "fifa": null,
+  "ioc": "SSD",
+  "iso3": "SSD",
+  "flag": "ss",
+  "names": [
+   "Güney Sudan",
+   "Soudan du Sud",
+   "South Sudan",
+   "Sudan del Sud",
+   "Sudán del Sur",
+   "Sudão do Sul",
+   "Südsudan",
+   "Zuid-Soedan"
+  ],
+  "name_en": "South Sudan",
+  "name_fr": "Soudan du Sud"
+ },
+ {
+  "fifa": "STP",
+  "ioc": "STP",
+  "iso3": "STP",
+  "flag": "st",
+  "names": [
+   "Santo Tomé y Príncipe",
+   "Sao Tomé en Principe",
+   "Sao Tomé-et-Principe",
+   "São Tomé and Príncipe",
+   "São Tomé e Príncipe",
+   "São Tomé und Príncipe",
+   "São Tomé ve Príncipe"
+  ],
+  "name_en": "São Tomé and Príncipe",
+  "name_fr": "Sao Tomé-et-Principe"
+ },
+ {
+  "fifa": "URS",
+  "ioc": "URS",
+  "iso3": "SUN",
+  "flag": "su",
+  "names": [
+   "Soviet Union",
+   "Sovjet-Unie",
+   "Sovyet Sosyalist Cumhuriyetler Birliği",
+   "Sowjetunion",
+   "Union soviétique",
+   "Unione Sovietica",
+   "União Soviética",
+   "Unión Soviética"
+  ],
+  "name_en": "Soviet Union",
+  "name_fr": "Union soviétique"
+ },
+ {
+  "fifa": "SLV",
+  "ioc": "ESA",
+  "iso3": "SLV",
+  "flag": "sv",
+  "names": [
+   "El Salvador",
+   "Salvador"
+  ],
+  "name_en": "El Salvador",
+  "name_fr": "Salvador"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "SXM",
+  "flag": "sx",
+  "names": [
+   "Saint-Martin",
+   "San Martín",
+   "Sint Maarten",
+   "São Martinho"
+  ],
+  "name_en": "Sint Maarten",
+  "name_fr": "Saint-Martin"
+ },
+ {
+  "fifa": "SYR",
+  "ioc": "SYR",
+  "iso3": "SYR",
+  "flag": "sy",
+  "names": [
+   "Siria",
+   "Suriye",
+   "Syria",
+   "Syrie",
+   "Syrien",
+   "Syrië",
+   "Síria"
+  ],
+  "name_en": "Syria",
+  "name_fr": "Syrie"
+ },
+ {
+  "fifa": "SWZ",
+  "ioc": "SWZ",
+  "iso3": "SWZ",
+  "flag": "sz",
+  "names": [
+   "Essuatíni",
+   "Esvatini",
+   "Eswatini",
+   "Suazilandia",
+   "Swaziland"
+  ],
+  "name_en": "Eswatini",
+  "name_fr": "Eswatini"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": null,
+  "flag": "ta",
+  "names": [
+   "Tristan da Cunha",
+   "Île Tristan da Cunha"
+  ],
+  "name_en": "Tristan da Cunha",
+  "name_fr": "Île Tristan da Cunha"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "TCA",
+  "flag": "tc",
+  "names": [
+   "Ilhas Turcas e Caicos",
+   "Islas Turcas y Caicos",
+   "Turks and Caicos Islands",
+   "Turks e Caicos",
+   "Turks ve Caicos Adaları",
+   "Turks- en Caicoseilanden",
+   "Turks- und Caicosinseln",
+   "Îles Turques et Caïques"
+  ],
+  "name_en": "Turks and Caicos Islands",
+  "name_fr": "Îles Turques et Caïques"
+ },
+ {
+  "fifa": "CHA",
+  "ioc": "CHA",
+  "iso3": "TCD",
+  "flag": "td",
+  "names": [
+   "Chad",
+   "Chade",
+   "Ciad",
+   "Tchad",
+   "Tschad",
+   "Tsjaad",
+   "Çad"
+  ],
+  "name_en": "Chad",
+  "name_fr": "Tchad"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "ATF",
+  "flag": "tf",
+  "names": [
+   "Franse Zuidelijke Gebieden",
+   "Fransız Güney ve Antarktika Toprakları",
+   "Französische Süd- und Antarktisgebiete",
+   "French Southern and Antarctic Lands",
+   "Terras Austrais e Antárticas Francesas",
+   "Terre Australi e Antartiche Francesi",
+   "Terres australes et antarctiques françaises",
+   "Tierras Australes y Antárticas Francesas"
+  ],
+  "name_en": "French Southern and Antarctic Lands",
+  "name_fr": "Terres australes et antarctiques françaises"
+ },
+ {
+  "fifa": "TOG",
+  "ioc": "TOG",
+  "iso3": "TGO",
+  "flag": "tg",
+  "names": [
+   "Togo"
+  ],
+  "name_en": "Togo",
+  "name_fr": "Togo"
+ },
+ {
+  "fifa": "THA",
+  "ioc": "THA",
+  "iso3": "THA",
+  "flag": "th",
+  "names": [
+   "Tailandia",
+   "Tailândia",
+   "Tayland",
+   "Thailand",
+   "Thaïlande"
+  ],
+  "name_en": "Thailand",
+  "name_fr": "Thaïlande"
+ },
+ {
+  "fifa": "TJK",
+  "ioc": "TJK",
+  "iso3": "TJK",
+  "flag": "tj",
+  "names": [
+   "Tacikistan",
+   "Tadjikistan",
+   "Tadschikistan",
+   "Tadzjikistan",
+   "Tagikistan",
+   "Tajikistan",
+   "Tajiquistão",
+   "Tayikistán"
+  ],
+  "name_en": "Tajikistan",
+  "name_fr": "Tadjikistan"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "TKL",
+  "flag": "tk",
+  "names": [
+   "Tokelau"
+  ],
+  "name_en": "Tokelau",
+  "name_fr": "Tokelau"
+ },
+ {
+  "fifa": "TLS",
+  "ioc": "TLS",
+  "iso3": "TLS",
+  "flag": "tl",
+  "names": [
+   "Doğu Timor",
+   "Oost-Timor",
+   "Osttimor",
+   "Timor Est",
+   "Timor Oriental",
+   "Timor oriental",
+   "Timor-Leste"
+  ],
+  "name_en": "Timor-Leste",
+  "name_fr": "Timor oriental"
+ },
+ {
+  "fifa": "TKM",
+  "ioc": "TKM",
+  "iso3": "TKM",
+  "flag": "tm",
+  "names": [
+   "Turkmenistan",
+   "Turkmenistán",
+   "Turkménistan",
+   "Turquemenistão",
+   "Türkmenistan"
+  ],
+  "name_en": "Turkmenistan",
+  "name_fr": "Turkménistan"
+ },
+ {
+  "fifa": "TUN",
+  "ioc": "TUN",
+  "iso3": "TUN",
+  "flag": "tn",
+  "names": [
+   "Tunesien",
+   "Tunesië",
+   "Tunisia",
+   "Tunisie",
+   "Tunus",
+   "Tunísia",
+   "Túnez"
+  ],
+  "name_en": "Tunisia",
+  "name_fr": "Tunisie"
+ },
+ {
+  "fifa": "TGA",
+  "ioc": "TGA",
+  "iso3": "TON",
+  "flag": "to",
+  "names": [
+   "Tonga"
+  ],
+  "name_en": "Tonga",
+  "name_fr": "Tonga"
+ },
+ {
+  "fifa": "TUR",
+  "ioc": "TUR",
+  "iso3": "TUR",
+  "flag": "tr",
+  "names": [
+   "Turchia",
+   "Turkey",
+   "Turkije",
+   "Turquia",
+   "Turquie",
+   "Turquía",
+   "Türkei",
+   "Türkiye"
+  ],
+  "name_en": "Turkey",
+  "name_fr": "Turquie"
+ },
+ {
+  "fifa": "TRI",
+  "ioc": "TTO",
+  "iso3": "TTO",
+  "flag": "tt",
+  "names": [
+   "Trindade e Tobago",
+   "Trinidad and Tobago",
+   "Trinidad e Tobago",
+   "Trinidad en Tobago",
+   "Trinidad und Tobago",
+   "Trinidad ve Tobago",
+   "Trinidad y Tobago",
+   "Trinité-et-Tobago"
+  ],
+  "name_en": "Trinidad and Tobago",
+  "name_fr": "Trinité-et-Tobago"
+ },
+ {
+  "fifa": null,
+  "ioc": "TUV",
+  "iso3": "TUV",
+  "flag": "tv",
+  "names": [
+   "Tuvalu"
+  ],
+  "name_en": "Tuvalu",
+  "name_fr": "Tuvalu"
+ },
+ {
+  "fifa": "TPE",
+  "ioc": "TPE",
+  "iso3": "TWN",
+  "flag": "tw",
+  "names": [
+   "República de China",
+   "Taiwan",
+   "Tayvan",
+   "Taïwan"
+  ],
+  "name_en": "Taiwan",
+  "name_fr": "Taïwan"
+ },
+ {
+  "fifa": "TAN",
+  "ioc": "TAN",
+  "iso3": "TZA",
+  "flag": "tz",
+  "names": [
+   "Tansania",
+   "Tanzania",
+   "Tanzanie",
+   "Tanzanya",
+   "Tanzânia"
+  ],
+  "name_en": "Tanzania",
+  "name_fr": "Tanzanie"
+ },
+ {
+  "fifa": "UKR",
+  "ioc": "UKR",
+  "iso3": "UKR",
+  "flag": "ua",
+  "names": [
+   "Oekraïne",
+   "Ucraina",
+   "Ucrania",
+   "Ucrânia",
+   "Ukraine",
+   "Ukrayna"
+  ],
+  "name_en": "Ukraine",
+  "name_fr": "Ukraine"
+ },
+ {
+  "fifa": "UGA",
+  "ioc": "UGA",
+  "iso3": "UGA",
+  "flag": "ug",
+  "names": [
+   "Oeganda",
+   "Ouganda",
+   "Uganda"
+  ],
+  "name_en": "Uganda",
+  "name_fr": "Ouganda"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "UMI",
+  "flag": "um",
+  "names": [
+   "Amerikaanse Kleinere Afgelegen Eilanden",
+   "Ilhas Menores Distantes dos Estados Unidos",
+   "Islas ultramarinas de Estados Unidos",
+   "Isole minori esterne degli Stati Uniti d'America",
+   "Kleinere Amerikanische Überseeinseln",
+   "United States Minor Outlying Islands",
+   "îles mineures éloignées des États-Unis"
+  ],
+  "name_en": "United States Minor Outlying Islands",
+  "name_fr": "îles mineures éloignées des États-Unis"
+ },
+ {
+  "fifa": "USA",
+  "ioc": "USA",
+  "iso3": "USA",
+  "flag": "us",
+  "names": [
+   "Amerika Birleşik Devletleri",
+   "Estados Unidos",
+   "Etats-Unis",
+   "Stati Uniti",
+   "United States",
+   "Vereinigte Staaten",
+   "Verenigde Staten",
+   "États-Unis"
+  ],
+  "name_en": "United States",
+  "name_fr": "États-Unis"
+ },
+ {
+  "fifa": "URU",
+  "ioc": "URU",
+  "iso3": "URY",
+  "flag": "uy",
+  "names": [
+   "Uruguai",
+   "Uruguay"
+  ],
+  "name_en": "Uruguay",
+  "name_fr": "Uruguay"
+ },
+ {
+  "fifa": "UZB",
+  "ioc": "UZB",
+  "iso3": "UZB",
+  "flag": "uz",
+  "names": [
+   "Oezbekistan",
+   "Ouzbékistan",
+   "Usbekistan",
+   "Usbequistão",
+   "Uzbekistan",
+   "Uzbekistán",
+   "Özbekistan"
+  ],
+  "name_en": "Uzbekistan",
+  "name_fr": "Ouzbékistan"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "VAT",
+  "flag": "va",
+  "names": [
+   "Città del Vaticano",
+   "Ciudad del Vaticano",
+   "Vaticaanstad",
+   "Vatican",
+   "Vatican City",
+   "Vaticano",
+   "Vatikan",
+   "Vatikanstadt"
+  ],
+  "name_en": "Vatican City",
+  "name_fr": "Vatican"
+ },
+ {
+  "fifa": "VIN",
+  "ioc": "VIN",
+  "iso3": "VCT",
+  "flag": "vc",
+  "names": [
+   "Saint Vincent and the Grenadines",
+   "Saint Vincent e Grenadine",
+   "Saint Vincent en de Grenadines",
+   "Saint Vincent ve Grenadinler",
+   "Saint-Vincent-et-les-Grenadines",
+   "San Vicente y las Granadinas",
+   "St. Vincent und die Grenadinen",
+   "São Vicente e Granadinas"
+  ],
+  "name_en": "Saint Vincent and the Grenadines",
+  "name_fr": "Saint-Vincent-et-les-Grenadines"
+ },
+ {
+  "fifa": "VEN",
+  "ioc": "VEN",
+  "iso3": "VEN",
+  "flag": "ve",
+  "names": [
+   "Venezuela"
+  ],
+  "name_en": "Venezuela",
+  "name_fr": "Venezuela"
+ },
+ {
+  "fifa": "VGB",
+  "ioc": "IVB",
+  "iso3": "VGB",
+  "flag": "vg",
+  "names": [
+   "Britanya Virjin Adaları",
+   "Britische Jungferninseln",
+   "British Virgin Islands",
+   "Britse Maagdeneilanden",
+   "Ilhas Virgens Britânicas",
+   "Islas Vírgenes Británicas",
+   "Isole Vergini Britanniche",
+   "îles Vierges britanniques"
+  ],
+  "name_en": "British Virgin Islands",
+  "name_fr": "îles Vierges britanniques"
+ },
+ {
+  "fifa": "VIR",
+  "ioc": "ISV",
+  "iso3": "VIR",
+  "flag": "vi",
+  "names": [
+   "ABD Virjin Adaları",
+   "Amerikaanse Maagdeneilanden",
+   "Amerikanische Jungferninseln",
+   "Ilhas Virgens Americanas",
+   "Islas Vírgenes de los Estados Unidos",
+   "Isole Vergini degli Stati Uniti",
+   "United States Virgin Islands",
+   "îles Vierges des États-Unis"
+  ],
+  "name_en": "United States Virgin Islands",
+  "name_fr": "îles Vierges des États-Unis"
+ },
+ {
+  "fifa": "VIE",
+  "ioc": "VIE",
+  "iso3": "VNM",
+  "flag": "vn",
+  "names": [
+   "Vietnam",
+   "Vietname"
+  ],
+  "name_en": "Vietnam",
+  "name_fr": "Vietnam"
+ },
+ {
+  "fifa": "VAN",
+  "ioc": "VAN",
+  "iso3": "VUT",
+  "flag": "vu",
+  "names": [
+   "Vanuatu"
+  ],
+  "name_en": "Vanuatu",
+  "name_fr": "Vanuatu"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "WLF",
+  "flag": "wf",
+  "names": [
+   "Wallis and Futuna",
+   "Wallis e Futuna",
+   "Wallis en Futuna",
+   "Wallis und Futuna",
+   "Wallis ve Futuna Adaları",
+   "Wallis y Futuna",
+   "Wallis-et-Futuna"
+  ],
+  "name_en": "Wallis and Futuna",
+  "name_fr": "Wallis-et-Futuna"
+ },
+ {
+  "fifa": "SAM",
+  "ioc": "SAM",
+  "iso3": "WSM",
+  "flag": "ws",
+  "names": [
+   "Samoa"
+  ],
+  "name_en": "Samoa",
+  "name_fr": "Samoa"
+ },
+ {
+  "fifa": "KVX",
+  "ioc": "KOS",
+  "iso3": "XKS",
+  "flag": "xk",
+  "names": [
+   "Kosova",
+   "Kosovo"
+  ],
+  "name_en": "Kosovo",
+  "name_fr": "Kosovo"
+ },
+ {
+  "fifa": "YEM",
+  "ioc": "YEM",
+  "iso3": "YEM",
+  "flag": "ye",
+  "names": [
+   "Iémen",
+   "Jemen",
+   "Yemen",
+   "Yémen"
+  ],
+  "name_en": "Yemen",
+  "name_fr": "Yémen"
+ },
+ {
+  "fifa": null,
+  "ioc": null,
+  "iso3": "MYT",
+  "flag": "yt",
+  "names": [
+   "Mayotte"
+  ],
+  "name_en": "Mayotte",
+  "name_fr": "Mayotte"
+ },
+ {
+  "fifa": "YUG",
+  "ioc": "YUG",
+  "iso3": null,
+  "flag": "yu",
+  "names": [
+   "Joegoslavië",
+   "Jugoslavia",
+   "Jugoslawien",
+   "Jugoslávia",
+   "Yougoslavie",
+   "Yugoslavia",
+   "Yugoslavya"
+  ],
+  "name_en": "Yugoslavia",
+  "name_fr": "Yougoslavie"
+ },
+ {
+  "fifa": "RSA",
+  "ioc": "RSA",
+  "iso3": "ZAF",
+  "flag": "za",
+  "names": [
+   "Afrique du Sud",
+   "Güney Afrika",
+   "South Africa",
+   "Sudafrica",
+   "Sudáfrica",
+   "Südafrika",
+   "Zuid-Afrika",
+   "África do Sul"
+  ],
+  "name_en": "South Africa",
+  "name_fr": "Afrique du Sud"
+ },
+ {
+  "fifa": "ZAM",
+  "ioc": "ZAM",
+  "iso3": "ZMB",
+  "flag": "zm",
+  "names": [
+   "Sambia",
+   "Zambia",
+   "Zambie",
+   "Zambiya",
+   "Zâmbia"
+  ],
+  "name_en": "Zambia",
+  "name_fr": "Zambie"
+ },
+ {
+  "fifa": "ZIM",
+  "ioc": "ZIM",
+  "iso3": "ZWE",
+  "flag": "zw",
+  "names": [
+   "Simbabwe",
+   "Zimbabue",
+   "Zimbabve",
+   "Zimbabwe",
+   "Zimbábue"
+  ],
+  "name_en": "Zimbabwe",
+  "name_fr": "Zimbabwe"
+ }
+]

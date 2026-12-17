@@ -1,0 +1,25 @@
+code = "ITA"
+name_en = "Italy"
+name_fr = "Italie"
+
+# Langues des pages « saison du club », dans l'ordre : la langue du pays d'abord, l'anglais en secours.
+# Une langue sans analyseur (es, de) est ignorée : elle est listée pour le jour où elle sera ajoutée.
+langs = ["it", "en", "fr"]
+
+[competition]
+code = "ITA-SA"
+name_en = "Serie A"
+name_fr = "Serie A"
+level = 1
+
+[[team_count]]
+from = 2000
+n = 18
+
+[[team_count]]
+from = 2004
+n = 20
+
+[[team_count]]
+from = 2010
+n = 20

@@ -1,0 +1,13 @@
+player_id,team_id,competition_id,trigger_event_id,rule_id,matches_banned,served_in_match_ids,certainty,yellow_cards_accumulated
+5572,27,7,627956602816246,BL-second-yellow,1,9783,certain,0
+7551,23,7,1345484718549964,BL-second-yellow,1,73719,certain,1
+10353,7,7,2117813632148714,BL-second-yellow,1,109224,certain,0
+10402,22,7,1487934558111707,BL-second-yellow,1,109226,certain,2
+10620,5,7,1858617713914763,BL-red,,9744,pending_ruling,0
+11378,7,7,454708300615117,BL-second-yellow,1,9760,certain,0
+11841,23,7,1091767584607351,BL-yellows,1,73719,certain,5
+12461,27,7,1572004856957766,BL-second-yellow,1,73549,certain,1
+14153,28,7,3499118056110976,BL-red,,73551,pending_ruling,0
+21333,11,7,292809160093789,BL-second-yellow,1,9782,certain,1
+22801,209,7,3759965019991957,BL-red,,73597,pending_ruling,3
+42750,17,7,3101490133409005,BL-red,,9745,pending_ruling,0

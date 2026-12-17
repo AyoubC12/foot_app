@@ -1,0 +1,32 @@
+# Deuxième division : même pays que la première (fichier voisin), autre compétition de niveau 2.
+code = "ITA"
+name_en = "Italy"
+name_fr = "Italie"
+
+langs = ["it", "en", "fr"]
+
+[competition]
+code = "ITA-SB"
+name_en = "Serie B"
+name_fr = "Serie B"
+level = 2
+
+[[team_count]]
+from = 2000
+n = 20
+
+[[team_count]]
+from = 2003
+n = 24
+
+[[team_count]]
+from = 2004
+n = 22
+
+[[team_count]]
+from = 2018
+n = 19
+
+[[team_count]]
+from = 2019
+n = 20

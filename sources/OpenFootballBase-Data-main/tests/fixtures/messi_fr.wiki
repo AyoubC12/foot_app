@@ -1,0 +1,45 @@
+{{Semi-protection étendue}}
+{{Voir homonymes|Messi (homonymie){{!}}Messi}}
+
+{{Infobox Footballeur
+ | nom                 = Lionel Messi
+ | nom de naissance    = Lionel Andrés Messi Cuccitini<ref name="FIFA /01/22/85/78">{{Lien brisé|langue=en|
+url = https://www.fifa.com/mm/document/tournament/competition/01/22/85/78/fwc_2010_squadlists.pdf |titre = FIFA World Cup 2010 Squad Lists | auteur=FIFA |consulté le =18 août 2013| éditeur=FIFA}}.</ref>
+ | image               = Leo Messi Argentina v Egypt 7 July 2026-1.jpg
+ | taille image        = 280
+ | légende             = Lionel Messi avec l'[[Équipe d'Argentine de football|Argentine]] lors de la [[Coupe du monde de football 2026|Coupe du monde 2026]].
+ | nationalité         = [[Argentine]]<br>[[Italie|Italienne]]<br>[[Espagne|Espagnole]] <small>(depuis 2005)</small>
+ | nation sportive     = [[Argentine]]
+ | date de naissance   = 24 juin 1987
+ | lieu de naissance   = [[Rosario]] ([[Argentine]])
+ | taille              = {{Taille|m=1.70}}<ref>{{Lien web|url=https://fdp.fifa.org/assetspublic/ce281/pdf/SquadLists-English.pdf|titre=SquadLists|site=[[Fédération internationale de football association|FIFA]]|consulté le= 2026-07-07}}.</ref>
+ | période pro         = Depuis [[2004 en football|2004]]
+ | position            = [[Attaquant (football)|Attaquant polyvalent]] / [[Attaquant (football)|Ailier droit]]
+ | pied                = Gauche
+ | club actuel         = {{USA-d}} [[Club Internacional de Fútbol Miami|Inter Miami]]
+ | numéro en club      = 10
+ | parcours junior     = {{trois colonnes
+                         |[[1991 en football|1991]]-[[1994 en football|1994]]|{{ARG-d}} Grandoli FC|{{0}}{{0}}
+                         |[[1994 en football|1994]]-[[2000 en football|2000]]|{{ARG-d}} [[Newell's Old Boys]]|
+                         |[[2000 en football|2000]]-[[2003 en football|2003]]|{{ESP-d}} [[FC Barcelone (football)|FC Barcelone]]|
+}}
+ | parcours senior     = {{trois colonnes
+                         |[[2003 en football|2003]]-[[2004 en football|2004]]|{{ESP-d}} [[FC Barcelone C]]|{{0|00}}10 {{0|00}}(5) <!---Merci de ne pas supprimer cette ligne, le parcours en équipe réserve faisant partie du parcours senior d'un joueur.--->
+                         |[[2004 en football|2004]]-[[2005 en football|2005]]|{{ESP-d}} [[FC Barcelone B]]|{{0|00}}22 {{0|00}}(6) <!---Merci de ne pas supprimer cette ligne, le parcours en équipe réserve faisant partie du parcours senior d'un joueur.--->
+                         |[[2004 en football|2004]]-[[2021 en football|2021]]|{{ESP-d}} [[FC Barcelone (football)|FC Barcelone]]|{{nobr|{{0}}778 (672)}}
+                         |[[2021 en football|2021]]-[[2023 en football|2023]]|{{nobr|{{FRA-d}} [[Paris Saint-Germain Football Club|Paris Saint-Germain]]}}|{{nobr|{{0|00}}75 {{0}}(32)}}
+                         |[[2023 en football|2023]]-|{{USA-d}} [[Club Internacional de Fútbol Miami|Inter Miami]]|{{0}}126 (107)
+                         |'''[[2003 en football|2003]]-'''|'''Total'''|{{nobr|'''1011 (822)'''}}
+
+<!---Merci de ne pas ajouter le total de ses matchs et de ses buts avant la fin de sa carrière.--->
+
+}}
+ | sélection nationale = {{trois colonnes
+                         |[[2004 en football|2004]]-[[2005 en football|2005]]|{{ARG-d}} [[Équipe d'Argentine des moins de 20 ans de football|Argentine -20 ans]]|{{nobr|{{0}}18 {{0}}(14)<ref name="Fiche de Lionel Messi">{{FIFA|229397}}.</ref>}}
+                         |[[2008 en football|2008]]|{{ARG-d}} [[Équipe d'Argentine olympique de football|Argentine olymp.]]|{{0|00}}5 {{0|00}}(2)
+                         |[[2005 en football|2005]]-[[2026 en football|2026]]|{{ARG football}}|208 (126)
+}}
+ | date de mise à jour = {{date|30/11/2026}}
+}}
+
+'''Lionel Messi''', parfois [[Surnom|surnommé]] '''Leo Messi''', né le {{Date de naissance|24 juin 1987}} à [[Rosario]] en [[Argentine]], est un [[footballeur]] [[Équipe d'Argentine de football|international argentin]] qui évolue au poste d'[[Attaquant (football)|attaquant]] à l’[[Club Internacional de Fútbol Miami|Inter Miami]]. Il est considéré comme l'un des meilleurs joueurs de l'histoire<ref

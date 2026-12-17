@@ -1,0 +1,43 @@
+team_id,name,short_name,kind,country,city,founded_year,refounded_on,active_from,active_to,colour,alternate_colour,colour_luminance,alternate_colour_luminance
+84,Athletic Club,Athletic,club,Spain,Bilbao,1898,,,,C8142F,000000,0.1298,0.0
+89,Atlético Madrid,Atlético,club,Spain,,1903,,,,CA3624,000000,0.1532,0.0
+90,Real Madrid,Real Madrid,club,Spain,Madrid,1902,,,,FFFFFF,1B4D3E,1.0,0.0589
+96,Barcelona,Barcelona,club,Spain,Barcelona,1899,,,,990000,FCE38A,0.0677,0.7747
+134,Valencia,Valencia,club,Spain,,1919,,,,FFFFFF,FF6F00,1.0,0.3263
+135,Sevilla,Sevilla,club,Spain,Sevilla,1890,,,,FFFFFF,D81022,1.0,0.1509
+157,Villarreal,Villarreal,club,Spain,Villarreal,1923,,,,FFFF00,6CACE4,0.9278,0.3829
+212,Real Sociedad,Real Sociedad,club,Spain,San Sebastian,1909,,,,3366CC,000000,0.1457,0.0
+215,Girona,Girona,club,Spain,Girona,1930,,,,C60000,004996,0.1201,0.0697
+221,Real Betis,Betis,club,Spain,Sevilla,1907,,,,288A00,0A422D,0.1863,0.0415
+321,Rayo Vallecano,Rayo,club,Spain,Madrid,1924,,,,FFFFFF,CD0000,1.0,0.1298
+429,Osasuna,Osasuna,club,Spain,,1920,,,,CD0000,FFFFFF,0.1298,1.0
+485,Getafe,Getafe,club,Spain,Getafe,1983,,,,0000FF,7F1734,0.0722,0.0537
+603,Celta Vigo,Celta Vigo,club,Spain,Vigo,1923,,,,6CACE4,004996,0.3829,0.0697
+644,Espanyol,Espanyol,club,Spain,Barcelona,1900,,,,3366CC,C8142F,0.1457,0.1298
+645,Granada,Granada,club,Spain,Granada,1931,,,,C8142F,3366CC,0.1298,0.1457
+684,Tenerife,Tenerife,club,Spain,Santa Cruz de Tenerife,,,,,008BC4,1A1A1A,0.2245,0.0103
+685,Alavés,Alavés,club,Spain,Vitoria-Gasteiz,1921,,,,0000FF,FFC0CB,0.0722,0.6327
+686,Deportivo,Deportivo,club,Spain,,1906,,,,3366CC,000000,0.1457,0.0
+687,Real Valladolid,Valladolid,club,Spain,Valladolid,1928,,,,7A2D9D,FFFFFF,0.0845,1.0
+688,Mallorca,Mallorca,club,Spain,Palma de Mallorca,1916,,,,C8142F,CCFF00,0.1298,0.8436
+689,Las Palmas,Las Palmas,club,Spain,Las Palmas de Gran Canaria,1949,,,,FFFF00,3366CC,0.9278,0.1457
+690,Real Zaragoza,Real Zaragoza,club,Spain,Zaragoza,1932,,,,000099,1A1A1A,0.023,0.0103
+691,Málaga,Málaga,club,Spain,,1904,,,,B9E8F0,D19CA4,0.7432,0.4001
+692,Racing Santander,Racing,club,Spain,,1913,,,,FFFFFF,3B6C1A,1.0,0.1173
+693,Recreativo Huelva,Recreativo Huelva,club,Spain,,1889,,,,,,,
+694,Albacete,Albacete,club,Spain,Albacete,1940,,,,BC0814,C60000,0.1092,0.1201
+695,Real Murcia,Real Murcia,club,Spain,,1919,,,,C8142F,C8142F,0.1298,0.1298
+696,Numancia,Numancia,club,Spain,Soria,1945,,,,C42A32,1A1A1A,0.1362,0.0103
+697,Levante,Levante,club,Spain,Manises,1909,,,,C8142F,000000,0.1298,0.0
+698,Cádiz,Cádiz,club,Spain,La Línea de la Concepción,1910,,,,FFFF00,1A1A1A,0.9278,0.0103
+699,Gimnàstic de Tarragona,Gimnàstic,club,Spain,Tarragona,1886,,,,EF2000,000000,0.1938,0.0
+700,Almería,Almería,club,Spain,Almería,1989,,,,C8142F,1A1A1A,0.1298,0.0103
+701,Sporting Gijón,Gijón,club,Spain,Gijón,1905,,,,C8142F,1A1A1A,0.1298,0.0103
+702,Xerez,Xerez,club,Spain,,1947,,,,206DBB,FFFFFF,0.1483,1.0
+703,Hercules,Hercules,club,Spain,,1922,,,,000099,C60000,0.023,0.1201
+704,Elche,Elche,club,Spain,Elche,1923,,,,288A00,4B2B67,0.1863,0.042
+765,Córdoba,Córdoba,club,Spain,Córdoba,1906,,,,288A00,1A1A1A,0.1863,0.0103
+766,Eibar,Eibar,club,Spain,Eibar,1940,,,,C00000,000099,0.1121,0.023
+767,Leganés,Leganés,club,Spain,"Leganés, Madrid",1928,,,,6CACE4,32CD32,0.3829,0.4457
+768,Huesca,Huesca,club,Spain,Huesca,1922,,,,000099,C60000,0.023,0.1201
+769,Real Oviedo,Real Oviedo,club,Spain,Oviedo,1926,,,,E23627,FFD200,0.1895,0.6735

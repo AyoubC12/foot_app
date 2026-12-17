@@ -1,0 +1,34 @@
+{{Infobox voetballer
+| spelernaam                  = Virgil van Dijk
+| volledigenaam               = Virgil van DIjk
+| afbeelding                  = 20160604 AUT NED 8876 (cropped).jpg
+| onderschrift                = Virgil van Dijk in het shirt van het [[Nederlands voetbalelftal (mannen)|Nederlands elftal]] in 2016
+| geboortedatum               = [[8 juli]] [[1991]]
+| geboortestad                = {{NL-VLAG}} [[Breda]]
+| geboorteland                = [[Nederland]]
+| overlijddatum               = 
+| stadvanoverlijden           = 
+| landvanoverlijden           = 
+| bijnaam                     = Big Virg<ref>{{Citeer web|url=https://www.ad.nl/buitenlands-voetbal/big-virg-en-gini-voor-een-standbeeld-is-het-nog-te-vroeg~aced195d/|titel=‘Big Virg’ en ‘Gini’: voor een standbeeld is het nog te vroeg|auteur=Geert Langendorff|uitgever=AD.nl|datum=26 juni 2020|bezochtdatum=9 oktober 2021}}</ref><ref>{{Citeer web|url=https://www.volkskrant.nl/sport/big-virg-is-terug-op-de-engelse-velden-en-daarmee-ook-liverpools-zelfvertrouwen~beb348fc/|titel=‘Big Virg’ is terug op de Engelse velden – en daarmee ook Liverpools zelfvertrouwen
+|auteur=Patrick van IJzendoorn|uitgever=volkskrant.nl|datum=25 augustus 2021|bezochtdatum=9 oktober 2021}}</ref>
+| lengte                      = 195
+| been                        = Rechts
+| huidigeclub                 = {{EN-VLAG}} [[Liverpool FC|Liverpool]]
+| rugnummer                   = 4
+| positie                     = [[Verdediger (voetbal)|Centrale verdediger]]
+| contracttot                 = 30 juni 2027
+| jeugdjaren                  = 1997–2001<br />2001–2009<br />2009<br />2009–2010<br />2010–2011
+| jeugdteams                  = {{NL-VLAG}} [[WDS'19]]<br />{{NL-VLAG}} [[Willem II (voetbalclub)|Willem II]]<br />{{NL-VLAG}} [[RJO Willem II/RKC]]<br />{{NL-VLAG}} [[Willem II (voetbalclub)|Willem II]]<br />{{NL-VLAG}} [[FC Groningen]]
+| seizoen                     = 2010–2013<br />2013–2015<br />2015–2017<br />2018–
+| club                        = {{NL-VLAG}} [[FC Groningen]]<br />{{XS-VLAG}} [[Celtic FC|Celtic]]<br />{{EN-VLAG}} [[Southampton FC|Southampton]]<br />{{EN-VLAG}} [[Liverpool FC|Liverpool]]
+| wedstr(goals)               = 66{{0|00}}(7)<br />115{{0}}(15)<br/>80{{0|00}}(7)<br />282{{0}}(27)
+| interlandjaren              = 2010<br />2011–2013<br />2015–
+| interlandteam               = {{NL-VLAG}} [[Nederlands voetbalelftal onder 19 (mannen)|Nederland –19]]<br />{{NL-VLAG}} [[Nederlands voetbalelftal onder 21 (mannen)|Nederland –21]]<br />{{NL-VLAG}} [[Nederlands voetbalelftal (mannen)|Nederland]]
+| interlandwedstrijden(goals) = 2{{0|00}}(0)<br />3{{0|00}}(0)<br />100{{0}}(14)
+| trainersjaren               = 
+| getraindeclubs              = 
+| clubupdate                  = 10 januari 2026
+| landupdate                  = 20 juni 2026
+}}
+
+Texte.

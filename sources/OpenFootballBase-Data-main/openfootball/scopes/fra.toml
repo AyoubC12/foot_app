@@ -1,0 +1,31 @@
+code = "FRA"
+name_en = "France"
+name_fr = "France"
+
+# Langues des pages « saison du club », dans l'ordre : la langue du pays d'abord, l'anglais en secours.
+# Une langue sans analyseur (es, de) est ignorée : elle est listée pour le jour où elle sera ajoutée.
+langs = ["fr", "en", "it"]
+
+[competition]
+code = "FRA-L1"
+name_en = "Ligue 1"
+name_fr = "Ligue 1"
+level = 1
+page_names = ["French Division 1", "Division 1"]
+
+# La Ligue 1 est passée de 20 à 18 clubs en 2023–24.
+[[team_count]]
+from = 2000
+n = 18
+
+[[team_count]]
+from = 2002
+n = 20
+
+[[team_count]]
+from = 2010
+n = 20
+
+[[team_count]]
+from = 2023
+n = 18
